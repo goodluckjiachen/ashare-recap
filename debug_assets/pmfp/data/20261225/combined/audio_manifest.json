@@ -1,11 +1,11 @@
 {
   "date": "20261225",
-  "generatedAt": "2027-01-01T17:49:01+08:00",
+  "generatedAt": "2027-01-01T17:57:08+08:00",
   "fps": 30,
   "voice": "zh-CN-YunjianNeural",
   "speed": 1.0,
   "pitch": 1.0,
-  "voiceover_sec": 900.624,
+  "voiceover_sec": 904.08,
   "segments": [
     {
       "cardKey": "card_00",
@@ -2047,7 +2047,7 @@
       "chapter": "收尾",
       "part": "",
       "title": "收尾",
-      "narration": "高位跌停潮持续扩散，当日跌停66家，炸板率38%，高位补跌与退潮风险集中释放；机构筹码派发，视涯科技、东方海洋等高位股遭机构大幅净卖出，筹码派发压力大；量能配合不足，1.23万亿成交额微幅放量杀跌，反弹缺乏量能配合易承压。综合来看，12月25日市场情绪呈现冰点下杀、恐慌情绪放量发泄特征，上证指数收于3557.74点，较前一交易日下跌25.99点（-0.73%），后市结构上，资金聚焦网络安全/自主可控主线，机器人高标抱团；稀土永磁、固态电池低位试盘；高股息/大金融红利避险托底。",
+      "narration": "高位跌停潮持续扩散，当日跌停66家，炸板率38%，高位补跌与退潮风险集中释放；机构筹码派发，视涯科技、东方海洋等高位股遭机构大幅净卖出，筹码派发压力大；量能配合不足，1.23万亿成交额微幅放量杀跌，反弹缺乏量能配合易承压。综合来看，12月25日市场情绪呈现冰点下杀、恐慌情绪放量发泄特征，上证指数收于3557.74点，较前一交易日下跌25.99点（-0.73%），后市结构上，资金聚焦网络安全/自主可控主线，机器人高标抱团；稀土永磁、固态电池低位试盘；高股息/大金融红利避险托底。今天的复盘就到这里，谢谢观看。",
       "line": null,
       "anchor": "",
       "hlStart": null,
@@ -2058,12 +2058,12 @@
       },
       "module": "zjzhw",
       "localIndex": 4,
-      "text_hash": "dc9b4311f9049d69",
+      "text_hash": "f7867d1c068df463",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
-      "duration_sec": 49.944,
-      "audio_frames": 1499,
+      "duration_sec": 53.4,
+      "audio_frames": 1602,
       "audioSrc": "data/20261225/audio/zjzhw_04.mp3",
       "audio_file": "seg_04.mp3",
       "cues": [
@@ -2071,113 +2071,120 @@
           "text": "高位跌停潮持续扩散",
           "raw": "高位跌停潮持续扩散，",
           "start_frame": 0,
-          "end_frame": 63,
+          "end_frame": 64,
           "weight": 9.35
         },
         {
           "text": "当日跌停66家",
           "raw": "当日跌停66家，",
-          "start_frame": 63,
-          "end_frame": 113,
+          "start_frame": 64,
+          "end_frame": 114,
           "weight": 7.35
         },
         {
           "text": "炸板率38%，高位补跌与退潮风险集中释放",
           "raw": "炸板率38%，高位补跌与退潮风险集中释放；",
-          "start_frame": 113,
-          "end_frame": 246,
+          "start_frame": 114,
+          "end_frame": 248,
           "weight": 19.7
         },
         {
           "text": "机构筹码派发，视涯科技",
           "raw": "机构筹码派发，视涯科技、",
-          "start_frame": 246,
-          "end_frame": 318,
+          "start_frame": 248,
+          "end_frame": 320,
           "weight": 10.7
         },
         {
           "text": "东方海洋等高位股遭机构大幅净卖出",
           "raw": "东方海洋等高位股遭机构大幅净卖出，",
-          "start_frame": 318,
-          "end_frame": 429,
+          "start_frame": 320,
+          "end_frame": 432,
           "weight": 16.35
         },
         {
           "text": "筹码派发压力大",
           "raw": "筹码派发压力大；",
-          "start_frame": 429,
-          "end_frame": 478,
+          "start_frame": 432,
+          "end_frame": 482,
           "weight": 7.35
         },
         {
           "text": "量能配合不足，1.23万亿成交额微幅放量杀跌",
           "raw": "量能配合不足，1.23万亿成交额微幅放量杀跌，",
-          "start_frame": 478,
-          "end_frame": 621,
+          "start_frame": 482,
+          "end_frame": 625,
           "weight": 21.05
         },
         {
           "text": "反弹缺乏量能配合易承压",
           "raw": "反弹缺乏量能配合易承压。",
-          "start_frame": 621,
-          "end_frame": 697,
+          "start_frame": 625,
+          "end_frame": 702,
           "weight": 11.35
         },
         {
           "text": "综合来看，12月25日市场情绪呈现冰点下杀",
           "raw": "综合来看，12月25日市场情绪呈现冰点下杀、",
-          "start_frame": 697,
-          "end_frame": 837,
+          "start_frame": 702,
+          "end_frame": 843,
           "weight": 20.7
         },
         {
           "text": "恐慌情绪放量发泄特征",
           "raw": "恐慌情绪放量发泄特征，",
-          "start_frame": 837,
-          "end_frame": 907,
+          "start_frame": 843,
+          "end_frame": 913,
           "weight": 10.35
         },
         {
           "text": "上证指数收于3557.74点",
           "raw": "上证指数收于3557.74点，",
-          "start_frame": 907,
-          "end_frame": 1000,
+          "start_frame": 913,
+          "end_frame": 1006,
           "weight": 13.7
         },
         {
           "text": "较前一交易日下跌25.99点（-0.73%）",
           "raw": "较前一交易日下跌25.99点（-0.73%），",
-          "start_frame": 1000,
-          "end_frame": 1133,
+          "start_frame": 1006,
+          "end_frame": 1141,
           "weight": 19.75
         },
         {
           "text": "后市结构上，资金聚焦网络安全/自主可控主线",
           "raw": "后市结构上，资金聚焦网络安全/自主可控主线，",
-          "start_frame": 1133,
-          "end_frame": 1273,
+          "start_frame": 1141,
+          "end_frame": 1282,
           "weight": 20.7
         },
         {
           "text": "机器人高标抱团",
           "raw": "机器人高标抱团；",
-          "start_frame": 1273,
-          "end_frame": 1323,
+          "start_frame": 1282,
+          "end_frame": 1332,
           "weight": 7.35
         },
         {
           "text": "稀土永磁、固态电池低位试盘",
           "raw": "稀土永磁、固态电池低位试盘；",
-          "start_frame": 1323,
-          "end_frame": 1409,
+          "start_frame": 1332,
+          "end_frame": 1418,
           "weight": 12.7
         },
         {
           "text": "高股息/大金融红利避险托底",
           "raw": "高股息/大金融红利避险托底。",
-          "start_frame": 1409,
-          "end_frame": 1499,
+          "start_frame": 1418,
+          "end_frame": 1509,
           "weight": 13.35
+        },
+        {
+          "text": "今天的复盘就到这里，谢谢观看",
+          "raw": "今天的复盘就到这里，谢谢观看。",
+          "start_frame": 1509,
+          "end_frame": 1602,
+          "weight": 13.7
         }
       ],
       "index": 23
