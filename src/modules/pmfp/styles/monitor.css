@@ -161,6 +161,12 @@
   background: #f0f0f0;
 }
 
+/* 板块复盘段：当前板块名称显示为红色 */
+.monitor-view .dropdown-button.board-active {
+  color: #d6303d;
+  font-weight: 700;
+}
+
 .monitor-view .dropdown-content {
   display: none;
   position: absolute;
