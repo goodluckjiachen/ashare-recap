@@ -75,6 +75,19 @@
   min-width: 0;
 }
 
+/* 第一列实时面板无数据时：压缩空列宽度，把空间让给竞价解析（版式仍与参考项目一致） */
+.jjlive-view.is-panel-empty #day1 {
+  flex: 1.28;
+}
+
+.jjlive-view.is-panel-empty #day2 {
+  flex: 0.56;
+}
+
+.jjlive-view.is-panel-empty #daban {
+  flex: 1.56;
+}
+
 .jjlive-view #day2 .stock-header {
   padding: 5px 19px 5px 11px;
 }
@@ -193,27 +206,47 @@
 }
 
 .jjlive-view #daban .daban-stats .stats-td {
-  padding: 3px 2px;
-  /* 允许换行：字号可尽量放大，长内容完整显示（不用省略号截断） */
-  white-space: normal;
+  padding: 2px 6px;
+  /* 左右两栏表格：单行显示不换行（与参考项目一致），字号按栏宽尽量放大 */
+  white-space: nowrap;
   word-break: normal;
-  line-height: 1.4;
-  font-size: 22px;
+  line-height: 1.35;
+  font-size: 15px;
+}
+
+.jjlive-view #daban .daban-stats .stats-td-left {
+  width: 50%;
+}
+
+.jjlive-view #daban .daban-stats .stats-td-right {
+  width: 50%;
+  text-align: left;
 }
 
 .jjlive-view #daban .daban-stats .stats-label {
   /* label 按内容自适应（源软件固定 94px 会限制放大字号） */
   width: auto;
-  margin-right: 6px;
+  margin-right: 4px;
 }
 
 .jjlive-view #daban .daban-stats .stats-value,
 .jjlive-view #daban .daban-stats .stats-diff {
-  white-space: normal;
+  white-space: nowrap;
 }
 
 .jjlive-view #daban .daban-stats .stats-td-full {
   width: 100%;
+}
+
+/* 第一列无数据时竞价解析加宽：统计表字号放大到两栏可容纳的最大值 */
+.jjlive-view.is-panel-empty #daban .daban-stats {
+  padding: 3px 4px;
+}
+
+.jjlive-view.is-panel-empty #daban .daban-stats .stats-td {
+  font-size: 20px;
+  padding: 2px 4px;
+  line-height: 1.35;
 }
 
 .jjlive-view #daban .analyz-section {
@@ -325,6 +358,50 @@
 
 .jjlive-view #daban .day-header h2 {
   font-size: 20px;
+}
+
+/* 第一列无数据时：竞价解析表格字号/列宽放大到列宽可容纳的最大值 */
+.jjlive-view.is-panel-empty #daban .analyz-section .header-cell,
+.jjlive-view.is-panel-empty #daban .stock-number,
+.jjlive-view.is-panel-empty #daban .stock-code,
+.jjlive-view.is-panel-empty #daban .stock-name,
+.jjlive-view.is-panel-empty #daban .stock-time,
+.jjlive-view.is-panel-empty #daban .stock-reason,
+.jjlive-view.is-panel-empty #daban .stock-attribute {
+  font-size: 25px;
+}
+
+.jjlive-view.is-panel-empty #daban .analyz-section .number-header,
+.jjlive-view.is-panel-empty #daban .stock-number {
+  flex: 0 0 56px;
+  min-width: 0;
+  max-width: none;
+}
+
+.jjlive-view.is-panel-empty #daban .analyz-section .code-header,
+.jjlive-view.is-panel-empty #daban .stock-code {
+  flex: 0 0 104px;
+}
+
+.jjlive-view.is-panel-empty #daban .analyz-section .name-header,
+.jjlive-view.is-panel-empty #daban .stock-name {
+  flex: 0 0 112px;
+  white-space: nowrap;
+}
+
+.jjlive-view.is-panel-empty #daban .analyz-section .time-header,
+.jjlive-view.is-panel-empty #daban .stock-time {
+  flex: 0 0 78px;
+}
+
+.jjlive-view.is-panel-empty #daban .analyz-section .attr-header,
+.jjlive-view.is-panel-empty #daban .stock-attribute {
+  flex: 0 0 86px;
+}
+
+.jjlive-view.is-panel-empty #daban .analyz-subtitle,
+.jjlive-view.is-panel-empty #daban .day-header h2 {
+  font-size: 24px;
 }
 
 .jjlive-view .daban-stats {

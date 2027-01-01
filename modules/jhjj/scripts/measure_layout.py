@@ -39,8 +39,7 @@ STATS_PAIRS: list[tuple[str, str | None]] = [
     ("竞价上涨", "创业板开盘(%)"),
     ("竞价涨停总封单(亿)", "科创50开盘(%)"),
     ("隔夜最大封单(亿)", "北证50开盘(%)"),
-    ("全A指数开盘(%)", None),
-    ("竞价最大封单(亿)", None),
+    ("竞价最大封单(亿)", "全A指数开盘(%)"),
     ("竞价涨幅最大板块", None),
 ]
 PANEL_HEADERS = [
@@ -85,25 +84,27 @@ def _fmt_stats_value(raw: str) -> str:
 def build_daban_stats_html(stats: dict) -> str:
     if not stats:
         return '<div class="stats-empty">统计数据暂无</div>'
-    # 单列渲染（与 React DabanStats 一致）：每项独占一行 colspan=2，字号可放大。
+    # 左右两栏表格（与 React DabanStats / 参考项目一致）：无右栏项跨两列整行显示。
+    def render_cell(key: str, cls: str, colspan: int | None = None) -> str:
+        cs = f' colspan="{colspan}"' if colspan else ""
+        return (
+            f'<td class="stats-td {cls}"{cs} data-stats-key="{_esc(key)}">'
+            f'<span class="stats-label">{_esc(key)}</span>'
+            f'{_fmt_stats_value(stats.get(key, ""))}'
+            "</td>"
+        )
     rows: list[str] = []
     for left_key, right_key in STATS_PAIRS:
-        if stats.get(left_key) is not None:
-            rows.append(
-                '<tr>'
-                f'<td class="stats-td stats-td-full" colspan="2">'
-                f'<span class="stats-label">{_esc(left_key)}</span>'
-                f'{_fmt_stats_value(stats.get(left_key, ""))}'
-                "</td></tr>"
-            )
-        if right_key is not None and stats.get(right_key) is not None:
-            rows.append(
-                '<tr>'
-                f'<td class="stats-td stats-td-full" colspan="2">'
-                f'<span class="stats-label">{_esc(right_key)}</span>'
-                f'{_fmt_stats_value(stats.get(right_key, ""))}'
-                "</td></tr>"
-            )
+        has_left = stats.get(left_key) is not None
+        has_right = right_key is not None and stats.get(right_key) is not None
+        if not has_left and not has_right:
+            continue
+        if right_key is None:
+            rows.append(f"<tr>{render_cell(left_key, 'stats-td-left stats-td-full', 2)}</tr>")
+            continue
+        left_td = render_cell(left_key, "stats-td-left") if has_left else '<td class="stats-td stats-td-left"></td>'
+        right_td = render_cell(right_key, "stats-td-right") if has_right else '<td class="stats-td stats-td-right"></td>'
+        rows.append(f"<tr>{left_td}{right_td}</tr>")
     return (
         '<table class="stats-table" cellspacing="0" cellpadding="3">'
         f"<tbody>{''.join(rows)}</tbody></table>"
@@ -247,10 +248,14 @@ def build_daban_sublist(subtitle: str, list_id: str, stocks: list[dict]) -> str:
     )
 
 
+def _daban_title(title: str) -> str:
+    return re.sub(r"(\d{4})(\d{2})(\d{2})", r"\1-\2-\3", str(title or "竞价解析"))
+
+
 def build_daban_html(daban: dict) -> str:
     return (
         '<div class="day-container" id="daban">'
-        f'<div class="day-header"><h2>{_esc(daban.get("title",""))}</h2></div>'
+        f'<div class="day-header"><h2>{_esc(_daban_title(daban.get("title","")))}</h2></div>'
         f'<div class="daban-stats" id="daban-stats">{build_daban_stats_html(daban.get("stats") or {})}</div>'
         + build_daban_sublist("竞价涨停", "daban-up-stocks", daban.get("limitUpStocks") or [])
         + build_daban_sublist("竞价跌停", "daban-down-stocks", daban.get("limitDownStocks") or [])
@@ -259,11 +264,13 @@ def build_daban_html(daban: dict) -> str:
 
 
 def build_jjlive_html(jjlive: dict) -> str:
+    panel = jjlive.get("panel") or {}
+    panel_empty = (not panel.get("available")) or (not panel.get("rows"))
     return (
-        '<div class="jjlive-view">'
+        '<div class="jjlive-view' + (' is-panel-empty' if panel_empty else '') + '">'
         '<button class="export-btn-jjlive">一键导出</button>'
         '<div class="two-days-container">'
-        + build_panel_html(jjlive["panel"])
+        + build_panel_html(panel)
         + build_day2_html(jjlive["day2"])
         + build_daban_html(jjlive["daban"])
         + "</div></div>"

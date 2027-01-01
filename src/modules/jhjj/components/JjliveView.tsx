@@ -45,9 +45,8 @@ const STATS_PAIRS: [string, string | null][] = [
   ['竞价上涨', '创业板开盘(%)'],
   ['竞价涨停总封单(亿)', '科创50开盘(%)'],
   ['隔夜最大封单(亿)', '北证50开盘(%)'],
-  // 全A指数开盘：解说词会念“全A指数开盘持平”，补进统计表以便逐项高亮
-  ['全A指数开盘(%)', null],
-  ['竞价最大封单(亿)', null],
+  // 全A指数开盘：解说词会念“全A指数开盘”，与“竞价最大封单”同排右栏，保持两栏版式并支持逐项高亮
+  ['竞价最大封单(亿)', '全A指数开盘(%)'],
   ['竞价涨幅最大板块', null],
 ];
 
@@ -87,36 +86,42 @@ function DabanStats({ stats }: { stats: Record<string, string> }): React.JSX.Ele
   if (!has) {
     return <div className="stats-empty">统计数据暂无</div>;
   }
-  // 单列渲染：每项独占一行（colSpan=2），字号可放到能容纳的最大值。
-  // 保持 STATS_PAIRS 顺序（左列项在前、右列项紧随），与源软件视觉延续。
+  // 左右两栏表格（与参考项目 updateDabanStatsUI 版式一致）：
+  // 无右栏项（如“竞价涨幅最大板块”）跨两列整行显示。
+  const renderCell = (key: string, cls: string, colSpan?: number): React.JSX.Element => (
+    <td className={`stats-td ${cls}`} colSpan={colSpan} data-stats-key={key}>
+      <span className="stats-label">{key}</span>
+      {renderStatsValue(stats[key] ?? '')}
+    </td>
+  );
   const rows: React.JSX.Element[] = [];
   STATS_PAIRS.forEach(([leftKey, rightKey]) => {
-    if (stats[leftKey] !== undefined) {
+    const hasLeft = stats[leftKey] !== undefined;
+    const hasRight = rightKey !== null && stats[rightKey] !== undefined;
+    if (!hasLeft && !hasRight) return;
+    if (rightKey === null) {
       rows.push(
-        <tr key={leftKey}>
-          <td className="stats-td stats-td-full" colSpan={2} data-stats-key={leftKey}>
-            <span className="stats-label">{leftKey}</span>
-            {renderStatsValue(stats[leftKey] ?? '')}
-          </td>
-        </tr>
+        <tr key={leftKey}>{renderCell(leftKey, 'stats-td-left stats-td-full', 2)}</tr>
       );
+      return;
     }
-    if (rightKey !== null && stats[rightKey] !== undefined) {
-      rows.push(
-        <tr key={rightKey}>
-          <td className="stats-td stats-td-full" colSpan={2} data-stats-key={rightKey}>
-            <span className="stats-label">{rightKey}</span>
-            {renderStatsValue(stats[rightKey] ?? '')}
-          </td>
-        </tr>
-      );
-    }
+    rows.push(
+      <tr key={`${leftKey}|${rightKey}`}>
+        {hasLeft ? renderCell(leftKey, 'stats-td-left') : <td className="stats-td stats-td-left" />}
+        {hasRight ? renderCell(rightKey, 'stats-td-right') : <td className="stats-td stats-td-right" />}
+      </tr>
+    );
   });
   return (
     <table className="stats-table" cellSpacing="0" cellPadding="3">
       <tbody>{rows}</tbody>
     </table>
   );
+}
+
+/** 标题日期格式：竞价解析 - YYYY-MM-DD（与参考项目一致） */
+function formatDabanTitle(title: string): string {
+  return String(title || '竞价解析').replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3');
 }
 
 function AuctionPanel({ data }: { data: JjliveData['panel'] }): React.JSX.Element {
@@ -304,7 +309,7 @@ function DabanPanel({ data }: { data: JjliveData['daban'] }): React.JSX.Element 
   return (
     <div className="day-container" id="daban">
       <div className="day-header">
-        <h2>{data.title}</h2>
+        <h2>{formatDabanTitle(data.title)}</h2>
       </div>
       <div className="daban-stats" id="daban-stats">
         <DabanStats stats={data.stats} />
@@ -396,8 +401,10 @@ export function JjliveView({
     }
   }, [highlightTargets]);
 
+  // 第一列“竞价-实时面板”无数据时（历史复盘常见），压缩第一列宽度，把空间让给竞价解析并放大字号
+  const panelEmpty = !data.panel || !data.panel.available || !(data.panel.rows?.length);
   return (
-    <div ref={rootRef} className="jjlive-view">
+    <div ref={rootRef} className={'jjlive-view' + (panelEmpty ? ' is-panel-empty' : '')}>
       <button className="export-btn-jjlive">一键导出</button>
       <div className="two-days-container">
         <AuctionPanel data={data.panel} />
