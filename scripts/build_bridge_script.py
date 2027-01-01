@@ -125,7 +125,6 @@ def build_cards(date: str, facts: dict, links: dict) -> list[dict]:
             f"全市场上涨{close.get('up')}家，涨停{close.get('limitUp')}家、跌停{close.get('limitDown')}家，"
             f"炸板率{close.get('brokenRate')}%，两市成交额{close.get('amountText')}。"
             f"{close.get('sentiment') or '市场情绪偏弱'}。"
-            f"下面按盘前纪要、集合竞价、盘面、龙虎榜、总结展望五个部分，对今天做一个完整复盘。"
         ),
         "chips": chips((f"上证 {abs(pct)}%", "bad"), (f"涨停{close.get('limitUp')} / 跌停{close.get('limitDown')}", "bad"),
                        (f"成交{close.get('amountText')}", "warn")),
@@ -141,6 +140,7 @@ def _llm_polish(cards: list[dict], facts: dict) -> list[dict]:
     sys_msg = (
         "你是A股复盘文字编辑。把开场卡解说润色为收盘后客观复盘口径，"
         "保留所有数字/股票名/板块名；删除口语词和所有语气词；禁止词：" + "、".join(FORBIDDEN) + "。"
+        "不要添加章节结构说明句（如“复盘涵盖…五个部分”）。"
         "只输出严格JSON {\"cards\":[{\"cardKey\":\"...\",\"narration\":\"...\"}]}。"
     )
     try:
