@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""生成「总结与展望」复盘解说词 script.json（4 节 + 收尾，确定性模板，无 LLM）。
+"""生成「总结与展望」复盘解说词 script.json（3 节 + 收尾，确定性模板，无 LLM）。
 
-4 节 = 市场情绪 + 上证分时 + 上证日K + 后市结构方向；收尾 = 风险提示与总结，
-并以「今天的复盘就到这里。」收束全片（全片最后一句）。
+3 节 = 上证分时 + 上证日K + 后市结构方向；收尾 = 风险提示与总结，
+并以「今天的复盘就到这里，谢谢观看。」收束全片（全片最后一句）。
 所有数字取自 views.json（shpan/docx/新浪行情，可溯源）；不含投资建议/预测词。
 
 用法: python scripts/build_script.py --date 20261225
@@ -46,18 +46,8 @@ def build_sections(views: dict) -> dict:
         return ""
 
     headline = sen.get("headline") or "冰点下杀、恐慌情绪放量发泄"
-    summary = sen.get("summary") or ""
 
-    # 段1 市场情绪
-    s1 = (
-        f"今日市场呈现{headline}的特征。"
-        f"上涨家数{mv('上涨家数')}家，涨跌比{mv('涨跌比')}；"
-        f"涨停家数{mv('涨停家数')}家，跌停家数{mv('跌停家数')}家，"
-        f"炸板率{mv('炸板率')}；连板家数{mv('连板家数')}家，成交额{mv('成交额')}。"
-        f"{summary}"
-    )
-
-    # 段2 上证分时（数字取自行情数据，与自绘分时图一致）
+    # 段1 上证分时（数字取自行情数据，与自绘分时图一致）
     open_ = fmt(idx.get("open"))
     close_ = fmt(idx.get("close"))
     chg = idx.get("change")
@@ -130,8 +120,6 @@ def build_sections(views: dict) -> dict:
     )
 
     sections = [
-        {"kind": "sentiment", "title": "市场情绪判断", "narration": s1,
-         "view": "sentiment", "focus": {"mode": "intro"}},
         {"kind": "intraday", "title": "上证指数分时", "narration": s2,
          "view": "intraday", "focus": {"mode": "full"}},
         {"kind": "kline", "title": "上证指数日K", "narration": s3,
