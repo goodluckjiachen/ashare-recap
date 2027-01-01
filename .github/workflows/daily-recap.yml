@@ -147,6 +147,12 @@ jobs:
           echo "date=${{ github.event.inputs.date }}" >> "$GITHUB_OUTPUT"
           echo "[prep] 复用 run ${{ inputs.resume_from_run }} 的 prep-${{ github.event.inputs.date }}"
 
+      - name: Overlay debug assets
+        shell: bash
+        run: |
+          if [ -d debug_assets/pmfp/public ]; then cp -r debug_assets/pmfp/public/. public/; echo "overlay public"; fi
+          if [ -d debug_assets/pmfp/data ]; then cp -r debug_assets/pmfp/data/. data/; echo "overlay data"; fi
+
       - name: Upload prep assets
         if: always()
         uses: actions/upload-artifact@v4

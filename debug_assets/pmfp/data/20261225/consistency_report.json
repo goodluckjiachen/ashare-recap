@@ -1,0 +1,119 @@
+{
+  "date": "20261225",
+  "generatedAt": "2027-01-01T11:15:17+08:00",
+  "ok": true,
+  "checks": [
+    {
+      "code": "C1",
+      "name": "pqjy 段数与叙事",
+      "ok": true,
+      "detail": "段数 6（≥5）空段 无",
+      "fatal": true
+    },
+    {
+      "code": "C1",
+      "name": "jhjj 段数与叙事",
+      "ok": true,
+      "detail": "段数 7（≥6）空段 无",
+      "fatal": true
+    },
+    {
+      "code": "C1",
+      "name": "pmfp 段数与叙事",
+      "ok": true,
+      "detail": "段数 8（≥7）空段 无",
+      "fatal": true
+    },
+    {
+      "code": "C1",
+      "name": "lhbfp 段数与叙事",
+      "ok": true,
+      "detail": "段数 8（≥7）空段 无",
+      "fatal": true
+    },
+    {
+      "code": "C1",
+      "name": "zjzhw 段数与叙事",
+      "ok": true,
+      "detail": "段数 5（≥4）空段 无",
+      "fatal": true
+    },
+    {
+      "code": "C2",
+      "name": "指数开高低收/涨跌一致",
+      "ok": true,
+      "detail": "缺失 无",
+      "fatal": true
+    },
+    {
+      "code": "C3",
+      "name": "收盘指标一致",
+      "ok": true,
+      "detail": "缺失 无",
+      "fatal": true
+    },
+    {
+      "code": "C4",
+      "name": "竞价指标一致",
+      "ok": true,
+      "detail": "缺失 无",
+      "fatal": true
+    },
+    {
+      "code": "C5",
+      "name": "龙虎榜第一名一致",
+      "ok": true,
+      "detail": "缺失 无",
+      "fatal": true
+    },
+    {
+      "code": "C6",
+      "name": "支撑/压力一致",
+      "ok": true,
+      "detail": "缺失 无",
+      "fatal": true
+    },
+    {
+      "code": "C7",
+      "name": "无投资建议/预测词",
+      "ok": true,
+      "detail": "命中 无",
+      "fatal": true
+    },
+    {
+      "code": "C8",
+      "name": "盘前/竞价视角合规",
+      "ok": true,
+      "detail": "命中 无",
+      "fatal": true
+    },
+    {
+      "code": "C9",
+      "name": "lhbfp 揭示触发词保留",
+      "ok": true,
+      "detail": "全部命中",
+      "fatal": true
+    },
+    {
+      "code": "C9b",
+      "name": "zjzhw 触发词保留",
+      "ok": true,
+      "detail": "缺失 无",
+      "fatal": false
+    },
+    {
+      "code": "C10",
+      "name": "标题无错字",
+      "ok": true,
+      "detail": "异常 无",
+      "fatal": true
+    },
+    {
+      "code": "C11",
+      "name": "A级催化全覆盖",
+      "ok": true,
+      "detail": "未覆盖 无",
+      "fatal": true
+    }
+  ]
+}

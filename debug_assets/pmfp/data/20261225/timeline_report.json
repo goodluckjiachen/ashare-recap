@@ -1,0 +1,101 @@
+{
+  "date": "20261225",
+  "generatedAt": "2027-01-01T11:16:11+08:00",
+  "fps": 30,
+  "total_frames": 42056,
+  "duration_sec": 1401.867,
+  "chapters": [
+    {
+      "id": "pqjy",
+      "no": 1,
+      "name": "盘前纪要复盘",
+      "startFrame": 1292,
+      "endFrame": 7527,
+      "voiceStart": 1292
+    },
+    {
+      "id": "jhjj",
+      "no": 2,
+      "name": "集合竞价复盘",
+      "startFrame": 7557,
+      "endFrame": 18411,
+      "voiceStart": 7557
+    },
+    {
+      "id": "pmfp",
+      "no": 3,
+      "name": "盘面复盘",
+      "startFrame": 18441,
+      "endFrame": 27371,
+      "voiceStart": 18441
+    },
+    {
+      "id": "lhbfp",
+      "no": 4,
+      "name": "龙虎榜复盘",
+      "startFrame": 27401,
+      "endFrame": 34738,
+      "voiceStart": 27401
+    },
+    {
+      "id": "zjzhw",
+      "no": 5,
+      "name": "总结展望",
+      "startFrame": 34768,
+      "endFrame": 42056,
+      "voiceStart": 34768
+    }
+  ],
+  "units": [
+    {
+      "unit": 0,
+      "frames": [
+        0,
+        1292
+      ],
+      "content": "开场卡+lead"
+    },
+    {
+      "unit": 1,
+      "frames": [
+        1292,
+        7557
+      ],
+      "content": "pqjy"
+    },
+    {
+      "unit": 2,
+      "frames": [
+        7557,
+        18441
+      ],
+      "content": "jhjj"
+    },
+    {
+      "unit": 3,
+      "frames": [
+        18441,
+        27401
+      ],
+      "content": "pmfp"
+    },
+    {
+      "unit": 4,
+      "frames": [
+        27401,
+        34768
+      ],
+      "content": "lhbfp"
+    },
+    {
+      "unit": 5,
+      "frames": [
+        34768,
+        42056
+      ],
+      "content": "zjzhw"
+    }
+  ],
+  "segment_count": 37,
+  "transition_count": 31
+}

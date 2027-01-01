@@ -1,0 +1,418 @@
+{
+  "date": "20261225",
+  "generatedAt": "2026-12-29T16:55:18+08:00",
+  "catalysts": [
+    {
+      "key": "stock:招商港口",
+      "kind": "stock",
+      "name": "招商港口",
+      "stocks": [
+        "招商港口"
+      ],
+      "note": "盘前提及个股 招商港口（高股息/大金融红利）",
+      "pq": {
+        "part": "一、大势与宏观",
+        "title": "央行释放暖意",
+        "anchor": "央行于12月25日以固定数量",
+        "why": "复盘指出大金融与高股息红利股全天抗跌，招商港口等逆势创新高，印证了MLF操作及监管稳市对资金面和情绪的托底支撑作用。"
+      },
+      "grade": "A",
+      "evidence": {
+        "pmfp": [
+          "招商港口",
+          "招商港口"
+        ],
+        "zjzhw": [
+          "招商港口",
+          "招商港口"
+        ],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": false,
+        "jhjj": false,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": true
+      }
+    },
+    {
+      "key": "theme:高股息/大金融红利",
+      "kind": "theme",
+      "name": "高股息/大金融红利",
+      "stocks": [
+        "招商港口"
+      ],
+      "note": "盘前主题 高股息/大金融红利 关联 招商港口",
+      "pq": {
+        "part": "一、大势与宏观",
+        "title": "央行释放暖意",
+        "anchor": "央行于12月25日以固定数量",
+        "why": "复盘指出大金融与高股息红利股全天抗跌，招商港口等逆势创新高，印证了MLF操作及监管稳市对资金面和情绪的托底支撑作用。"
+      },
+      "grade": "A",
+      "evidence": {
+        "pmfp": [
+          "招商港口"
+        ],
+        "zjzhw": [
+          "高股息/大金融红利",
+          "招商港口"
+        ],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": false,
+        "jhjj": false,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": true
+      }
+    },
+    {
+      "key": "theme:央行",
+      "kind": "theme",
+      "name": "央行",
+      "stocks": [
+        "招商港口"
+      ],
+      "note": "盘前主题 央行",
+      "pq": {
+        "part": "一、大势与宏观",
+        "title": "央行释放暖意",
+        "anchor": "央行于12月25日以固定数量",
+        "why": "复盘指出大金融与高股息红利股全天抗跌，招商港口等逆势创新高，印证了MLF操作及监管稳市对资金面和情绪的托底支撑作用。"
+      },
+      "grade": "A",
+      "evidence": {
+        "pmfp": [
+          "招商港口"
+        ],
+        "zjzhw": [
+          "招商港口"
+        ],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": true,
+        "jhjj": true,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": true
+      }
+    },
+    {
+      "key": "theme:MLF",
+      "kind": "theme",
+      "name": "MLF",
+      "stocks": [
+        "招商港口"
+      ],
+      "note": "盘前主题 MLF",
+      "pq": {
+        "part": "一、大势与宏观",
+        "title": "央行释放暖意",
+        "anchor": "央行于12月25日以固定数量",
+        "why": "复盘指出大金融与高股息红利股全天抗跌，招商港口等逆势创新高，印证了MLF操作及监管稳市对资金面和情绪的托底支撑作用。"
+      },
+      "grade": "A",
+      "evidence": {
+        "pmfp": [
+          "招商港口"
+        ],
+        "zjzhw": [
+          "招商港口"
+        ],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": true,
+        "jhjj": true,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": true
+      }
+    },
+    {
+      "key": "theme:招商港口",
+      "kind": "theme",
+      "name": "招商港口",
+      "stocks": [
+        "招商港口"
+      ],
+      "note": "盘前主题 招商港口",
+      "pq": {
+        "part": "一、大势与宏观",
+        "title": "央行释放暖意",
+        "anchor": "央行于12月25日以固定数量",
+        "why": "复盘指出大金融与高股息红利股全天抗跌，招商港口等逆势创新高，印证了MLF操作及监管稳市对资金面和情绪的托底支撑作用。"
+      },
+      "grade": "A",
+      "evidence": {
+        "pmfp": [
+          "招商港口",
+          "招商港口"
+        ],
+        "zjzhw": [
+          "招商港口",
+          "招商港口"
+        ],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": false,
+        "jhjj": false,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": true
+      }
+    },
+    {
+      "key": "theme:高股息",
+      "kind": "theme",
+      "name": "高股息",
+      "stocks": [
+        "招商港口"
+      ],
+      "note": "盘前主题 高股息",
+      "pq": {
+        "part": "一、大势与宏观",
+        "title": "央行释放暖意",
+        "anchor": "央行于12月25日以固定数量",
+        "why": "复盘指出大金融与高股息红利股全天抗跌，招商港口等逆势创新高，印证了MLF操作及监管稳市对资金面和情绪的托底支撑作用。"
+      },
+      "grade": "A",
+      "evidence": {
+        "pmfp": [
+          "招商港口"
+        ],
+        "zjzhw": [
+          "高股息",
+          "招商港口"
+        ],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": true,
+        "jhjj": false,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": true
+      }
+    },
+    {
+      "key": "theme:大金融",
+      "kind": "theme",
+      "name": "大金融",
+      "stocks": [
+        "招商港口"
+      ],
+      "note": "盘前主题 大金融",
+      "pq": {
+        "part": "一、大势与宏观",
+        "title": "央行释放暖意",
+        "anchor": "央行于12月25日以固定数量",
+        "why": "复盘指出大金融与高股息红利股全天抗跌，招商港口等逆势创新高，印证了MLF操作及监管稳市对资金面和情绪的托底支撑作用。"
+      },
+      "grade": "A",
+      "evidence": {
+        "pmfp": [
+          "招商港口"
+        ],
+        "zjzhw": [
+          "大金融",
+          "招商港口"
+        ],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": true,
+        "jhjj": false,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": true
+      }
+    },
+    {
+      "key": "theme:稳市",
+      "kind": "theme",
+      "name": "稳市",
+      "stocks": [
+        "招商港口"
+      ],
+      "note": "盘前主题 稳市",
+      "pq": {
+        "part": "一、大势与宏观",
+        "title": "央行释放暖意",
+        "anchor": "央行于12月25日以固定数量",
+        "why": "复盘指出大金融与高股息红利股全天抗跌，招商港口等逆势创新高，印证了MLF操作及监管稳市对资金面和情绪的托底支撑作用。"
+      },
+      "grade": "A",
+      "evidence": {
+        "pmfp": [
+          "招商港口"
+        ],
+        "zjzhw": [
+          "招商港口"
+        ],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": true,
+        "jhjj": true,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": true
+      }
+    },
+    {
+      "key": "sector:芯片",
+      "kind": "sector",
+      "name": "芯片",
+      "stocks": [],
+      "note": "盘前板块 芯片（涨停2家）",
+      "pq": {
+        "part": "二、重大产业与政策",
+        "title": "芯片多空博弈",
+        "anchor": "特朗普公开表示台积电在美国",
+        "why": "复盘显示盘中半导体板块重挫，瑞芯微跌停，敏芯股份跌超10%，验证了盘前关于出口管制压制情绪及板块内部分化的判断。"
+      },
+      "grade": "B",
+      "evidence": {
+        "pmfp": [
+          "芯片"
+        ],
+        "zjzhw": [],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": true,
+        "jhjj": true,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": false
+      }
+    },
+    {
+      "key": "theme:芯片",
+      "kind": "theme",
+      "name": "芯片",
+      "stocks": [],
+      "note": "盘前主题 芯片",
+      "pq": {
+        "part": "二、重大产业与政策",
+        "title": "芯片多空博弈",
+        "anchor": "特朗普公开表示台积电在美国",
+        "why": "复盘显示盘中半导体板块重挫，瑞芯微跌停，敏芯股份跌超10%，验证了盘前关于出口管制压制情绪及板块内部分化的判断。"
+      },
+      "grade": "B",
+      "evidence": {
+        "pmfp": [
+          "芯片"
+        ],
+        "zjzhw": [],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": true,
+        "jhjj": true,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": false
+      }
+    },
+    {
+      "key": "theme:出口",
+      "kind": "theme",
+      "name": "出口",
+      "stocks": [],
+      "note": "盘前主题 出口",
+      "pq": {
+        "part": "二、重大产业与政策",
+        "title": "芯片多空博弈",
+        "anchor": "特朗普公开表示台积电在美国",
+        "why": "复盘显示盘中半导体板块重挫，瑞芯微跌停，敏芯股份跌超10%，验证了盘前关于出口管制压制情绪及板块内部分化的判断。"
+      },
+      "grade": "B",
+      "evidence": {
+        "pmfp": [
+          "出口"
+        ],
+        "zjzhw": [],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": true,
+        "jhjj": false,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": false
+      }
+    },
+    {
+      "key": "theme:半导体",
+      "kind": "theme",
+      "name": "半导体",
+      "stocks": [],
+      "note": "盘前主题 半导体",
+      "pq": {
+        "part": "二、重大产业与政策",
+        "title": "芯片多空博弈",
+        "anchor": "特朗普公开表示台积电在美国",
+        "why": "复盘显示盘中半导体板块重挫，瑞芯微跌停，敏芯股份跌超10%，验证了盘前关于出口管制压制情绪及板块内部分化的判断。"
+      },
+      "grade": "C",
+      "evidence": {
+        "pmfp": [],
+        "zjzhw": [],
+        "lhbfp": [],
+        "jhjj": []
+      },
+      "echoHit": {
+        "pqjy": false,
+        "jhjj": false,
+        "pmfp": true,
+        "lhbfp": false,
+        "zjzhw": false
+      }
+    },
+    {
+      "key": "sector:种植业与林业",
+      "kind": "sector",
+      "name": "种植业与林业",
+      "stocks": [],
+      "note": "竞价最强板块 种植业与林业",
+      "pq": {
+        "part": "竞价",
+        "title": "竞价观察"
+      },
+      "grade": "B",
+      "evidence": {
+        "pmfp": [],
+        "zjzhw": [],
+        "lhbfp": [],
+        "jhjj": [
+          "种植业与林业"
+        ]
+      },
+      "echoHit": {
+        "pqjy": false,
+        "jhjj": false,
+        "pmfp": false,
+        "lhbfp": false,
+        "zjzhw": false
+      }
+    }
+  ]
+}

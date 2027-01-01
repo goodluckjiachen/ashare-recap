@@ -1,0 +1,1315 @@
+{
+  "date": "20261225",
+  "dateText": "2026-12-25",
+  "dateCn": "12月25日",
+  "title": "12月25日 A 股复盘",
+  "prevDate": "20261224",
+  "generatedAt": "2026-12-29T16:14:12+08:00",
+  "prev": {
+    "limitUp": 62,
+    "limitDown": 14,
+    "brokenRate": 26,
+    "lianban": 8,
+    "amountText": "1.20万亿",
+    "amountYi": 12000.0,
+    "maxBoard": 3
+  },
+  "close": {
+    "up": 771,
+    "upPrev": 2925,
+    "upDelta": -2154,
+    "ratio": "0.16",
+    "ratioPrev": "1.21",
+    "limitUp": 24,
+    "limitUpPrev": 62,
+    "limitUpDelta": -38,
+    "limitDown": 66,
+    "limitDownPrev": 14,
+    "limitDownDelta": 52,
+    "brokenRate": 38,
+    "brokenRatePrev": 26,
+    "lianban": 7,
+    "lianbanPrev": 8,
+    "amountText": "1.23万亿",
+    "amountPrevText": "1.20万亿",
+    "amountDeltaText": "+0.03万亿",
+    "amountYi": 12300.0,
+    "amountPrevYi": 12000.0,
+    "sentiment": "冰点下杀、恐慌情绪放量发泄",
+    "amountDeltaYi": 300.0,
+    "maxBoard": 4
+  },
+  "index": {
+    "sh": {
+      "open": 3577.83,
+      "high": 3600.39,
+      "low": 3555.59,
+      "close": 3557.74,
+      "prevClose": 3583.72,
+      "change": -25.99,
+      "changePct": -0.73,
+      "intradayHighTouch": 3598.28,
+      "intradayLowTouch": 3556.0,
+      "intradayHighTime": "09:39",
+      "intradayLowTime": "13:47",
+      "intradayPct": -0.72,
+      "shape": "冲高回落中阴线，反包昨日阳线（阴包阳破位），砸穿短期均线支撑"
+    }
+  },
+  "levels": {
+    "support": "3555 / 3520-3530",
+    "resistance": "3585-3600",
+    "supportText": "3555 及 3520-3530",
+    "resistanceText": "3585-3600",
+    "points": {
+      "support": [
+        {
+          "pos": "短期支撑",
+          "level": "3555（今日低点）",
+          "meaning": "日内支撑测试位"
+        },
+        {
+          "pos": "中期支撑",
+          "level": "3520-3530",
+          "meaning": "前期平台密集成交支撑区"
+        }
+      ],
+      "resistance": [
+        {
+          "pos": "短期压力",
+          "level": "3585-3598",
+          "meaning": "昨日高点与今日高点形成的压制带"
+        },
+        {
+          "pos": "中期压力",
+          "level": "3600",
+          "meaning": "整数心理关口阻力"
+        }
+      ]
+    }
+  },
+  "auction": {
+    "limitUpCount": 3,
+    "limitUpDelta": -3,
+    "limitDownCount": 10,
+    "limitDownDelta": 2,
+    "upCount": 1885,
+    "upDelta": -1338,
+    "sealAmount": 12.1,
+    "sealAmountDelta": 0.0,
+    "openPctAll": -0.11,
+    "openPctSh": -0.16,
+    "openPctSz": -0.29,
+    "openPctCyb": -0.54,
+    "openPctKc50": -1.02,
+    "openPctBz50": -0.26,
+    "limitUpStocks": [
+      {
+        "code": "002101",
+        "name": "广东鸿图",
+        "concept": "机器人",
+        "attribute": "昨2进3",
+        "changePercent": "10.01"
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "concept": "人工智能",
+        "attribute": "昨1进2",
+        "changePercent": "9.99"
+      },
+      {
+        "code": "002889",
+        "name": "东方嘉盛",
+        "concept": "芯片",
+        "attribute": "",
+        "changePercent": "10.02"
+      }
+    ],
+    "limitDownStocks": [
+      {
+        "code": "000620",
+        "name": "盈新发展",
+        "concept": "芯片",
+        "attribute": "",
+        "changePercent": "-9.73"
+      },
+      {
+        "code": "000926",
+        "name": "福星股份",
+        "concept": "房地产",
+        "attribute": "",
+        "changePercent": "-10.71"
+      },
+      {
+        "code": "605255",
+        "name": "天普股份",
+        "concept": "芯片",
+        "attribute": "",
+        "changePercent": "-9.99"
+      },
+      {
+        "code": "002146",
+        "name": "荣盛发展",
+        "concept": "房地产",
+        "attribute": "",
+        "changePercent": "-8.89"
+      },
+      {
+        "code": "001278",
+        "name": "一彬科技",
+        "concept": "机器人",
+        "attribute": "昨断板",
+        "changePercent": "-10.02"
+      },
+      {
+        "code": "603261",
+        "name": "立航科技",
+        "concept": "核电",
+        "attribute": "",
+        "changePercent": "-10.00"
+      },
+      {
+        "code": "002269",
+        "name": "美邦服饰",
+        "concept": "大消费",
+        "attribute": "",
+        "changePercent": "-9.84"
+      },
+      {
+        "code": "002221",
+        "name": "东华能源",
+        "concept": "化工",
+        "attribute": "",
+        "changePercent": "-9.88"
+      },
+      {
+        "code": "002607",
+        "name": "中公教育",
+        "concept": "人工智能",
+        "attribute": "",
+        "changePercent": "-9.73"
+      },
+      {
+        "code": "600567",
+        "name": "山鹰国际",
+        "concept": "造纸",
+        "attribute": "",
+        "changePercent": "-10.34"
+      }
+    ],
+    "day2": {
+      "date": "20261225",
+      "title": "昨日竞价封单 - 20261225",
+      "yi_zi_count": "3个",
+      "fengdan_amount": "13.14亿",
+      "stocks": [
+        {
+          "code": "002101",
+          "name": "广东鸿图",
+          "lianban": "4",
+          "seal_funds": "7.91亿",
+          "limit_up_reason": "机器人|低空小鹏汇天"
+        },
+        {
+          "code": "002104",
+          "name": "恒宝股份",
+          "lianban": "3",
+          "seal_funds": "0.39亿",
+          "limit_up_reason": "人工智能|大金融"
+        },
+        {
+          "code": "002889",
+          "name": "东方嘉盛",
+          "lianban": "1",
+          "seal_funds": "4.84亿",
+          "limit_up_reason": "芯片|东方系"
+        }
+      ]
+    },
+    "topSeal": "7.20（+0.00）",
+    "overnightTopSeal": "11.30（+0.00）",
+    "topPlate": "种植业与林业（0.37%）（昨日贵金属（0.50%））",
+    "title": "竞价解析 - 20261225"
+  },
+  "stocks": {
+    "广东鸿图": {
+      "name": "广东鸿图",
+      "board": 4,
+      "themes": [
+        "机器人",
+        "机器人轻量化+低空+一体化压铸",
+        "机器人/AI前排高标"
+      ],
+      "tags": [
+        "竞价涨停",
+        "昨日封单",
+        "收盘4连板"
+      ],
+      "lhb": null,
+      "sealFunds": "7.91亿"
+    },
+    "恒宝股份": {
+      "name": "恒宝股份",
+      "board": 3,
+      "themes": [
+        "人工智能",
+        "人工智能/数字货币、芯片/收购",
+        "机器人/AI前排高标"
+      ],
+      "tags": [
+        "竞价涨停",
+        "昨日封单",
+        "收盘3连板"
+      ],
+      "lhb": {
+        "orgNet": "5402.29万元",
+        "orgNetYi": 0.540229,
+        "orgSide": "sell",
+        "orgRank": 8
+      },
+      "sealFunds": "0.39亿"
+    },
+    "东方嘉盛": {
+      "name": "东方嘉盛",
+      "board": 1,
+      "themes": [
+        "芯片"
+      ],
+      "tags": [
+        "竞价涨停",
+        "昨日封单"
+      ],
+      "lhb": {
+        "net": "9276.01万元",
+        "netYi": 0.927601,
+        "change": "+10.02%",
+        "netType": "buy",
+        "rank": 5,
+        "coopSeats": 5
+      },
+      "sealFunds": "4.84亿"
+    },
+    "盈新发展": {
+      "name": "盈新发展",
+      "board": null,
+      "themes": [],
+      "tags": [
+        "竞价跌停"
+      ],
+      "lhb": null
+    },
+    "福星股份": {
+      "name": "福星股份",
+      "board": null,
+      "themes": [],
+      "tags": [
+        "竞价跌停"
+      ],
+      "lhb": null
+    },
+    "天普股份": {
+      "name": "天普股份",
+      "board": null,
+      "themes": [],
+      "tags": [
+        "竞价跌停"
+      ],
+      "lhb": null
+    },
+    "荣盛发展": {
+      "name": "荣盛发展",
+      "board": null,
+      "themes": [],
+      "tags": [
+        "竞价跌停"
+      ],
+      "lhb": null
+    },
+    "一彬科技": {
+      "name": "一彬科技",
+      "board": null,
+      "themes": [],
+      "tags": [
+        "竞价跌停"
+      ],
+      "lhb": null
+    },
+    "立航科技": {
+      "name": "立航科技",
+      "board": null,
+      "themes": [],
+      "tags": [
+        "竞价跌停"
+      ],
+      "lhb": null
+    },
+    "美邦服饰": {
+      "name": "美邦服饰",
+      "board": null,
+      "themes": [],
+      "tags": [
+        "竞价跌停"
+      ],
+      "lhb": null
+    },
+    "东华能源": {
+      "name": "东华能源",
+      "board": null,
+      "themes": [],
+      "tags": [
+        "竞价跌停"
+      ],
+      "lhb": null
+    },
+    "中公教育": {
+      "name": "中公教育",
+      "board": null,
+      "themes": [],
+      "tags": [
+        "竞价跌停"
+      ],
+      "lhb": null
+    },
+    "山鹰国际": {
+      "name": "山鹰国际",
+      "board": null,
+      "themes": [],
+      "tags": [
+        "竞价跌停"
+      ],
+      "lhb": null
+    },
+    "爱丽家居": {
+      "name": "爱丽家居",
+      "board": 3,
+      "themes": [
+        "人工智能/数字货币、芯片/收购"
+      ],
+      "tags": [
+        "收盘3连板"
+      ],
+      "lhb": null
+    },
+    "天融信": {
+      "name": "天融信",
+      "board": 2,
+      "themes": [
+        "AI安全、化工国企、公告/玻璃、机器人"
+      ],
+      "tags": [
+        "收盘2连板"
+      ],
+      "lhb": null
+    },
+    "大庆华科": {
+      "name": "大庆华科",
+      "board": 2,
+      "themes": [
+        "AI安全、化工国企、公告/玻璃、机器人"
+      ],
+      "tags": [
+        "收盘2连板"
+      ],
+      "lhb": null
+    },
+    "三峡新材": {
+      "name": "三峡新材",
+      "board": 2,
+      "themes": [
+        "AI安全、化工国企、公告/玻璃、机器人"
+      ],
+      "tags": [
+        "收盘2连板"
+      ],
+      "lhb": null
+    },
+    "中化装备": {
+      "name": "中化装备",
+      "board": 2,
+      "themes": [
+        "AI安全、化工国企、公告/玻璃、机器人"
+      ],
+      "tags": [
+        "收盘2连板"
+      ],
+      "lhb": null
+    },
+    "启明星辰": {
+      "name": "启明星辰",
+      "board": null,
+      "themes": [
+        "网络安全与信息技术",
+        "网络安全/自主可控"
+      ],
+      "tags": [],
+      "lhb": {
+        "net": "3.15亿元",
+        "netYi": 3.15,
+        "change": "+9.98%",
+        "netType": "buy",
+        "rank": 1,
+        "orgNet": "1.55亿元",
+        "orgNetYi": 1.55,
+        "orgSide": "buy",
+        "orgRank": 1
+      }
+    },
+    "华宏科技": {
+      "name": "华宏科技",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "1.37亿元",
+        "netYi": 1.37,
+        "change": "+9.99%",
+        "netType": "buy",
+        "rank": 2,
+        "orgNet": "4358.47万元",
+        "orgNetYi": 0.435847,
+        "orgSide": "buy",
+        "orgRank": 4
+      }
+    },
+    "国光电器": {
+      "name": "国光电器",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "1.35亿元",
+        "netYi": 1.35,
+        "change": "+0.86%",
+        "netType": "buy",
+        "rank": 3
+      }
+    },
+    "三川智慧": {
+      "name": "三川智慧",
+      "board": null,
+      "themes": [
+        "高弹性创业板/科创板标的"
+      ],
+      "tags": [],
+      "lhb": {
+        "net": "9922.99万元",
+        "netYi": 0.992299,
+        "change": "+15.03%",
+        "netType": "buy",
+        "rank": 4
+      }
+    },
+    "梅雁吉祥": {
+      "name": "梅雁吉祥",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "8118.89万元",
+        "netYi": 0.811889,
+        "change": "+10.04%",
+        "netType": "buy",
+        "rank": 6
+      }
+    },
+    "常山北明": {
+      "name": "常山北明",
+      "board": null,
+      "themes": [
+        "网络安全与信息技术"
+      ],
+      "tags": [],
+      "lhb": {
+        "net": "8062.54万元",
+        "netYi": 0.806254,
+        "change": "-9.98%",
+        "netType": "buy",
+        "rank": 7,
+        "orgNet": "1.42亿元",
+        "orgNetYi": 1.42,
+        "orgSide": "buy",
+        "orgRank": 2
+      }
+    },
+    "吉大正元": {
+      "name": "吉大正元",
+      "board": null,
+      "themes": [
+        "网络安全与信息技术",
+        "网络安全/自主可控"
+      ],
+      "tags": [],
+      "lhb": {
+        "net": "5683.70万元",
+        "netYi": 0.56837,
+        "change": "+5.99%",
+        "netType": "buy",
+        "rank": 8,
+        "orgNet": "5553.51万元",
+        "orgNetYi": 0.555351,
+        "orgSide": "buy",
+        "orgRank": 3
+      }
+    },
+    "龙蟠科技": {
+      "name": "龙蟠科技",
+      "board": null,
+      "themes": [
+        "稀土永磁/固态电池"
+      ],
+      "tags": [],
+      "lhb": {
+        "net": "4734.61万元",
+        "netYi": 0.473461,
+        "change": "+10.04%",
+        "netType": "buy",
+        "rank": 9
+      }
+    },
+    "盛邦安全": {
+      "name": "盛邦安全",
+      "board": null,
+      "themes": [
+        "网络安全与信息技术"
+      ],
+      "tags": [],
+      "lhb": {
+        "net": "3834.13万元",
+        "netYi": 0.383413,
+        "change": "+6.86%",
+        "netType": "buy",
+        "rank": 10,
+        "orgNet": "1363.61万元",
+        "orgNetYi": 0.136361,
+        "orgSide": "buy",
+        "orgRank": 8
+      }
+    },
+    "东方海洋": {
+      "name": "东方海洋",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "2.49亿元",
+        "netYi": 2.49,
+        "change": "-7.23%",
+        "netType": "sell",
+        "rank": 1,
+        "orgNet": "1.41亿元",
+        "orgNetYi": 1.41,
+        "orgSide": "sell",
+        "orgRank": 2
+      }
+    },
+    "华胜天成": {
+      "name": "华胜天成",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "2.42亿元",
+        "netYi": 2.42,
+        "change": "-0.91%",
+        "netType": "sell",
+        "rank": 2
+      }
+    },
+    "九安医疗": {
+      "name": "九安医疗",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "2.02亿元",
+        "netYi": 2.02,
+        "change": "-10.00%",
+        "netType": "sell",
+        "rank": 3,
+        "orgNet": "4234.17万元",
+        "orgNetYi": 0.423417,
+        "orgSide": "sell",
+        "orgRank": 10
+      }
+    },
+    "海能达": {
+      "name": "海能达",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "1.83亿元",
+        "netYi": 1.83,
+        "change": "-9.96%",
+        "netType": "sell",
+        "rank": 4
+      }
+    },
+    "视涯科技": {
+      "name": "视涯科技",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "1.66亿元",
+        "netYi": 1.66,
+        "change": "-16.92%",
+        "netType": "sell",
+        "rank": 5,
+        "orgNet": "2.78亿元",
+        "orgNetYi": 2.78,
+        "orgSide": "sell",
+        "orgRank": 1
+      }
+    },
+    "百花医药": {
+      "name": "百花医药",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "1.12亿元",
+        "netYi": 1.12,
+        "change": "-1.22%",
+        "netType": "sell",
+        "rank": 6
+      }
+    },
+    "荣联科技": {
+      "name": "荣联科技",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "9180.08万元",
+        "netYi": 0.918008,
+        "change": "-9.98%",
+        "netType": "sell",
+        "rank": 7,
+        "orgNet": "9751.28万元",
+        "orgNetYi": 0.975128,
+        "orgSide": "sell",
+        "orgRank": 4
+      }
+    },
+    "合富中国": {
+      "name": "合富中国",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "8340.77万元",
+        "netYi": 0.834077,
+        "change": "-0.50%",
+        "netType": "sell",
+        "rank": 8
+      }
+    },
+    "二六三": {
+      "name": "二六三",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "7230.41万元",
+        "netYi": 0.723041,
+        "change": "-3.91%",
+        "netType": "sell",
+        "rank": 9,
+        "orgNet": "5638.82万元",
+        "orgNetYi": 0.563882,
+        "orgSide": "sell",
+        "orgRank": 7
+      }
+    },
+    "ST太重": {
+      "name": "ST太重",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "net": "6571.90万元",
+        "netYi": 0.65719,
+        "change": "-10.04%",
+        "netType": "sell",
+        "rank": 10
+      }
+    },
+    "尚水智能": {
+      "name": "尚水智能",
+      "board": null,
+      "themes": [
+        "高弹性创业板/科创板标的"
+      ],
+      "tags": [],
+      "lhb": {
+        "orgNet": "2619.72万元",
+        "orgNetYi": 0.261972,
+        "orgSide": "buy",
+        "orgRank": 5
+      }
+    },
+    "众泰汽车": {
+      "name": "众泰汽车",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "orgNet": "2536.04万元",
+        "orgNetYi": 0.253604,
+        "orgSide": "buy",
+        "orgRank": 6
+      }
+    },
+    "林平发展": {
+      "name": "林平发展",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "orgNet": "1666.52万元",
+        "orgNetYi": 0.166652,
+        "orgSide": "buy",
+        "orgRank": 7
+      }
+    },
+    "泓毅股份": {
+      "name": "泓毅股份",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "orgNet": "705.71万元",
+        "orgNetYi": 0.070571,
+        "orgSide": "buy",
+        "orgRank": 9
+      }
+    },
+    "华东重机": {
+      "name": "华东重机",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "orgNet": "466.80万元",
+        "orgNetYi": 0.04668,
+        "orgSide": "buy",
+        "orgRank": 10
+      }
+    },
+    "粤宏远A": {
+      "name": "粤宏远A",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "orgNet": "1.07亿元",
+        "orgNetYi": 1.07,
+        "orgSide": "sell",
+        "orgRank": 3
+      }
+    },
+    "天圣制药": {
+      "name": "天圣制药",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "orgNet": "8100.84万元",
+        "orgNetYi": 0.810084,
+        "orgSide": "sell",
+        "orgRank": 5
+      }
+    },
+    "珂玛科技": {
+      "name": "珂玛科技",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "orgNet": "5884.13万元",
+        "orgNetYi": 0.588413,
+        "orgSide": "sell",
+        "orgRank": 6
+      }
+    },
+    "科森科技": {
+      "name": "科森科技",
+      "board": null,
+      "themes": [],
+      "tags": [],
+      "lhb": {
+        "orgNet": "4494.50万元",
+        "orgNetYi": 0.44945,
+        "orgSide": "sell",
+        "orgRank": 9
+      }
+    },
+    "盛和资源": {
+      "name": "盛和资源",
+      "board": null,
+      "themes": [
+        "稀土永磁/固态电池"
+      ],
+      "tags": [],
+      "lhb": null
+    },
+    "科恒股份": {
+      "name": "科恒股份",
+      "board": null,
+      "themes": [
+        "稀土永磁/固态电池"
+      ],
+      "tags": [],
+      "lhb": null
+    },
+    "招商港口": {
+      "name": "招商港口",
+      "board": null,
+      "themes": [
+        "高股息/大金融红利"
+      ],
+      "tags": [],
+      "lhb": null
+    },
+    "中信银行": {
+      "name": "中信银行",
+      "board": null,
+      "themes": [
+        "高股息/大金融红利"
+      ],
+      "tags": [],
+      "lhb": null
+    }
+  },
+  "lhb": {
+    "topNetBuy": [
+      {
+        "rank": 1,
+        "name": "启明星辰",
+        "net": "3.15亿元",
+        "netYi": 3.15,
+        "change": "+9.98%"
+      },
+      {
+        "rank": 2,
+        "name": "华宏科技",
+        "net": "1.37亿元",
+        "netYi": 1.37,
+        "change": "+9.99%"
+      },
+      {
+        "rank": 3,
+        "name": "国光电器",
+        "net": "1.35亿元",
+        "netYi": 1.35,
+        "change": "+0.86%"
+      },
+      {
+        "rank": 4,
+        "name": "三川智慧",
+        "net": "9922.99万元",
+        "netYi": 0.992299,
+        "change": "+15.03%"
+      },
+      {
+        "rank": 5,
+        "name": "东方嘉盛",
+        "net": "9276.01万元",
+        "netYi": 0.927601,
+        "change": "+10.02%"
+      }
+    ],
+    "topNetSell": [
+      {
+        "rank": 1,
+        "name": "东方海洋",
+        "net": "2.49亿元",
+        "netYi": 2.49,
+        "change": "-7.23%"
+      },
+      {
+        "rank": 2,
+        "name": "华胜天成",
+        "net": "2.42亿元",
+        "netYi": 2.42,
+        "change": "-0.91%"
+      },
+      {
+        "rank": 3,
+        "name": "九安医疗",
+        "net": "2.02亿元",
+        "netYi": 2.02,
+        "change": "-10.00%"
+      },
+      {
+        "rank": 4,
+        "name": "海能达",
+        "net": "1.83亿元",
+        "netYi": 1.83,
+        "change": "-9.96%"
+      },
+      {
+        "rank": 5,
+        "name": "视涯科技",
+        "net": "1.66亿元",
+        "netYi": 1.66,
+        "change": "-16.92%"
+      }
+    ],
+    "orgBuy": [
+      {
+        "rank": 1,
+        "name": "启明星辰",
+        "net": "1.55亿元",
+        "netYi": 1.55,
+        "change": "+9.98%"
+      },
+      {
+        "rank": 2,
+        "name": "常山北明",
+        "net": "1.42亿元",
+        "netYi": 1.42,
+        "change": "-9.98%"
+      },
+      {
+        "rank": 3,
+        "name": "吉大正元",
+        "net": "5553.51万元",
+        "netYi": 0.555351,
+        "change": "+5.99%"
+      },
+      {
+        "rank": 4,
+        "name": "华宏科技",
+        "net": "4358.47万元",
+        "netYi": 0.435847,
+        "change": "+9.99%"
+      },
+      {
+        "rank": 5,
+        "name": "尚水智能",
+        "net": "2619.72万元",
+        "netYi": 0.261972,
+        "change": "+8.27%"
+      }
+    ],
+    "orgSell": [
+      {
+        "rank": 1,
+        "name": "视涯科技",
+        "net": "2.78亿元",
+        "netYi": 2.78,
+        "change": "-16.92%"
+      },
+      {
+        "rank": 2,
+        "name": "东方海洋",
+        "net": "1.41亿元",
+        "netYi": 1.41,
+        "change": "-7.23%"
+      },
+      {
+        "rank": 3,
+        "name": "粤宏远A",
+        "net": "1.07亿元",
+        "netYi": 1.07,
+        "change": "-2.17%"
+      },
+      {
+        "rank": 4,
+        "name": "荣联科技",
+        "net": "9751.28万元",
+        "netYi": 0.975128,
+        "change": "-9.98%"
+      },
+      {
+        "rank": 5,
+        "name": "天圣制药",
+        "net": "8100.84万元",
+        "netYi": 0.810084,
+        "change": "+4.60%"
+      }
+    ],
+    "leaders": [
+      "启明星辰",
+      "华宏科技",
+      "三川智慧"
+    ],
+    "exits": [
+      "东方海洋",
+      "九安医疗",
+      "海能达",
+      "视涯科技"
+    ],
+    "coop": [
+      {
+        "target": "东方嘉盛",
+        "seats": [
+          "东方证券无锡梁清路",
+          "国泰海通上海松江区中山东路",
+          "国泰海通南京金融城",
+          "国泰海通上海江苏路",
+          "开源证券西安西大街"
+        ],
+        "note": "形成高度协同合力，共同封住涨停"
+      }
+    ],
+    "resonance": [
+      {
+        "direction": "网络安全与信息技术",
+        "stocks": [
+          "启明星辰",
+          "吉大正元",
+          "盛邦安全",
+          "常山北明"
+        ],
+        "note": "该方向是12月25日机构与游资共振最强的主线。启明星辰获得机构（1.55亿元）与开源证券西安西大街等游资合力抢筹攻至涨停；吉大正元、盛邦安全也获得机构净买入助推。"
+      },
+      {
+        "direction": "高弹性创业板/科创板标的",
+        "stocks": [
+          "三川智慧",
+          "尚水智能"
+        ],
+        "note": "三川智慧获国泰海通上海江苏路主导大幅拉升15.03%；尚水智能获机构净买入2619.72万元，资金对高弹性溢价标的保持关注。"
+      }
+    ],
+    "reasons": [
+      {
+        "name": "日跌幅偏离值达7%",
+        "count": 12
+      },
+      {
+        "name": "日换手率达20%",
+        "count": 12
+      },
+      {
+        "name": "日振幅值达15%",
+        "count": 10
+      },
+      {
+        "name": "日涨幅偏离值达7%",
+        "count": 9
+      },
+      {
+        "name": "累计涨幅偏离达20%",
+        "count": 7
+      }
+    ]
+  },
+  "sectors": [
+    {
+      "rank": "1",
+      "name": "人工智能",
+      "limitUpCount": 8,
+      "height": "3连板",
+      "rating": "★★★☆（相对抗跌，梯队完备）"
+    },
+    {
+      "rank": "2",
+      "name": "稀土永磁",
+      "limitUpCount": 3,
+      "height": "首板",
+      "rating": "★★☆（低位避险，首板试盘）"
+    },
+    {
+      "rank": "3",
+      "name": "电池",
+      "limitUpCount": 3,
+      "height": "首板",
+      "rating": "★★☆（超跌反弹，观察续航）"
+    },
+    {
+      "rank": "4",
+      "name": "机器人",
+      "limitUpCount": 2,
+      "height": "4连板",
+      "rating": "★★★（高标抱团，跟风较弱）"
+    },
+    {
+      "rank": "5",
+      "name": "芯片",
+      "limitUpCount": 2,
+      "height": "3连板",
+      "rating": "★★☆（个股独立行情）"
+    }
+  ],
+  "resonance": {
+    "strong": [
+      {
+        "name": "稀土永磁",
+        "link": "全天逆向，逆势拉升",
+        "logic": "高盛上调稀土供应缺口预测，盛和资源、科恒股份等涨停",
+        "strength": "⭐⭐⭐⭐⭐"
+      },
+      {
+        "name": "电池/固态电池",
+        "link": "全天逆向，局部大涨",
+        "logic": "丰田全固态电池按期推进并进入生产准备阶段，维科技术、龙蟠科技涨停",
+        "strength": "⭐⭐⭐⭐"
+      },
+      {
+        "name": "大金融/高股息",
+        "link": "全天抗跌，支撑指数",
+        "logic": "财政部明确2027年财政政策更加积极有效，招商港口、中信银行等多股创历史新高",
+        "strength": "⭐⭐⭐"
+      }
+    ],
+    "weak": [
+      {
+        "name": "机器人概念",
+        "link": "共振杀跌，情绪崩塌",
+        "logic": "一彬科技、远大智能、襄阳轴承、奋达科技等多股批量跌停",
+        "strength": "板块多股跌停"
+      },
+      {
+        "name": "半导体/芯片",
+        "link": "共振杀跌，大幅重挫",
+        "logic": "敏芯股份、珂玛科技跌超10%，瑞芯微跌停，获利盘集中兑现",
+        "strength": "板块-3%~-5%"
+      },
+      {
+        "name": "AI应用/AI视频",
+        "link": "共振杀跌，跌幅居前",
+        "logic": "华是科技、华智数媒跌超10%，龙版传媒、德才股份跌停",
+        "strength": "板块跌幅居前"
+      },
+      {
+        "name": "房地产",
+        "link": "共振杀跌，破位下行",
+        "logic": "荣盛发展、盈新发展、福星股份、栖霞建设等多股封跌停",
+        "strength": "板块多股跌停"
+      }
+    ]
+  },
+  "news": [
+    {
+      "time": "09:17",
+      "title": "人民日报发表评论文章称美国出口管制将成为中国科技创新突破阶梯",
+      "impact": "提升市场对自主可控概念的关注度，但面对外部管制加码预期，科技硬件短期仍面临一定获利回吐压力"
+    },
+    {
+      "time": "10:42",
+      "title": "台积电先进制程产能利用率飙至97%，计划2027年提价5%-10%",
+      "impact": "凸显全球算力需求强劲，但A股芯片半导体受资金高低切换影响跟涨乏力，午后随大盘震荡下行"
+    },
+    {
+      "time": "11:05",
+      "title": "丰田表示全固态电池研发按既定时间推进，已进入生产准备阶段",
+      "impact": "直接刺激固态电池/电池产业链逆势走强，维科技术、龙蟠科技、科恒股份等纷纷拉升封板"
+    },
+    {
+      "time": "11:38",
+      "title": "财政部表示2027年财政政策更加积极有效，扩大支出规模",
+      "impact": "稳定中长期宏观经济预期，对大金融、高股息红利股及蓝筹标的形成托底支撑，招商港口等创新高"
+    },
+    {
+      "time": "14:08",
+      "title": "上期所欧线集运主力合约大跌7%",
+      "impact": "期现联动影响下，航运与周期板块午后情绪承压"
+    }
+  ],
+  "outlook": {
+    "structure": "资金聚焦网络安全/自主可控主线，机器人高标抱团；稀土永磁、固态电池低位试盘；高股息/大金融红利避险托底",
+    "directions": [
+      {
+        "name": "网络安全/自主可控",
+        "stocks": [
+          "启明星辰",
+          "吉大正元"
+        ],
+        "note": "机构与游资资金共振，网安自主可控主线，机构资金集中流入"
+      },
+      {
+        "name": "机器人/AI前排高标",
+        "stocks": [
+          "广东鸿图",
+          "恒宝股份"
+        ],
+        "note": "高标抱团，短线情绪试金石，但板块跟风较弱"
+      },
+      {
+        "name": "稀土永磁/固态电池",
+        "stocks": [
+          "盛和资源",
+          "龙蟠科技",
+          "科恒股份"
+        ],
+        "note": "低位首板试盘，超跌反弹与消息面刺激方向"
+      },
+      {
+        "name": "高股息/大金融红利",
+        "stocks": [
+          "招商港口",
+          "中信银行"
+        ],
+        "note": "财政政策托底，避险防守与低估值蓝筹"
+      }
+    ],
+    "strategies": [
+      {
+        "kind": "short",
+        "title": "短线策略",
+        "tagline": "博弈主线与情绪试金石",
+        "items": [
+          {
+            "label": "主攻",
+            "text": "网络安全/自主可控，机构游资共振，启明星辰、吉大正元低位首板晋级"
+          },
+          {
+            "label": "情绪试金石",
+            "text": "机器人/AI前排高标抱团，广东鸿图4板、恒宝股份3板，板块跟风偏弱"
+          },
+          {
+            "label": "轮动",
+            "text": "稀土永磁、固态电池低位首板；高股息/大金融红利避险防守"
+          }
+        ],
+        "risk": "高位破位杀跌、高换手退潮股承压，孤立中位断板股与盲目打板风险高"
+      },
+      {
+        "kind": "mid",
+        "title": "中线策略",
+        "tagline": "确定性方向与修复价值",
+        "items": [
+          {
+            "label": "自主可控",
+            "text": "网络安全/信息技术底层核心，启明星辰，受益安全政策与国产替代"
+          },
+          {
+            "label": "红利财政",
+            "text": "低估值大金融、交通运输与高股息蓝筹，招商港口，财政政策托底"
+          },
+          {
+            "label": "新材料",
+            "text": "固态电池/新材料产业化临近，产业链确定性龙头"
+          }
+        ],
+        "risk": ""
+      }
+    ],
+    "risks": [
+      {
+        "title": "高位跌停潮持续扩散",
+        "desc": "当日跌停66家，炸板率38%，高位补跌与退潮风险集中释放",
+        "level": "high"
+      },
+      {
+        "title": "机构筹码派发",
+        "desc": "视涯科技、东方海洋等高位股遭机构大幅净卖出，筹码派发压力大",
+        "level": "mid"
+      },
+      {
+        "title": "量能配合不足",
+        "desc": "1.23万亿成交额微幅放量杀跌，反弹缺乏量能配合易承压",
+        "level": "mid"
+      }
+    ],
+    "support": "3530-3550",
+    "resistance": "3580"
+  },
+  "catalysts": [],
+  "factsDigest": "548411a00a322d23"
+}

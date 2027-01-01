@@ -1,0 +1,20 @@
+{
+  "date": "20261225",
+  "generatedAt": "2026-12-29T16:55:18+08:00",
+  "catalystCount": 13,
+  "gradeCounts": {
+    "A": 8,
+    "B": 4,
+    "C": 1
+  },
+  "aCovered": 8,
+  "aTotal": 8,
+  "uncoveredA": [],
+  "echoHit": {
+    "pqjy": 8,
+    "jhjj": 5,
+    "pmfp": 12,
+    "lhbfp": 0,
+    "zjzhw": 8
+  }
+}

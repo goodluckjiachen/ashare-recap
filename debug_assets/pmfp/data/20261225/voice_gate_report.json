@@ -1,0 +1,49 @@
+{
+  "date": "20261225",
+  "generatedAt": "2027-01-01T11:15:16+08:00",
+  "ok": true,
+  "checks": [
+    {
+      "code": "G1",
+      "name": "段落字数 25–1000",
+      "ok": true,
+      "detail": "异常 无",
+      "fatal": true
+    },
+    {
+      "code": "G2",
+      "name": "总时长估算 16.5–27 分钟",
+      "ok": true,
+      "detail": "约 22.7 分钟（5727 字）",
+      "fatal": true
+    },
+    {
+      "code": "G3",
+      "name": "段间无高相似重复",
+      "ok": true,
+      "detail": "异常 无",
+      "fatal": false
+    },
+    {
+      "code": "G4",
+      "name": "无超长单句(≤60字)",
+      "ok": true,
+      "detail": "异常 无",
+      "fatal": true
+    },
+    {
+      "code": "G5",
+      "name": "LLM 抽样复核",
+      "ok": true,
+      "detail": "LLM 复核未启用",
+      "fatal": false
+    },
+    {
+      "code": "G6",
+      "name": "全片无语气词",
+      "ok": true,
+      "detail": "异常 无",
+      "fatal": true
+    }
+  ]
+}
