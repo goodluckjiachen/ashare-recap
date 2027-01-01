@@ -1,7 +1,7 @@
 {
   "date": "20261225",
   "title": "12月25日 A 股复盘",
-  "durationInFrames": 34640,
+  "durationInFrames": 34435,
   "fps": 30,
   "width": 1920,
   "height": 1080,
@@ -12,41 +12,41 @@
       "id": "pqjy",
       "no": 1,
       "name": "盘前纪要复盘",
-      "startFrame": 1211,
-      "endFrame": 4550,
-      "voiceStart": 1211
+      "startFrame": 1006,
+      "endFrame": 4345,
+      "voiceStart": 1006
     },
     {
       "id": "jhjj",
       "no": 2,
       "name": "集合竞价复盘",
-      "startFrame": 4580,
-      "endFrame": 9413,
-      "voiceStart": 4580
+      "startFrame": 4375,
+      "endFrame": 9208,
+      "voiceStart": 4375
     },
     {
       "id": "pmfp",
       "no": 3,
       "name": "盘面复盘",
-      "startFrame": 9443,
-      "endFrame": 18373,
-      "voiceStart": 9443
+      "startFrame": 9238,
+      "endFrame": 18168,
+      "voiceStart": 9238
     },
     {
       "id": "lhbfp",
       "no": 4,
       "name": "龙虎榜复盘",
-      "startFrame": 18403,
-      "endFrame": 26856,
-      "voiceStart": 18403
+      "startFrame": 18198,
+      "endFrame": 26651,
+      "voiceStart": 18198
     },
     {
       "id": "zjzhw",
       "no": 5,
       "name": "总结展望",
-      "startFrame": 26886,
-      "endFrame": 34640,
-      "voiceStart": 26886
+      "startFrame": 26681,
+      "endFrame": 34435,
+      "voiceStart": 26681
     }
   ],
   "segments": [
@@ -55,7 +55,7 @@
       "kind": "opening",
       "chapter": "开场",
       "title": "今日总览",
-      "narration": "12月25日A股市场表现：市场弱势整理，上证指数收于3557.74点，下跌25.99点，跌幅0.73%，盘中最高3600.39点、最低3555.59点。全市场上涨771家，涨停24家、跌停66家，炸板率38%，两市成交额1.23万亿。盘面显示冰点下杀、恐慌情绪放量释放。复盘涵盖盘前纪要、集合竞价、盘面、龙虎榜、总结展望五个部分。",
+      "narration": "12月25日A股市场表现：市场弱势整理，上证指数收于3557.74点，下跌25.99点，跌幅0.73%，盘中最高3600.39点、最低3555.59点。全市场上涨771家，涨停24家、跌停66家，炸板率38%，两市成交额1.23万亿。盘面显示冰点下杀、恐慌情绪放量释放。",
       "chips": [
         {
           "label": "上证 0.73%",
@@ -105,20 +105,20 @@
       },
       "module": "card",
       "audioSrc": "data/20261225/audio/card_00.mp3",
-      "audioFrames": 1127,
-      "durationFrames": 1181,
+      "audioFrames": 922,
+      "durationFrames": 976,
       "cues": [
         {
           "text": "12月25日A股市场表现",
           "raw": "12月25日A股市场表现：",
           "start_frame": 0,
-          "end_frame": 94,
+          "end_frame": 93,
           "weight": 12.35
         },
         {
           "text": "市场弱势整理，上证指数收于3557.74点",
           "raw": "市场弱势整理，上证指数收于3557.74点，",
-          "start_frame": 94,
+          "start_frame": 93,
           "end_frame": 245,
           "weight": 20.05
         },
@@ -126,78 +126,57 @@
           "text": "下跌25.99点",
           "raw": "下跌25.99点，",
           "start_frame": 245,
-          "end_frame": 304,
+          "end_frame": 303,
           "weight": 7.7
         },
         {
           "text": "跌幅0.73%",
           "raw": "跌幅0.73%，",
-          "start_frame": 304,
-          "end_frame": 355,
+          "start_frame": 303,
+          "end_frame": 354,
           "weight": 6.7
         },
         {
           "text": "盘中最高3600.39点",
           "raw": "盘中最高3600.39点、",
-          "start_frame": 355,
-          "end_frame": 443,
+          "start_frame": 354,
+          "end_frame": 442,
           "weight": 11.7
         },
         {
           "text": "最低3555.59点",
           "raw": "最低3555.59点。",
-          "start_frame": 443,
-          "end_frame": 517,
+          "start_frame": 442,
+          "end_frame": 515,
           "weight": 9.7
         },
         {
           "text": "全市场上涨771家",
           "raw": "全市场上涨771家，",
-          "start_frame": 517,
-          "end_frame": 588,
+          "start_frame": 515,
+          "end_frame": 586,
           "weight": 9.35
         },
         {
           "text": "涨停24家、跌停66家",
           "raw": "涨停24家、跌停66家，",
-          "start_frame": 588,
-          "end_frame": 669,
+          "start_frame": 586,
+          "end_frame": 667,
           "weight": 10.7
         },
         {
           "text": "炸板率38%，两市成交额1.23万亿",
           "raw": "炸板率38%，两市成交额1.23万亿。",
-          "start_frame": 669,
-          "end_frame": 798,
+          "start_frame": 667,
+          "end_frame": 796,
           "weight": 17.05
         },
         {
           "text": "盘面显示冰点下杀、恐慌情绪放量释放",
           "raw": "盘面显示冰点下杀、恐慌情绪放量释放。",
-          "start_frame": 798,
-          "end_frame": 924,
+          "start_frame": 796,
+          "end_frame": 922,
           "weight": 16.7
-        },
-        {
-          "text": "复盘涵盖盘前纪要",
-          "raw": "复盘涵盖盘前纪要、",
-          "start_frame": 924,
-          "end_frame": 988,
-          "weight": 8.35
-        },
-        {
-          "text": "集合竞价、盘面、龙虎榜",
-          "raw": "集合竞价、盘面、龙虎榜、",
-          "start_frame": 988,
-          "end_frame": 1064,
-          "weight": 10.05
-        },
-        {
-          "text": "总结展望五个部分",
-          "raw": "总结展望五个部分。",
-          "start_frame": 1064,
-          "end_frame": 1127,
-          "weight": 8.35
         }
       ],
       "revealAt": 12,
@@ -217,7 +196,7 @@
       "hlEnd": 7,
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/pqjy_00.mp3",
-      "voiceStart": 1211,
+      "voiceStart": 1006,
       "audioFrames": 611,
       "durationFrames": 611,
       "cues": [
@@ -280,7 +259,7 @@
       "hlEnd": 19,
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/pqjy_01.mp3",
-      "voiceStart": 1900,
+      "voiceStart": 1695,
       "audioFrames": 503,
       "durationFrames": 503,
       "cues": [
@@ -325,7 +304,7 @@
       "hlEnd": 122,
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/pqjy_02.mp3",
-      "voiceStart": 2481,
+      "voiceStart": 2276,
       "audioFrames": 476,
       "durationFrames": 476,
       "cues": [
@@ -364,7 +343,7 @@
       "hlEnd": 132,
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/pqjy_03.mp3",
-      "voiceStart": 3035,
+      "voiceStart": 2830,
       "audioFrames": 418,
       "durationFrames": 418,
       "cues": [
@@ -403,7 +382,7 @@
       "hlEnd": 136,
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/pqjy_04.mp3",
-      "voiceStart": 3531,
+      "voiceStart": 3326,
       "audioFrames": 404,
       "durationFrames": 404,
       "cues": [
@@ -448,7 +427,7 @@
       "hlEnd": 142,
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/pqjy_05.mp3",
-      "voiceStart": 4013,
+      "voiceStart": 3808,
       "audioFrames": 492,
       "durationFrames": 492,
       "cues": [
@@ -502,7 +481,7 @@
       "hlEnd": null,
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/jhjj_00.mp3",
-      "voiceStart": 4580,
+      "voiceStart": 4375,
       "audioFrames": 385,
       "durationFrames": 385,
       "cues": [
@@ -561,7 +540,7 @@
       "hlEnd": null,
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/jhjj_01.mp3",
-      "voiceStart": 5043,
+      "voiceStart": 4838,
       "audioFrames": 430,
       "durationFrames": 430,
       "cues": [
@@ -608,7 +587,7 @@
       "hlEnd": null,
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/jhjj_02.mp3",
-      "voiceStart": 5551,
+      "voiceStart": 5346,
       "audioFrames": 402,
       "durationFrames": 402,
       "cues": [
@@ -661,7 +640,7 @@
       "hlEnd": 22,
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/jhjj_03.mp3",
-      "voiceStart": 6031,
+      "voiceStart": 5826,
       "audioFrames": 616,
       "durationFrames": 616,
       "cues": [
@@ -709,7 +688,7 @@
       "hlEnd": 28,
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/jhjj_04.mp3",
-      "voiceStart": 6725,
+      "voiceStart": 6520,
       "audioFrames": 561,
       "durationFrames": 561,
       "cues": [
@@ -757,7 +736,7 @@
       "hlEnd": 39,
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/jhjj_05.mp3",
-      "voiceStart": 7364,
+      "voiceStart": 7159,
       "audioFrames": 560,
       "durationFrames": 560,
       "cues": [
@@ -811,7 +790,7 @@
       "hlEnd": 49,
       "audioFile": "seg_06.mp3",
       "audioSrc": "data/20261225/audio/jhjj_06.mp3",
-      "voiceStart": 8002,
+      "voiceStart": 7797,
       "audioFrames": 648,
       "durationFrames": 648,
       "cues": [
@@ -877,7 +856,7 @@
       "hlEnd": 62,
       "audioFile": "seg_07.mp3",
       "audioSrc": "data/20261225/audio/jhjj_07.mp3",
-      "voiceStart": 8728,
+      "voiceStart": 8523,
       "audioFrames": 640,
       "durationFrames": 640,
       "cues": [
@@ -928,7 +907,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/pmfp_00.mp3",
-      "voiceStart": 9443,
+      "voiceStart": 9238,
       "audioFrames": 1119,
       "durationFrames": 1119,
       "cues": [
@@ -997,7 +976,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/pmfp_01.mp3",
-      "voiceStart": 10610,
+      "voiceStart": 10405,
       "audioFrames": 826,
       "durationFrames": 826,
       "cues": [
@@ -1060,7 +1039,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/pmfp_02.mp3",
-      "voiceStart": 11484,
+      "voiceStart": 11279,
       "audioFrames": 1045,
       "durationFrames": 1045,
       "cues": [
@@ -1135,7 +1114,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/pmfp_03.mp3",
-      "voiceStart": 12577,
+      "voiceStart": 12372,
       "audioFrames": 2742,
       "durationFrames": 2742,
       "cues": [
@@ -1324,7 +1303,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/pmfp_04.mp3",
-      "voiceStart": 15367,
+      "voiceStart": 15162,
       "audioFrames": 660,
       "durationFrames": 660,
       "cues": [
@@ -1394,7 +1373,7 @@
       },
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/pmfp_05.mp3",
-      "voiceStart": 16075,
+      "voiceStart": 15870,
       "audioFrames": 891,
       "durationFrames": 891,
       "cues": [
@@ -1463,7 +1442,7 @@
       },
       "audioFile": "seg_06.mp3",
       "audioSrc": "data/20261225/audio/pmfp_06.mp3",
-      "voiceStart": 17014,
+      "voiceStart": 16809,
       "audioFrames": 762,
       "durationFrames": 762,
       "cues": [
@@ -1532,7 +1511,7 @@
       },
       "audioFile": "seg_07.mp3",
       "audioSrc": "data/20261225/audio/pmfp_07.mp3",
-      "voiceStart": 17824,
+      "voiceStart": 17619,
       "audioFrames": 504,
       "durationFrames": 504,
       "cues": [
@@ -1583,7 +1562,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_00.mp3",
-      "voiceStart": 18403,
+      "voiceStart": 18198,
       "audioFrames": 800,
       "durationFrames": 800,
       "cues": [
@@ -1658,7 +1637,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_01.mp3",
-      "voiceStart": 19251,
+      "voiceStart": 19046,
       "audioFrames": 712,
       "durationFrames": 712,
       "cues": [
@@ -1727,7 +1706,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_02.mp3",
-      "voiceStart": 20011,
+      "voiceStart": 19806,
       "audioFrames": 749,
       "durationFrames": 749,
       "cues": [
@@ -1796,7 +1775,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_03.mp3",
-      "voiceStart": 20808,
+      "voiceStart": 20603,
       "audioFrames": 811,
       "durationFrames": 811,
       "cues": [
@@ -1871,7 +1850,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_04.mp3",
-      "voiceStart": 21667,
+      "voiceStart": 21462,
       "audioFrames": 985,
       "durationFrames": 985,
       "cues": [
@@ -1940,7 +1919,7 @@
       },
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_05.mp3",
-      "voiceStart": 22700,
+      "voiceStart": 22495,
       "audioFrames": 1150,
       "durationFrames": 1150,
       "cues": [
@@ -2033,7 +2012,7 @@
       },
       "audioFile": "seg_06.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_06.mp3",
-      "voiceStart": 23898,
+      "voiceStart": 23693,
       "audioFrames": 476,
       "durationFrames": 476,
       "cues": [
@@ -2084,7 +2063,7 @@
       },
       "audioFile": "seg_07.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_07.mp3",
-      "voiceStart": 24422,
+      "voiceStart": 24217,
       "audioFrames": 2389,
       "durationFrames": 2389,
       "cues": [
@@ -2237,7 +2216,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_00.mp3",
-      "voiceStart": 26886,
+      "voiceStart": 26681,
       "audioFrames": 2338,
       "durationFrames": 2338,
       "cues": [
@@ -2426,7 +2405,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_01.mp3",
-      "voiceStart": 29272,
+      "voiceStart": 29067,
       "audioFrames": 874,
       "durationFrames": 874,
       "cues": [
@@ -2507,7 +2486,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_02.mp3",
-      "voiceStart": 30194,
+      "voiceStart": 29989,
       "audioFrames": 820,
       "durationFrames": 820,
       "cues": [
@@ -2582,7 +2561,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_03.mp3",
-      "voiceStart": 31062,
+      "voiceStart": 30857,
       "audioFrames": 1986,
       "durationFrames": 1986,
       "cues": [
@@ -2735,7 +2714,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_04.mp3",
-      "voiceStart": 33096,
+      "voiceStart": 32891,
       "audioFrames": 1499,
       "durationFrames": 1499,
       "cues": [
@@ -2844,301 +2823,301 @@
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 1822,
-      "scrollStart": 1846,
-      "scrollEnd": 1894,
-      "settleEnd": 1900,
-      "nextStart": 1900,
+      "holdStart": 1617,
+      "scrollStart": 1641,
+      "scrollEnd": 1689,
+      "settleEnd": 1695,
+      "nextStart": 1695,
       "module": "pqjy"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 2403,
-      "scrollStart": 2427,
-      "scrollEnd": 2475,
-      "settleEnd": 2481,
-      "nextStart": 2481,
+      "holdStart": 2198,
+      "scrollStart": 2222,
+      "scrollEnd": 2270,
+      "settleEnd": 2276,
+      "nextStart": 2276,
       "module": "pqjy"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 2957,
-      "scrollStart": 2981,
-      "scrollEnd": 3029,
-      "settleEnd": 3035,
-      "nextStart": 3035,
+      "holdStart": 2752,
+      "scrollStart": 2776,
+      "scrollEnd": 2824,
+      "settleEnd": 2830,
+      "nextStart": 2830,
       "module": "pqjy"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 3453,
-      "scrollStart": 3477,
-      "scrollEnd": 3525,
-      "settleEnd": 3531,
-      "nextStart": 3531,
+      "holdStart": 3248,
+      "scrollStart": 3272,
+      "scrollEnd": 3320,
+      "settleEnd": 3326,
+      "nextStart": 3326,
       "module": "pqjy"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 3935,
-      "scrollStart": 3959,
-      "scrollEnd": 4007,
-      "settleEnd": 4013,
-      "nextStart": 4013,
+      "holdStart": 3730,
+      "scrollStart": 3754,
+      "scrollEnd": 3802,
+      "settleEnd": 3808,
+      "nextStart": 3808,
       "module": "pqjy"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 4965,
-      "scrollStart": 4989,
-      "scrollEnd": 5037,
-      "settleEnd": 5043,
-      "nextStart": 5043,
+      "holdStart": 4760,
+      "scrollStart": 4784,
+      "scrollEnd": 4832,
+      "settleEnd": 4838,
+      "nextStart": 4838,
       "module": "jhjj"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 5473,
-      "scrollStart": 5497,
-      "scrollEnd": 5545,
-      "settleEnd": 5551,
-      "nextStart": 5551,
+      "holdStart": 5268,
+      "scrollStart": 5292,
+      "scrollEnd": 5340,
+      "settleEnd": 5346,
+      "nextStart": 5346,
       "module": "jhjj"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 5953,
-      "scrollStart": 5977,
-      "scrollEnd": 6025,
-      "settleEnd": 6031,
-      "nextStart": 6031,
+      "holdStart": 5748,
+      "scrollStart": 5772,
+      "scrollEnd": 5820,
+      "settleEnd": 5826,
+      "nextStart": 5826,
       "module": "jhjj"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 6647,
-      "scrollStart": 6671,
-      "scrollEnd": 6719,
-      "settleEnd": 6725,
-      "nextStart": 6725,
+      "holdStart": 6442,
+      "scrollStart": 6466,
+      "scrollEnd": 6514,
+      "settleEnd": 6520,
+      "nextStart": 6520,
       "module": "jhjj"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 7286,
-      "scrollStart": 7310,
-      "scrollEnd": 7358,
-      "settleEnd": 7364,
-      "nextStart": 7364,
+      "holdStart": 7081,
+      "scrollStart": 7105,
+      "scrollEnd": 7153,
+      "settleEnd": 7159,
+      "nextStart": 7159,
       "module": "jhjj"
     },
     {
       "fromIndex": 5,
       "toIndex": 6,
-      "holdStart": 7924,
-      "scrollStart": 7948,
-      "scrollEnd": 7996,
-      "settleEnd": 8002,
-      "nextStart": 8002,
+      "holdStart": 7719,
+      "scrollStart": 7743,
+      "scrollEnd": 7791,
+      "settleEnd": 7797,
+      "nextStart": 7797,
       "module": "jhjj"
     },
     {
       "fromIndex": 6,
       "toIndex": 7,
-      "holdStart": 8650,
-      "scrollStart": 8674,
-      "scrollEnd": 8722,
-      "settleEnd": 8728,
-      "nextStart": 8728,
+      "holdStart": 8445,
+      "scrollStart": 8469,
+      "scrollEnd": 8517,
+      "settleEnd": 8523,
+      "nextStart": 8523,
       "module": "jhjj"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 10562,
-      "scrollStart": 10586,
-      "scrollEnd": 10604,
-      "settleEnd": 10610,
-      "nextStart": 10610,
+      "holdStart": 10357,
+      "scrollStart": 10381,
+      "scrollEnd": 10399,
+      "settleEnd": 10405,
+      "nextStart": 10405,
       "module": "pmfp"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 11436,
-      "scrollStart": 11460,
-      "scrollEnd": 11478,
-      "settleEnd": 11484,
-      "nextStart": 11484,
+      "holdStart": 11231,
+      "scrollStart": 11255,
+      "scrollEnd": 11273,
+      "settleEnd": 11279,
+      "nextStart": 11279,
       "module": "pmfp"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 12529,
-      "scrollStart": 12553,
-      "scrollEnd": 12571,
-      "settleEnd": 12577,
-      "nextStart": 12577,
+      "holdStart": 12324,
+      "scrollStart": 12348,
+      "scrollEnd": 12366,
+      "settleEnd": 12372,
+      "nextStart": 12372,
       "module": "pmfp"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 15319,
-      "scrollStart": 15343,
-      "scrollEnd": 15361,
-      "settleEnd": 15367,
-      "nextStart": 15367,
+      "holdStart": 15114,
+      "scrollStart": 15138,
+      "scrollEnd": 15156,
+      "settleEnd": 15162,
+      "nextStart": 15162,
       "module": "pmfp"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 16027,
-      "scrollStart": 16051,
-      "scrollEnd": 16069,
-      "settleEnd": 16075,
-      "nextStart": 16075,
+      "holdStart": 15822,
+      "scrollStart": 15846,
+      "scrollEnd": 15864,
+      "settleEnd": 15870,
+      "nextStart": 15870,
       "module": "pmfp"
     },
     {
       "fromIndex": 5,
       "toIndex": 6,
-      "holdStart": 16966,
-      "scrollStart": 16990,
-      "scrollEnd": 17008,
-      "settleEnd": 17014,
-      "nextStart": 17014,
+      "holdStart": 16761,
+      "scrollStart": 16785,
+      "scrollEnd": 16803,
+      "settleEnd": 16809,
+      "nextStart": 16809,
       "module": "pmfp"
     },
     {
       "fromIndex": 6,
       "toIndex": 7,
-      "holdStart": 17776,
-      "scrollStart": 17800,
-      "scrollEnd": 17818,
-      "settleEnd": 17824,
-      "nextStart": 17824,
+      "holdStart": 17571,
+      "scrollStart": 17595,
+      "scrollEnd": 17613,
+      "settleEnd": 17619,
+      "nextStart": 17619,
       "module": "pmfp"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 19203,
-      "scrollStart": 19227,
-      "scrollEnd": 19245,
-      "settleEnd": 19251,
-      "nextStart": 19251,
+      "holdStart": 18998,
+      "scrollStart": 19022,
+      "scrollEnd": 19040,
+      "settleEnd": 19046,
+      "nextStart": 19046,
       "module": "lhbfp"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 19963,
-      "scrollStart": 19987,
-      "scrollEnd": 20005,
-      "settleEnd": 20011,
-      "nextStart": 20011,
+      "holdStart": 19758,
+      "scrollStart": 19782,
+      "scrollEnd": 19800,
+      "settleEnd": 19806,
+      "nextStart": 19806,
       "module": "lhbfp"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 20760,
-      "scrollStart": 20784,
-      "scrollEnd": 20802,
-      "settleEnd": 20808,
-      "nextStart": 20808,
+      "holdStart": 20555,
+      "scrollStart": 20579,
+      "scrollEnd": 20597,
+      "settleEnd": 20603,
+      "nextStart": 20603,
       "module": "lhbfp"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 21619,
-      "scrollStart": 21643,
-      "scrollEnd": 21661,
-      "settleEnd": 21667,
-      "nextStart": 21667,
+      "holdStart": 21414,
+      "scrollStart": 21438,
+      "scrollEnd": 21456,
+      "settleEnd": 21462,
+      "nextStart": 21462,
       "module": "lhbfp"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 22652,
-      "scrollStart": 22676,
-      "scrollEnd": 22694,
-      "settleEnd": 22700,
-      "nextStart": 22700,
+      "holdStart": 22447,
+      "scrollStart": 22471,
+      "scrollEnd": 22489,
+      "settleEnd": 22495,
+      "nextStart": 22495,
       "module": "lhbfp"
     },
     {
       "fromIndex": 5,
       "toIndex": 6,
-      "holdStart": 23850,
-      "scrollStart": 23874,
-      "scrollEnd": 23892,
-      "settleEnd": 23898,
-      "nextStart": 23898,
+      "holdStart": 23645,
+      "scrollStart": 23669,
+      "scrollEnd": 23687,
+      "settleEnd": 23693,
+      "nextStart": 23693,
       "module": "lhbfp"
     },
     {
       "fromIndex": 6,
       "toIndex": 7,
-      "holdStart": 24374,
-      "scrollStart": 24398,
-      "scrollEnd": 24416,
-      "settleEnd": 24422,
-      "nextStart": 24422,
+      "holdStart": 24169,
+      "scrollStart": 24193,
+      "scrollEnd": 24211,
+      "settleEnd": 24217,
+      "nextStart": 24217,
       "module": "lhbfp"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 29224,
-      "scrollStart": 29248,
-      "scrollEnd": 29266,
-      "settleEnd": 29272,
-      "nextStart": 29272,
+      "holdStart": 29019,
+      "scrollStart": 29043,
+      "scrollEnd": 29061,
+      "settleEnd": 29067,
+      "nextStart": 29067,
       "module": "zjzhw"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 30146,
-      "scrollStart": 30170,
-      "scrollEnd": 30188,
-      "settleEnd": 30194,
-      "nextStart": 30194,
+      "holdStart": 29941,
+      "scrollStart": 29965,
+      "scrollEnd": 29983,
+      "settleEnd": 29989,
+      "nextStart": 29989,
       "module": "zjzhw"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 31014,
-      "scrollStart": 31038,
-      "scrollEnd": 31056,
-      "settleEnd": 31062,
-      "nextStart": 31062,
+      "holdStart": 30809,
+      "scrollStart": 30833,
+      "scrollEnd": 30851,
+      "settleEnd": 30857,
+      "nextStart": 30857,
       "module": "zjzhw"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 33048,
-      "scrollStart": 33072,
-      "scrollEnd": 33090,
-      "settleEnd": 33096,
-      "nextStart": 33096,
+      "holdStart": 32843,
+      "scrollStart": 32867,
+      "scrollEnd": 32885,
+      "settleEnd": 32891,
+      "nextStart": 32891,
       "module": "zjzhw"
     }
   ],
@@ -11509,47 +11488,47 @@
       "unit": 0,
       "frames": [
         0,
-        1211
+        1006
       ],
       "content": "开场卡+lead"
     },
     {
       "unit": 1,
       "frames": [
-        1211,
-        4580
+        1006,
+        4375
       ],
       "content": "pqjy"
     },
     {
       "unit": 2,
       "frames": [
-        4580,
-        9443
+        4375,
+        9238
       ],
       "content": "jhjj"
     },
     {
       "unit": 3,
       "frames": [
-        9443,
-        18403
+        9238,
+        18198
       ],
       "content": "pmfp"
     },
     {
       "unit": 4,
       "frames": [
-        18403,
-        26886
+        18198,
+        26681
       ],
       "content": "lhbfp"
     },
     {
       "unit": 5,
       "frames": [
-        26886,
-        34640
+        26681,
+        34435
       ],
       "content": "zjzhw"
     }
@@ -11557,36 +11536,36 @@
   "stages": [
     {
       "module": "pqjy",
-      "startFrame": 1181,
-      "endFrame": 4550,
+      "startFrame": 976,
+      "endFrame": 4345,
       "lead": 30,
       "len": 3369
     },
     {
       "module": "jhjj",
-      "startFrame": 4550,
-      "endFrame": 9413,
+      "startFrame": 4345,
+      "endFrame": 9208,
       "lead": 30,
       "len": 4863
     },
     {
       "module": "pmfp",
-      "startFrame": 9413,
-      "endFrame": 18373,
+      "startFrame": 9208,
+      "endFrame": 18168,
       "lead": 30,
       "len": 8960
     },
     {
       "module": "lhbfp",
-      "startFrame": 18373,
-      "endFrame": 26856,
+      "startFrame": 18168,
+      "endFrame": 26651,
       "lead": 30,
       "len": 8483
     },
     {
       "module": "zjzhw",
-      "startFrame": 26856,
-      "endFrame": 34640,
+      "startFrame": 26651,
+      "endFrame": 34435,
       "lead": 30,
       "len": 7784
     }
@@ -11595,9 +11574,9 @@
     {
       "cardKey": "card_00",
       "startFrame": 0,
-      "endFrame": 1181,
+      "endFrame": 976,
       "voiceStart": 30,
-      "len": 1181
+      "len": 976
     }
   ],
   "lead": 30,
@@ -11605,5 +11584,5 @@
   "cardLead": 24,
   "cardTail": 24,
   "cardFade": 12,
-  "generatedAt": "2027-01-01T14:01:36+08:00"
+  "generatedAt": "2027-01-01T15:53:30+08:00"
 }

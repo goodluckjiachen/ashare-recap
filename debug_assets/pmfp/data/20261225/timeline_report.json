@@ -1,49 +1,49 @@
 {
   "date": "20261225",
-  "generatedAt": "2027-01-01T14:01:36+08:00",
+  "generatedAt": "2027-01-01T15:53:30+08:00",
   "fps": 30,
-  "total_frames": 34640,
-  "duration_sec": 1154.667,
+  "total_frames": 34435,
+  "duration_sec": 1147.833,
   "chapters": [
     {
       "id": "pqjy",
       "no": 1,
       "name": "盘前纪要复盘",
-      "startFrame": 1211,
-      "endFrame": 4550,
-      "voiceStart": 1211
+      "startFrame": 1006,
+      "endFrame": 4345,
+      "voiceStart": 1006
     },
     {
       "id": "jhjj",
       "no": 2,
       "name": "集合竞价复盘",
-      "startFrame": 4580,
-      "endFrame": 9413,
-      "voiceStart": 4580
+      "startFrame": 4375,
+      "endFrame": 9208,
+      "voiceStart": 4375
     },
     {
       "id": "pmfp",
       "no": 3,
       "name": "盘面复盘",
-      "startFrame": 9443,
-      "endFrame": 18373,
-      "voiceStart": 9443
+      "startFrame": 9238,
+      "endFrame": 18168,
+      "voiceStart": 9238
     },
     {
       "id": "lhbfp",
       "no": 4,
       "name": "龙虎榜复盘",
-      "startFrame": 18403,
-      "endFrame": 26856,
-      "voiceStart": 18403
+      "startFrame": 18198,
+      "endFrame": 26651,
+      "voiceStart": 18198
     },
     {
       "id": "zjzhw",
       "no": 5,
       "name": "总结展望",
-      "startFrame": 26886,
-      "endFrame": 34640,
-      "voiceStart": 26886
+      "startFrame": 26681,
+      "endFrame": 34435,
+      "voiceStart": 26681
     }
   ],
   "units": [
@@ -51,47 +51,47 @@
       "unit": 0,
       "frames": [
         0,
-        1211
+        1006
       ],
       "content": "开场卡+lead"
     },
     {
       "unit": 1,
       "frames": [
-        1211,
-        4580
+        1006,
+        4375
       ],
       "content": "pqjy"
     },
     {
       "unit": 2,
       "frames": [
-        4580,
-        9443
+        4375,
+        9238
       ],
       "content": "jhjj"
     },
     {
       "unit": 3,
       "frames": [
-        9443,
-        18403
+        9238,
+        18198
       ],
       "content": "pmfp"
     },
     {
       "unit": 4,
       "frames": [
-        18403,
-        26886
+        18198,
+        26681
       ],
       "content": "lhbfp"
     },
     {
       "unit": 5,
       "frames": [
-        26886,
-        34640
+        26681,
+        34435
       ],
       "content": "zjzhw"
     }

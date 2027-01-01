@@ -1,18 +1,18 @@
 {
   "date": "20261225",
-  "generatedAt": "2027-01-01T14:01:36+08:00",
+  "generatedAt": "2027-01-01T15:52:44+08:00",
   "fps": 30,
   "voice": "zh-CN-YunjianNeural",
   "speed": 1.0,
   "pitch": 1.0,
-  "voiceover_sec": 1079.808,
+  "voiceover_sec": 1072.992,
   "segments": [
     {
       "cardKey": "card_00",
       "kind": "opening",
       "chapter": "开场",
       "title": "今日总览",
-      "narration": "12月25日A股市场表现：市场弱势整理，上证指数收于3557.74点，下跌25.99点，跌幅0.73%，盘中最高3600.39点、最低3555.59点。全市场上涨771家，涨停24家、跌停66家，炸板率38%，两市成交额1.23万亿。盘面显示冰点下杀、恐慌情绪放量释放。复盘涵盖盘前纪要、集合竞价、盘面、龙虎榜、总结展望五个部分。",
+      "narration": "12月25日A股市场表现：市场弱势整理，上证指数收于3557.74点，下跌25.99点，跌幅0.73%，盘中最高3600.39点、最低3555.59点。全市场上涨771家，涨停24家、跌停66家，炸板率38%，两市成交额1.23万亿。盘面显示冰点下杀、恐慌情绪放量释放。",
       "chips": [
         {
           "label": "上证 0.73%",
@@ -62,25 +62,25 @@
       },
       "module": "card",
       "localIndex": null,
-      "text_hash": "1ae9a83162210b78",
+      "text_hash": "339da2ba77f58d1c",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
-      "duration_sec": 37.536,
-      "audio_frames": 1127,
+      "duration_sec": 30.72,
+      "audio_frames": 922,
       "audioSrc": "data/20261225/audio/card_00.mp3",
       "cues": [
         {
           "text": "12月25日A股市场表现",
           "raw": "12月25日A股市场表现：",
           "start_frame": 0,
-          "end_frame": 94,
+          "end_frame": 93,
           "weight": 12.35
         },
         {
           "text": "市场弱势整理，上证指数收于3557.74点",
           "raw": "市场弱势整理，上证指数收于3557.74点，",
-          "start_frame": 94,
+          "start_frame": 93,
           "end_frame": 245,
           "weight": 20.05
         },
@@ -88,78 +88,57 @@
           "text": "下跌25.99点",
           "raw": "下跌25.99点，",
           "start_frame": 245,
-          "end_frame": 304,
+          "end_frame": 303,
           "weight": 7.7
         },
         {
           "text": "跌幅0.73%",
           "raw": "跌幅0.73%，",
-          "start_frame": 304,
-          "end_frame": 355,
+          "start_frame": 303,
+          "end_frame": 354,
           "weight": 6.7
         },
         {
           "text": "盘中最高3600.39点",
           "raw": "盘中最高3600.39点、",
-          "start_frame": 355,
-          "end_frame": 443,
+          "start_frame": 354,
+          "end_frame": 442,
           "weight": 11.7
         },
         {
           "text": "最低3555.59点",
           "raw": "最低3555.59点。",
-          "start_frame": 443,
-          "end_frame": 517,
+          "start_frame": 442,
+          "end_frame": 515,
           "weight": 9.7
         },
         {
           "text": "全市场上涨771家",
           "raw": "全市场上涨771家，",
-          "start_frame": 517,
-          "end_frame": 588,
+          "start_frame": 515,
+          "end_frame": 586,
           "weight": 9.35
         },
         {
           "text": "涨停24家、跌停66家",
           "raw": "涨停24家、跌停66家，",
-          "start_frame": 588,
-          "end_frame": 669,
+          "start_frame": 586,
+          "end_frame": 667,
           "weight": 10.7
         },
         {
           "text": "炸板率38%，两市成交额1.23万亿",
           "raw": "炸板率38%，两市成交额1.23万亿。",
-          "start_frame": 669,
-          "end_frame": 798,
+          "start_frame": 667,
+          "end_frame": 796,
           "weight": 17.05
         },
         {
           "text": "盘面显示冰点下杀、恐慌情绪放量释放",
           "raw": "盘面显示冰点下杀、恐慌情绪放量释放。",
-          "start_frame": 798,
-          "end_frame": 924,
+          "start_frame": 796,
+          "end_frame": 922,
           "weight": 16.7
-        },
-        {
-          "text": "复盘涵盖盘前纪要",
-          "raw": "复盘涵盖盘前纪要、",
-          "start_frame": 924,
-          "end_frame": 988,
-          "weight": 8.35
-        },
-        {
-          "text": "集合竞价、盘面、龙虎榜",
-          "raw": "集合竞价、盘面、龙虎榜、",
-          "start_frame": 988,
-          "end_frame": 1064,
-          "weight": 10.05
-        },
-        {
-          "text": "总结展望五个部分",
-          "raw": "总结展望五个部分。",
-          "start_frame": 1064,
-          "end_frame": 1127,
-          "weight": 8.35
         }
       ],
       "index": 0
