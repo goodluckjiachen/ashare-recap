@@ -105,6 +105,17 @@ jobs:
           run-id: ${{ inputs.prep_run }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Overlay module debug assets
+        shell: bash
+        run: |
+          # 调试分支可提交 debug_assets/<module>/public/ 覆盖 prep 中的模块产物（如更新后的 video_props + 音频）
+          d="debug_assets/${{ inputs.module }}/public"
+          if [ -d "$d" ]; then
+            cp -r "$d/." public/
+            echo "overlay $d -> public/"
+            ls -la "public/data/${{ inputs.date }}/" | head -20
+          fi
+
       - name: Regenerate module (debug branch code)
         if: ${{ inputs.regenerate == 'true' }}
         shell: bash
