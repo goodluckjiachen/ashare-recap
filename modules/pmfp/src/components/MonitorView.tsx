@@ -502,7 +502,9 @@ export const MonitorView: React.FC<MonitorViewProps> = ({ data, news, focus, pro
           </div>
 
           <div className="dropdown">
-            <button className="dropdown-button">
+            <button
+              className={'dropdown-button' + (isBoard && boardNow ? ' board-active' : '')}
+            >
               {isBoard && boardNow ? `${boardNow.display}▼` : '概念板块▼'}
             </button>
             <div className="dropdown-content">
