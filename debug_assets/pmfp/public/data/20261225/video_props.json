@@ -10544,7 +10544,8 @@
             ],
             "market": "sz",
             "chart": "data/20261225/charts/movers_000926.png",
-            "reveal": 0.7234
+            "reveal": 0.7234,
+            "showChart": true
           },
           {
             "rule": 6,
@@ -10560,8 +10561,9 @@
               6
             ],
             "market": "sz",
-            "chart": "data/20261225/charts/movers_002146.png",
-            "reveal": 0.7621
+            "chart": "",
+            "reveal": 0.7621,
+            "showChart": false
           },
           {
             "rule": 6,
@@ -10577,8 +10579,9 @@
               6
             ],
             "market": "sz",
-            "chart": "data/20261225/charts/movers_002269.png",
-            "reveal": 0.8062
+            "chart": "",
+            "reveal": 0.8062,
+            "showChart": false
           },
           {
             "rule": 6,
@@ -10594,8 +10597,9 @@
               6
             ],
             "market": "sh",
-            "chart": "data/20261225/charts/movers_605255.png",
-            "reveal": 0.8414
+            "chart": "",
+            "reveal": 0.8414,
+            "showChart": false
           },
           {
             "rule": 6,
@@ -10611,8 +10615,9 @@
               6
             ],
             "market": "sh",
-            "chart": "data/20261225/charts/movers_600567.png",
-            "reveal": 0.8855
+            "chart": "",
+            "reveal": 0.8855,
+            "showChart": false
           },
           {
             "rule": 6,
@@ -10628,8 +10633,9 @@
               6
             ],
             "market": "sz",
-            "chart": "data/20261225/charts/movers_002607.png",
-            "reveal": 0.9207
+            "chart": "",
+            "reveal": 0.9207,
+            "showChart": false
           },
           {
             "rule": 6,
@@ -10645,8 +10651,9 @@
               6
             ],
             "market": "sh",
-            "chart": "data/20261225/charts/movers_603261.png",
-            "reveal": 0.93
+            "chart": "",
+            "reveal": 0.93,
+            "showChart": false
           }
         ]
       }
