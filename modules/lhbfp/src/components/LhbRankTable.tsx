@@ -34,7 +34,7 @@ export const LhbRankTable: React.FC<LhbRankTableProps> = ({ rows, accent, label,
   const barColor =
     accent === 'buy'
       ? { from: '#fdba74', to: '#ea580c', text: '#c2410c', ring: 'rgba(234,88,12,0.35)' }
-      : { from: '#fda4af', to: '#e11d48', text: '#be123c', ring: 'rgba(225,29,72,0.35)' };
+      : { from: '#86efac', to: '#16a34a', text: '#15803d', ring: 'rgba(22,163,74,0.35)' };
 
   return (
     <div className="lhb-rank">
