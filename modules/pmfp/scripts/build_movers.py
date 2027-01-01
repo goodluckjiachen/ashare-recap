@@ -408,11 +408,29 @@ def main() -> int:
     for it in items:
         print(f"   规则{it['rule']} {it['code']} {it['name']} | {it['ruleLabel']} | {it.get('note','')}", flush=True)
 
+    # 规则6：连续≥3天跌停股票数量 > 2 时，仅连续跌停天数最多的股票显示分时/K线图，
+    # 其余只在解说词中描述、不显示图。
+    rule6_items = [it for it in items if it["rule"] == 6]
+    if len(rule6_items) > 2:
+        max_days = max(int(it.get("days") or 0) for it in rule6_items)
+        for it in rule6_items:
+            it["showChart"] = int(it.get("days") or 0) == max_days
+        print(f"[movers] 规则6 共{len(rule6_items)}只，仅连续跌停最多({max_days}天)的股票显示图表："
+              f"{[it['name'] for it in rule6_items if it.get('showChart')]}", flush=True)
+
     charts_dir = pub / "charts"
     charts_dir.mkdir(parents=True, exist_ok=True)
     for it in items:
         chart_rel = f"data/{date}/charts/movers_{it['code']}.png"
         out_png = charts_dir / f"movers_{it['code']}.png"
+        if it.get("showChart") is False:
+            it["chart"] = ""
+            if out_png.exists():
+                try:
+                    out_png.unlink()
+                except OSError:
+                    pass
+            continue
         it["chart"] = chart_rel
         if args.no_charts:
             continue

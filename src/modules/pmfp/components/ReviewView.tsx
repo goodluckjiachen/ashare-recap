@@ -100,8 +100,9 @@ function CellValue(row: ReviewRow, col: Col, idx: number): string {
 
 export const ReviewView: React.FC<ReviewViewProps> = ({ data, focus, moversReview, progress }) => {
   const page = 'limitup';
-  // 个股复盘叠层：当前解说的个股（按 reveal 顺序，展示其分时+K线图）
-  const reviewItems = (moversReview || []).filter((x) => !!x.chart);
+  // 个股复盘叠层：当前解说的个股（按 reveal 顺序；无图个股只解说，不显示叠层）
+  const reviewItems = moversReview || [];
+  const chartItems = reviewItems.filter((x) => !!x.chart);
   const prog = progress ?? 0;
   let activeIdx = -1;
   if (focus.mode === 'sort' && reviewItems.length > 0) {
@@ -110,6 +111,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({ data, focus, moversRevie
     }
   }
   const activeItem = activeIdx >= 0 ? reviewItems[activeIdx] : undefined;
+  const activeChart = activeItem && activeItem.chart ? activeItem : undefined;
   const activeCode = activeItem?.code || '';
   let itemOpacity = 0;
   if (activeIdx >= 0) {
@@ -328,21 +330,21 @@ export const ReviewView: React.FC<ReviewViewProps> = ({ data, focus, moversRevie
       </div>
 
       {/* 个股复盘叠层：背景异动股票界面之上显示当日分时图 + 近15日K线图 */}
-      {activeItem ? (
+      {activeChart ? (
         <div className="movers-chart-overlay">
           <div className="movers-chart-head">
-            <span className="movers-chart-rule">规则{activeItem.rule} · {activeItem.ruleLabel}</span>
-            <span className="movers-chart-name">{activeItem.name}</span>
-            <span className="movers-chart-code">{activeItem.code}</span>
-            {activeItem.note ? <span className="movers-chart-note">{activeItem.note}</span> : null}
+            <span className="movers-chart-rule">规则{activeChart.rule} · {activeChart.ruleLabel}</span>
+            <span className="movers-chart-name">{activeChart.name}</span>
+            <span className="movers-chart-code">{activeChart.code}</span>
+            {activeChart.note ? <span className="movers-chart-note">{activeChart.note}</span> : null}
           </div>
           <div className="movers-chart-body">
-            {reviewItems.map((it, i) => (
+            {chartItems.map((it) => (
               <Img
                 key={it.code}
                 src={staticFile(it.chart || '')}
                 className="movers-chart-img"
-                style={{ opacity: i === activeIdx ? itemOpacity : 0 }}
+                style={{ opacity: it.code === activeChart.code ? itemOpacity : 0 }}
               />
             ))}
           </div>
