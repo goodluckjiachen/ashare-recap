@@ -1,7 +1,7 @@
 {
   "date": "20261225",
   "title": "12月25日 A 股复盘",
-  "durationInFrames": 29035,
+  "durationInFrames": 28483,
   "fps": 30,
   "width": 1920,
   "height": 1080,
@@ -29,24 +29,24 @@
       "no": 3,
       "name": "盘面复盘",
       "startFrame": 7477,
-      "endFrame": 15488,
+      "endFrame": 14936,
       "voiceStart": 7477
     },
     {
       "id": "lhbfp",
       "no": 4,
       "name": "龙虎榜复盘",
-      "startFrame": 15518,
-      "endFrame": 21148,
-      "voiceStart": 15518
+      "startFrame": 14966,
+      "endFrame": 20596,
+      "voiceStart": 14966
     },
     {
       "id": "zjzhw",
       "no": 5,
       "name": "总结展望",
-      "startFrame": 21178,
-      "endFrame": 29035,
-      "voiceStart": 21178
+      "startFrame": 20626,
+      "endFrame": 28483,
+      "voiceStart": 20626
     }
   ],
   "segments": [
@@ -1296,57 +1296,6 @@
     },
     {
       "index": 18,
-      "kind": "closing",
-      "chapter": "收尾",
-      "title": "收尾",
-      "part": "",
-      "narration": "跌停66家，恐慌蔓延。炸板率38%，远超警戒线。涨跌比0.16，普跌格局。环比放量300亿杀跌。高位退潮补跌集中释放，短线情绪极度冰点。",
-      "view": "timeaxis",
-      "focus": {
-        "mode": "close"
-      },
-      "audioFile": "seg_06.mp3",
-      "audioSrc": "data/20261225/audio/pmfp_06.mp3",
-      "voiceStart": 14939,
-      "audioFrames": 504,
-      "durationFrames": 504,
-      "cues": [
-        {
-          "text": "跌停66家，恐慌蔓延",
-          "raw": "跌停66家，恐慌蔓延。",
-          "startFrame": 0,
-          "endFrame": 79
-        },
-        {
-          "text": "炸板率38%，远超警戒线",
-          "raw": "炸板率38%，远超警戒线。",
-          "startFrame": 79,
-          "endFrame": 175
-        },
-        {
-          "text": "涨跌比0.16，普跌格局",
-          "raw": "涨跌比0.16，普跌格局。",
-          "startFrame": 175,
-          "endFrame": 266
-        },
-        {
-          "text": "环比放量300亿杀跌",
-          "raw": "环比放量300亿杀跌。",
-          "startFrame": 266,
-          "endFrame": 351
-        },
-        {
-          "text": "高位退潮补跌集中释放，短线情绪极度冰点",
-          "raw": "高位退潮补跌集中释放，短线情绪极度冰点。",
-          "startFrame": 351,
-          "endFrame": 504
-        }
-      ],
-      "module": "pmfp",
-      "localIndex": 6
-    },
-    {
-      "index": 19,
       "kind": "rank_buy",
       "chapter": "净买入前十",
       "title": "净买入前十",
@@ -1358,7 +1307,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_00.mp3",
-      "voiceStart": 15518,
+      "voiceStart": 14966,
       "audioFrames": 702,
       "durationFrames": 702,
       "cues": [
@@ -1415,7 +1364,7 @@
       "localIndex": 0
     },
     {
-      "index": 20,
+      "index": 19,
       "kind": "rank_sell",
       "chapter": "净卖出前十",
       "title": "净卖出前十",
@@ -1427,7 +1376,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_01.mp3",
-      "voiceStart": 16268,
+      "voiceStart": 15716,
       "audioFrames": 617,
       "durationFrames": 617,
       "cues": [
@@ -1478,7 +1427,7 @@
       "localIndex": 1
     },
     {
-      "index": 21,
+      "index": 20,
       "kind": "org_buy",
       "chapter": "机构净买入",
       "title": "机构净买入",
@@ -1490,7 +1439,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_02.mp3",
-      "voiceStart": 16933,
+      "voiceStart": 16381,
       "audioFrames": 651,
       "durationFrames": 651,
       "cues": [
@@ -1541,7 +1490,7 @@
       "localIndex": 2
     },
     {
-      "index": 22,
+      "index": 21,
       "kind": "org_sell",
       "chapter": "机构净卖出",
       "title": "机构净卖出",
@@ -1553,7 +1502,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_03.mp3",
-      "voiceStart": 17632,
+      "voiceStart": 17080,
       "audioFrames": 716,
       "durationFrames": 716,
       "cues": [
@@ -1610,7 +1559,7 @@
       "localIndex": 3
     },
     {
-      "index": 23,
+      "index": 22,
       "kind": "seat",
       "chapter": "游资席位与协同共振",
       "title": "游资席位与协同共振",
@@ -1622,7 +1571,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_04.mp3",
-      "voiceStart": 18396,
+      "voiceStart": 17844,
       "audioFrames": 985,
       "durationFrames": 985,
       "cues": [
@@ -1679,7 +1628,7 @@
       "localIndex": 4
     },
     {
-      "index": 24,
+      "index": 23,
       "kind": "trend",
       "chapter": "三日趋势",
       "title": "三日趋势",
@@ -1691,7 +1640,7 @@
       },
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_05.mp3",
-      "voiceStart": 19429,
+      "voiceStart": 18877,
       "audioFrames": 1150,
       "durationFrames": 1150,
       "cues": [
@@ -1772,7 +1721,7 @@
       "localIndex": 5
     },
     {
-      "index": 25,
+      "index": 24,
       "kind": "reasons",
       "chapter": "异动原因统计",
       "title": "异动原因统计",
@@ -1784,7 +1733,7 @@
       },
       "audioFile": "seg_06.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_06.mp3",
-      "voiceStart": 20627,
+      "voiceStart": 20075,
       "audioFrames": 476,
       "durationFrames": 476,
       "cues": [
@@ -1823,7 +1772,7 @@
       "localIndex": 6
     },
     {
-      "index": 26,
+      "index": 25,
       "kind": "sentiment",
       "chapter": "市场情绪判断",
       "title": "市场情绪判断",
@@ -1835,7 +1784,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_00.mp3",
-      "voiceStart": 21178,
+      "voiceStart": 20626,
       "audioFrames": 2338,
       "durationFrames": 2338,
       "cues": [
@@ -2012,7 +1961,7 @@
       "localIndex": 0
     },
     {
-      "index": 27,
+      "index": 26,
       "kind": "intraday",
       "chapter": "上证指数分时",
       "title": "上证指数分时",
@@ -2024,7 +1973,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_01.mp3",
-      "voiceStart": 23564,
+      "voiceStart": 23012,
       "audioFrames": 874,
       "durationFrames": 874,
       "cues": [
@@ -2093,7 +2042,7 @@
       "localIndex": 1
     },
     {
-      "index": 28,
+      "index": 27,
       "kind": "kline",
       "chapter": "上证指数日K",
       "title": "上证指数日K",
@@ -2105,7 +2054,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_02.mp3",
-      "voiceStart": 24486,
+      "voiceStart": 23934,
       "audioFrames": 820,
       "durationFrames": 820,
       "cues": [
@@ -2168,7 +2117,7 @@
       "localIndex": 2
     },
     {
-      "index": 29,
+      "index": 28,
       "kind": "outlook",
       "chapter": "后市结构与方向",
       "title": "后市结构与方向",
@@ -2180,7 +2129,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_03.mp3",
-      "voiceStart": 25354,
+      "voiceStart": 24802,
       "audioFrames": 1986,
       "durationFrames": 1986,
       "cues": [
@@ -2321,7 +2270,7 @@
       "localIndex": 3
     },
     {
-      "index": 30,
+      "index": 29,
       "kind": "closing",
       "chapter": "收尾",
       "title": "收尾",
@@ -2333,7 +2282,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_04.mp3",
-      "voiceStart": 27388,
+      "voiceStart": 26836,
       "audioFrames": 1602,
       "durationFrames": 1602,
       "cues": [
@@ -2586,113 +2535,103 @@
       "module": "pmfp"
     },
     {
-      "fromIndex": 5,
-      "toIndex": 6,
-      "holdStart": 14891,
-      "scrollStart": 14915,
-      "scrollEnd": 14933,
-      "settleEnd": 14939,
-      "nextStart": 14939,
-      "module": "pmfp"
-    },
-    {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 23516,
-      "scrollStart": 23540,
-      "scrollEnd": 23558,
-      "settleEnd": 23564,
-      "nextStart": 23564,
+      "holdStart": 22964,
+      "scrollStart": 22988,
+      "scrollEnd": 23006,
+      "settleEnd": 23012,
+      "nextStart": 23012,
       "module": "zjzhw"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 24438,
-      "scrollStart": 24462,
-      "scrollEnd": 24480,
-      "settleEnd": 24486,
-      "nextStart": 24486,
+      "holdStart": 23886,
+      "scrollStart": 23910,
+      "scrollEnd": 23928,
+      "settleEnd": 23934,
+      "nextStart": 23934,
       "module": "zjzhw"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 25306,
-      "scrollStart": 25330,
-      "scrollEnd": 25348,
-      "settleEnd": 25354,
-      "nextStart": 25354,
+      "holdStart": 24754,
+      "scrollStart": 24778,
+      "scrollEnd": 24796,
+      "settleEnd": 24802,
+      "nextStart": 24802,
       "module": "zjzhw"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 27340,
-      "scrollStart": 27364,
-      "scrollEnd": 27382,
-      "settleEnd": 27388,
-      "nextStart": 27388,
+      "holdStart": 26788,
+      "scrollStart": 26812,
+      "scrollEnd": 26830,
+      "settleEnd": 26836,
+      "nextStart": 26836,
       "module": "zjzhw"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 16220,
-      "scrollStart": 16244,
-      "scrollEnd": 16262,
-      "settleEnd": 16268,
-      "nextStart": 16268,
+      "holdStart": 15668,
+      "scrollStart": 15692,
+      "scrollEnd": 15710,
+      "settleEnd": 15716,
+      "nextStart": 15716,
       "module": "lhbfp"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 16885,
-      "scrollStart": 16909,
-      "scrollEnd": 16927,
-      "settleEnd": 16933,
-      "nextStart": 16933,
+      "holdStart": 16333,
+      "scrollStart": 16357,
+      "scrollEnd": 16375,
+      "settleEnd": 16381,
+      "nextStart": 16381,
       "module": "lhbfp"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 17584,
-      "scrollStart": 17608,
-      "scrollEnd": 17626,
-      "settleEnd": 17632,
-      "nextStart": 17632,
+      "holdStart": 17032,
+      "scrollStart": 17056,
+      "scrollEnd": 17074,
+      "settleEnd": 17080,
+      "nextStart": 17080,
       "module": "lhbfp"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 18348,
-      "scrollStart": 18372,
-      "scrollEnd": 18390,
-      "settleEnd": 18396,
-      "nextStart": 18396,
+      "holdStart": 17796,
+      "scrollStart": 17820,
+      "scrollEnd": 17838,
+      "settleEnd": 17844,
+      "nextStart": 17844,
       "module": "lhbfp"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 19381,
-      "scrollStart": 19405,
-      "scrollEnd": 19423,
-      "settleEnd": 19429,
-      "nextStart": 19429,
+      "holdStart": 18829,
+      "scrollStart": 18853,
+      "scrollEnd": 18871,
+      "settleEnd": 18877,
+      "nextStart": 18877,
       "module": "lhbfp"
     },
     {
       "fromIndex": 5,
       "toIndex": 6,
-      "holdStart": 20579,
-      "scrollStart": 20603,
-      "scrollEnd": 20621,
-      "settleEnd": 20627,
-      "nextStart": 20627,
+      "holdStart": 20027,
+      "scrollStart": 20051,
+      "scrollEnd": 20069,
+      "settleEnd": 20075,
+      "nextStart": 20075,
       "module": "lhbfp"
     }
   ],
@@ -11262,23 +11201,23 @@
       "unit": 3,
       "frames": [
         7477,
-        15518
+        14966
       ],
       "content": "pmfp"
     },
     {
       "unit": 4,
       "frames": [
-        15518,
-        21178
+        14966,
+        20626
       ],
       "content": "lhbfp"
     },
     {
       "unit": 5,
       "frames": [
-        21178,
-        29035
+        20626,
+        28483
       ],
       "content": "zjzhw"
     }
@@ -11301,21 +11240,21 @@
     {
       "module": "pmfp",
       "startFrame": 7447,
-      "endFrame": 15488,
+      "endFrame": 14936,
       "lead": 30,
-      "len": 8041
+      "len": 7489
     },
     {
       "module": "lhbfp",
-      "startFrame": 15488,
-      "endFrame": 21148,
+      "startFrame": 14936,
+      "endFrame": 20596,
       "lead": 30,
       "len": 5660
     },
     {
       "module": "zjzhw",
-      "startFrame": 21148,
-      "endFrame": 29035,
+      "startFrame": 20596,
+      "endFrame": 28483,
       "lead": 30,
       "len": 7887
     }
@@ -11334,5 +11273,5 @@
   "cardLead": 24,
   "cardTail": 24,
   "cardFade": 12,
-  "generatedAt": "2027-01-01T17:57:08+08:00"
+  "generatedAt": "2027-01-01T18:46:24+08:00"
 }

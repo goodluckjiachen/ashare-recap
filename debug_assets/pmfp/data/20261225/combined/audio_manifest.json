@@ -1,11 +1,11 @@
 {
   "date": "20261225",
-  "generatedAt": "2027-01-01T17:57:08+08:00",
+  "generatedAt": "2027-01-01T18:46:24+08:00",
   "fps": 30,
   "voice": "zh-CN-YunjianNeural",
   "speed": 1.0,
   "pitch": 1.0,
-  "voiceover_sec": 904.08,
+  "voiceover_sec": 887.304,
   "segments": [
     {
       "cardKey": "card_00",
@@ -2851,70 +2851,6 @@
       "localIndex": 5,
       "audioSrc": "data/20261225/audio/pmfp_05.mp3",
       "index": 29
-    },
-    {
-      "kind": "closing",
-      "chapter": "收尾",
-      "part": "",
-      "title": "收尾",
-      "narration": "跌停66家，恐慌蔓延。炸板率38%，远超警戒线。涨跌比0.16，普跌格局。环比放量300亿杀跌。高位退潮补跌集中释放，短线情绪极度冰点。",
-      "line": null,
-      "anchor": "",
-      "hlStart": null,
-      "hlEnd": null,
-      "view": "timeaxis",
-      "focus": {
-        "mode": "close"
-      },
-      "text_hash": "7ae75c65349f3bf5",
-      "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
-      "engine": "http",
-      "audio_file": "seg_06.mp3",
-      "audio_format": "mp3",
-      "audio_rel": "data/20261225/audio/seg_07.mp3",
-      "duration_sec": 16.776,
-      "audio_frames": 504,
-      "cues": [
-        {
-          "text": "跌停66家，恐慌蔓延",
-          "raw": "跌停66家，恐慌蔓延。",
-          "start_frame": 0,
-          "end_frame": 79,
-          "weight": 9.7
-        },
-        {
-          "text": "炸板率38%，远超警戒线",
-          "raw": "炸板率38%，远超警戒线。",
-          "start_frame": 79,
-          "end_frame": 175,
-          "weight": 11.7
-        },
-        {
-          "text": "涨跌比0.16，普跌格局",
-          "raw": "涨跌比0.16，普跌格局。",
-          "start_frame": 175,
-          "end_frame": 266,
-          "weight": 11.05
-        },
-        {
-          "text": "环比放量300亿杀跌",
-          "raw": "环比放量300亿杀跌。",
-          "start_frame": 266,
-          "end_frame": 351,
-          "weight": 10.35
-        },
-        {
-          "text": "高位退潮补跌集中释放，短线情绪极度冰点",
-          "raw": "高位退潮补跌集中释放，短线情绪极度冰点。",
-          "start_frame": 351,
-          "end_frame": 504,
-          "weight": 18.7
-        }
-      ],
-      "module": "pmfp",
-      "localIndex": 6,
-      "audioSrc": "data/20261225/audio/pmfp_06.mp3",
-      "index": 30
     }
   ]
 }
