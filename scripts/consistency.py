@@ -89,8 +89,8 @@ def check(date: str) -> dict:
     all_text = {m: "".join(s["text"] for s in segs) for m, segs in narrs.items()}
 
     # C1 非空 + 段数下限
-    # jhjj 现为 开场 + 二、整体情绪 + 六、总结（jjlive 佐证段不计入 script 段数）
-    min_segs = {"pqjy": 5, "jhjj": 3, "pmfp": 7, "lhbfp": 7, "zjzhw": 4}
+    # jhjj 现为 开场 + 二、整体情绪 + 六、总结；pmfp 已删除总体数据复盘与收尾段（6 段）
+    min_segs = {"pqjy": 5, "jhjj": 3, "pmfp": 6, "lhbfp": 7, "zjzhw": 4}
     for m in MODULES:
         segs = narrs[m]
         n = len(segs)

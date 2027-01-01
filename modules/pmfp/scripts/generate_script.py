@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""为盘面复盘生成口语化解说词（6 个复盘部分 + 收尾），含视图 focus 与硬约束校验。
+"""为盘面复盘生成口语化解说词（6 个复盘部分），含视图 focus 与硬约束校验。
 
 段定义（固定，第一部分直接指数复盘）：
-  指数复盘 → 共振复盘 → 消息逻辑复盘 → 板块复盘 → 连板复盘 → 个股复盘 + 收尾。
+  指数复盘 → 共振复盘 → 消息逻辑复盘 → 板块复盘 → 连板复盘 → 个股复盘。
 每段 source 从 盘中表现(panzh.txt) / 收盘分析(shpan.txt) 对应章节抽取，
 narration 只能使用该 source 的数字与事实（check_numbers 逐字校验）。
 各段必须按顺序包含「画面揭示触发词」（must），保证 build_timeline 的 cue 对齐。
@@ -172,13 +172,6 @@ SECTIONS_DEF = [
     },
 ]
 
-CLOSING_DEF = {
-    "kind": "closing", "title": "收尾", "view": "timeaxis", "focus": {"mode": "close"},
-    "src": [("s", 5)], "min_len": 60, "max_len": 160, "max_pct": 1,
-    "hint": "只讲风险提示：跌停家数、炸板率、涨跌比、放量杀跌、高位退潮；不给方向、不给操作建议。",
-    "must": [],
-}
-
 CN_NUM = "一二三四五六七八九十"
 _STAGE_CN = {"3进4": "四板", "2进3": "三板", "1进2": "二板", "首板": "首板"}
 
@@ -240,7 +233,7 @@ def ladder_facts(date: str) -> str:
 
 
 def build_sources(date: str) -> list[dict[str, str]]:
-    """返回与 SECTIONS_DEF/CLOSING_DEF 对齐的每段素材文本（排除 shpan 六、明日展望）。"""
+    """返回与 SECTIONS_DEF 对齐的每段素材文本（排除 shpan 六、明日展望）。"""
     d = data_dir(date)
     pan = split_blocks((d / "panzh.txt").read_text(encoding="utf-8"))
     sha = split_blocks((d / "shpan.txt").read_text(encoding="utf-8"))
@@ -250,7 +243,7 @@ def build_sources(date: str) -> list[dict[str, str]]:
         tag: {no: text for no, text in blocks}
         for tag, blocks in bank.items()
     }
-    defs = SECTIONS_DEF + [CLOSING_DEF]
+    defs = SECTIONS_DEF
     sources: list[dict[str, str]] = []
     for sdef in defs:
         parts = [by_no[tag].get(idx, "") for tag, idx in sdef["src"]]
@@ -365,7 +358,7 @@ def main() -> int:
         print(f"[script] 已存在 {script_path}（--force 重生成）")
         return 0
 
-    defs = SECTIONS_DEF + [CLOSING_DEF]
+    defs = SECTIONS_DEF
     n_sec = len(SECTIONS_DEF)
     n_all = len(defs)
     sources = build_sources(date)
@@ -379,7 +372,7 @@ def main() -> int:
 
     user = (
         f"为一份A股盘面复盘短视频写解说词，共{n_all}段：{n_sec} 个复盘部分"
-        "（指数复盘、共振复盘、消息逻辑复盘、板块复盘、连板复盘、个股复盘）+ 收尾。"
+        "（指数复盘、共振复盘、消息逻辑复盘、板块复盘、连板复盘、个股复盘）。"
         "第一部分直接是上证指数复盘。\n"
         "每段只能使用该段【素材】里出现的数字与事实，数字要照抄原文，不要换算、不要新增。\n"
         "全篇口语化，像跟老股民朋友聊天，不要新闻腔、不要公文化。\n\n"
@@ -407,11 +400,10 @@ def main() -> int:
         "市场层面如炸板率/封板率/涨停占比可念）；指数复盘最多 1 个百分比，消息逻辑复盘最多 3 个百分比（新闻原文数据），"
         "连板复盘最多 1 个百分比（首板封板率，必须带百分号数字），其它段最多 1 个百分比。\n"
         "- 不给投资建议：不出现买入/卖出/推荐/回避/仓位/加仓/减仓/止盈/止损/建仓/抄底/目标价/值得关注/可以关注。\n"
-        "- 只讲当天已经发生的事：禁止预测或展望，不要用\"继续下探/继续上行/或将/大概率/惯性/明日/次日/下周/有望/预计\"这类词；"
-        "收尾只做定性描述与风险提示，不给方向、不给操作。\n"
+        "- 只讲当天已经发生的事：禁止预测或展望，不要用\"继续下探/继续上行/或将/大概率/惯性/明日/次日/下周/有望/预计\"这类词。\n"
         "- 语气词：全片禁止使用任何语气词（哈/呢/哦/吧/啊/嘛/呀/啦/哟/咯/哇/嗯/呃/呗/哎/唉/喔等），每段一律直接收尾，不加语气词。\n"
         "- 只输出一个 JSON 对象，不要 Markdown 代码块，结构："
-        f"{{\"sections\":[{{\"narration\":\"...\"}}, ...共{n_sec}个],\"closing\":\"...\"}}。"
+        f"{{\"sections\":[{{\"narration\":\"...\"}}, ...共{n_sec}个]}}。"
     )
     system = (
         "你是A股盘面复盘短视频的文稿策划。严格按用户给的素材与规则写解说词，"
@@ -460,7 +452,6 @@ def main() -> int:
     def to_draft(nar: list[str]) -> dict:
         return {
             "sections": [{"narration": nar[i]} for i in range(n_sec)],
-            "closing": nar[n_sec],
         }
 
     nar: list[str] = [""] * n_all
@@ -486,7 +477,6 @@ def main() -> int:
         try:
             obj = extract_json_object(content)
             secs = obj.get("sections", [])
-            closing = str(obj.get("closing", "")).strip()
             if len(secs) < n_sec:
                 raise ValueError(f"sections 数量 {len(secs)} < {n_sec}")
             for i in range(n_sec):
@@ -497,7 +487,6 @@ def main() -> int:
                     nar[i] = item.strip()
                 else:
                     nar[i] = ""
-            nar[n_sec] = closing
         except Exception as e:  # noqa: BLE001
             print(f"[script] 解析失败：{e}", flush=True)
             errors = [f"解析失败：{e}"]
@@ -536,12 +525,8 @@ def main() -> int:
             "narration": nar[i],
             "source_key": s["title"],
         })
-    closing_def = defs[-1]
     script = {
         "sections": sections_out,
-        "closing": nar[n_sec],
-        "closingView": closing_def["view"],
-        "closingFocus": closing_def["focus"],
         "date": date,
         "llm": {"model": cfg("AGNES_MODEL", "agnes-3.0-flash")},
         "tone": {"words": sorted(TONE_WORDS), "allowed": 0, "max": 0},
