@@ -1,9 +1,9 @@
 {
   "date": "20261225",
-  "generatedAt": "2027-01-01T15:53:30+08:00",
+  "generatedAt": "2027-01-01T16:09:14+08:00",
   "fps": 30,
-  "total_frames": 34435,
-  "duration_sec": 1147.833,
+  "total_frames": 32674,
+  "duration_sec": 1089.133,
   "chapters": [
     {
       "id": "pqjy",
@@ -18,32 +18,32 @@
       "no": 2,
       "name": "集合竞价复盘",
       "startFrame": 4375,
-      "endFrame": 9208,
+      "endFrame": 7447,
       "voiceStart": 4375
     },
     {
       "id": "pmfp",
       "no": 3,
       "name": "盘面复盘",
-      "startFrame": 9238,
-      "endFrame": 18168,
-      "voiceStart": 9238
+      "startFrame": 7477,
+      "endFrame": 16407,
+      "voiceStart": 7477
     },
     {
       "id": "lhbfp",
       "no": 4,
       "name": "龙虎榜复盘",
-      "startFrame": 18198,
-      "endFrame": 26651,
-      "voiceStart": 18198
+      "startFrame": 16437,
+      "endFrame": 24890,
+      "voiceStart": 16437
     },
     {
       "id": "zjzhw",
       "no": 5,
       "name": "总结展望",
-      "startFrame": 26681,
-      "endFrame": 34435,
-      "voiceStart": 26681
+      "startFrame": 24920,
+      "endFrame": 32674,
+      "voiceStart": 24920
     }
   ],
   "units": [
@@ -67,35 +67,35 @@
       "unit": 2,
       "frames": [
         4375,
-        9238
+        7477
       ],
       "content": "jhjj"
     },
     {
       "unit": 3,
       "frames": [
-        9238,
-        18198
+        7477,
+        16437
       ],
       "content": "pmfp"
     },
     {
       "unit": 4,
       "frames": [
-        18198,
-        26681
+        16437,
+        24920
       ],
       "content": "lhbfp"
     },
     {
       "unit": 5,
       "frames": [
-        26681,
-        34435
+        24920,
+        32674
       ],
       "content": "zjzhw"
     }
   ],
-  "segment_count": 36,
-  "transition_count": 30
+  "segment_count": 33,
+  "transition_count": 27
 }

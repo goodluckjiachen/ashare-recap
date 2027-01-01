@@ -1,11 +1,11 @@
 {
   "date": "20261225",
-  "generatedAt": "2027-01-01T15:52:44+08:00",
+  "generatedAt": "2027-01-01T16:06:45+08:00",
   "fps": 30,
   "voice": "zh-CN-YunjianNeural",
   "speed": 1.0,
   "pitch": 1.0,
-  "voiceover_sec": 1072.992,
+  "voiceover_sec": 1022.112,
   "segments": [
     {
       "cardKey": "card_00",
@@ -733,16 +733,16 @@
       "index": 10
     },
     {
-      "kind": "topic",
-      "chapter": "芯片算力分化",
-      "part": "三、盘前热竞价表现",
-      "title": "芯片算力分化",
-      "narration": "台积电要在美国追加投资，但出口管制法案也要签。芯片板块极度分化。东方嘉盛竞价涨停，但盈新发展、天普股份直接跌停。整体表现没达到预期，资金集中在前排，后排抛压大。",
-      "line": 27,
-      "anchor": "消息面上，台积电在美投资",
-      "why_selected": "B显示盘中芯片板块重挫，盈新发展、天普股份跌停，东方嘉盛独立涨停，印证竞价分化。",
-      "hlStart": 26,
-      "hlEnd": 28,
+      "kind": "summary",
+      "chapter": "总结",
+      "part": "六、总结",
+      "title": "总结",
+      "narration": "今日竞价缩量承压，风险持续释放。主要股指全线低开，竞价跌停升到10家，亏钱效应集中在房地产、化工、部分高位芯片和大消费。核心活跃资金集中在芯片的东方嘉盛、机器人的广东鸿图、人工智能的恒宝股份等前排标的，同板块后排分化明显。市场整体资金防守意愿偏强，做多合力有待进一步观察。",
+      "line": 66,
+      "anchor": "今日竞价阶段市场呈现出缩量承压",
+      "why_selected": "二、整体情绪讲完后直接总结当日竞价核心特征与资金方向",
+      "hlStart": 66,
+      "hlEnd": 66,
       "view": "jingjia",
       "table": null,
       "rowCode": null,
@@ -751,257 +751,87 @@
       },
       "module": "jhjj",
       "localIndex": 4,
-      "text_hash": "1c74f57fda3ec3f4",
+      "text_hash": "3057ce34efa517b2",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
-      "duration_sec": 18.696,
-      "audio_frames": 561,
+      "duration_sec": 29.376,
+      "audio_frames": 882,
       "audioSrc": "data/20261225/audio/jhjj_04.mp3",
       "audio_file": "seg_04.mp3",
       "cues": [
         {
-          "text": "台积电要在美国追加投资，但出口管制法案也要签",
-          "raw": "台积电要在美国追加投资，但出口管制法案也要签。",
+          "text": "今日竞价缩量承压，风险持续释放",
+          "raw": "今日竞价缩量承压，风险持续释放。",
           "start_frame": 0,
-          "end_frame": 164,
-          "weight": 21.7
+          "end_frame": 102,
+          "weight": 14.7
         },
         {
-          "text": "芯片板块极度分化",
-          "raw": "芯片板块极度分化。",
-          "start_frame": 164,
-          "end_frame": 227,
+          "text": "主要股指全线低开",
+          "raw": "主要股指全线低开，",
+          "start_frame": 102,
+          "end_frame": 159,
           "weight": 8.35
         },
         {
-          "text": "东方嘉盛竞价涨停，但盈新发展、天普股份直接跌停",
-          "raw": "东方嘉盛竞价涨停，但盈新发展、天普股份直接跌停。",
-          "start_frame": 227,
-          "end_frame": 394,
-          "weight": 22.05
-        },
-        {
-          "text": "整体表现没达到预期，资金集中在前排，后排抛压大",
-          "raw": "整体表现没达到预期，资金集中在前排，后排抛压大。",
-          "start_frame": 394,
-          "end_frame": 561,
-          "weight": 22.05
-        }
-      ],
-      "index": 11
-    },
-    {
-      "kind": "topic",
-      "chapter": "机器人高位博弈",
-      "part": "三、盘前热竞价表现",
-      "title": "机器人高位博弈",
-      "narration": "机器人板块也在分化。广东鸿图竞价涨停，成功晋级。但一彬科技直接封跌停。连板高度压缩，资金只盯着确定性强的前排个股。后排和断板的，面临二次计价风险，要小心。",
-      "line": 39,
-      "anchor": "表现：广东鸿图（机器人）竞",
-      "why_selected": "B显示广东鸿图封4连板，一彬科技等后排批量跌停，机器人板块极度分化。",
-      "hlStart": 38,
-      "hlEnd": 39,
-      "view": "jingjia",
-      "table": null,
-      "rowCode": null,
-      "focus": {
-        "mode": "all"
-      },
-      "module": "jhjj",
-      "localIndex": 5,
-      "text_hash": "87ebb660f5fab9f9",
-      "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
-      "engine": "http",
-      "audio_format": "mp3",
-      "duration_sec": 18.648,
-      "audio_frames": 560,
-      "audioSrc": "data/20261225/audio/jhjj_05.mp3",
-      "audio_file": "seg_05.mp3",
-      "cues": [
-        {
-          "text": "机器人板块也在分化",
-          "raw": "机器人板块也在分化。",
-          "start_frame": 0,
-          "end_frame": 74,
+          "text": "竞价跌停升到10家",
+          "raw": "竞价跌停升到10家，",
+          "start_frame": 159,
+          "end_frame": 224,
           "weight": 9.35
         },
         {
-          "text": "广东鸿图竞价涨停，成功晋级",
-          "raw": "广东鸿图竞价涨停，成功晋级。",
-          "start_frame": 74,
-          "end_frame": 174,
-          "weight": 12.7
-        },
-        {
-          "text": "但一彬科技直接封跌停",
-          "raw": "但一彬科技直接封跌停。",
-          "start_frame": 174,
-          "end_frame": 255,
+          "text": "亏钱效应集中在房地产",
+          "raw": "亏钱效应集中在房地产、",
+          "start_frame": 224,
+          "end_frame": 296,
           "weight": 10.35
         },
         {
-          "text": "连板高度压缩，资金只盯着确定性强的前排个股",
-          "raw": "连板高度压缩，资金只盯着确定性强的前排个股。",
-          "start_frame": 255,
-          "end_frame": 418,
-          "weight": 20.7
+          "text": "化工、部分高位芯片和大消费",
+          "raw": "化工、部分高位芯片和大消费。",
+          "start_frame": 296,
+          "end_frame": 383,
+          "weight": 12.7
         },
         {
-          "text": "后排和断板的，面临二次计价风险，要小心",
-          "raw": "后排和断板的，面临二次计价风险，要小心。",
-          "start_frame": 418,
-          "end_frame": 560,
-          "weight": 18.05
-        }
-      ],
-      "index": 12
-    },
-    {
-      "kind": "hotspot",
-      "chapter": "三大资金合力",
-      "part": "四、核心热点解析",
-      "title": "三大资金合力",
-      "narration": "资金盯着三个方向。芯片上，东方嘉盛涨停，但盈新发展、天普股份跌停。机器人上，广东鸿图、恒宝股份晋级，但一彬科技、中公教育跌停。房地产和传统周期跌停集中，福星股份等多股封死，亏钱效应明显。",
-      "line": 47,
-      "anchor": "1. 芯片/半导体：利好与情绪",
-      "why_selected": "B显示AI、机器人前排抗跌，房地产等周期股破位下行，资金向高位前排抱团。",
-      "hlStart": 47,
-      "hlEnd": 49,
-      "view": "jingjia",
-      "table": null,
-      "rowCode": null,
-      "focus": {
-        "mode": "all"
-      },
-      "module": "jhjj",
-      "localIndex": 6,
-      "text_hash": "114a9be1f7d57649",
-      "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
-      "engine": "http",
-      "audio_format": "mp3",
-      "duration_sec": 21.6,
-      "audio_frames": 648,
-      "audioSrc": "data/20261225/audio/jhjj_06.mp3",
-      "audio_file": "seg_06.mp3",
-      "cues": [
+          "text": "核心活跃资金集中在芯片的东方嘉盛",
+          "raw": "核心活跃资金集中在芯片的东方嘉盛、",
+          "start_frame": 383,
+          "end_frame": 496,
+          "weight": 16.35
+        },
         {
-          "text": "资金盯着三个方向",
-          "raw": "资金盯着三个方向。",
-          "start_frame": 0,
-          "end_frame": 64,
+          "text": "机器人的广东鸿图",
+          "raw": "机器人的广东鸿图、",
+          "start_frame": 496,
+          "end_frame": 554,
           "weight": 8.35
         },
         {
-          "text": "芯片上，东方嘉盛涨停，但盈新发展、天普股份跌停",
-          "raw": "芯片上，东方嘉盛涨停，但盈新发展、天普股份跌停。",
-          "start_frame": 64,
-          "end_frame": 228,
-          "weight": 21.4
+          "text": "人工智能的恒宝股份等前排标的",
+          "raw": "人工智能的恒宝股份等前排标的，",
+          "start_frame": 554,
+          "end_frame": 653,
+          "weight": 14.35
         },
         {
-          "text": "机器人上，广东鸿图",
-          "raw": "机器人上，广东鸿图、",
-          "start_frame": 228,
-          "end_frame": 295,
-          "weight": 8.7
-        },
-        {
-          "text": "恒宝股份晋级，但一彬科技",
-          "raw": "恒宝股份晋级，但一彬科技、",
-          "start_frame": 295,
-          "end_frame": 384,
-          "weight": 11.7
-        },
-        {
-          "text": "中公教育跌停。房地产和传统周期跌停集中",
-          "raw": "中公教育跌停。房地产和传统周期跌停集中，",
-          "start_frame": 384,
-          "end_frame": 528,
-          "weight": 18.7
-        },
-        {
-          "text": "福星股份等多股封死",
-          "raw": "福星股份等多股封死，",
-          "start_frame": 528,
-          "end_frame": 599,
+          "text": "同板块后排分化明显",
+          "raw": "同板块后排分化明显。",
+          "start_frame": 653,
+          "end_frame": 718,
           "weight": 9.35
         },
         {
-          "text": "亏钱效应明显",
-          "raw": "亏钱效应明显。",
-          "start_frame": 599,
-          "end_frame": 648,
-          "weight": 6.35
+          "text": "市场整体资金防守意愿偏强，做多合力有待进一步观察",
+          "raw": "市场整体资金防守意愿偏强，做多合力有待进一步观察。",
+          "start_frame": 718,
+          "end_frame": 882,
+          "weight": 23.7
         }
       ],
-      "index": 13
-    },
-    {
-      "kind": "risk",
-      "chapter": "风险信号释放",
-      "part": "五、竞价异动与风险信号",
-      "title": "风险信号释放",
-      "narration": "竞价跌停多了，达到10家。福星股份、天普股份、美邦服饰、山鹰国际等都封了跌停。说明高位题材在退潮。涨停总封单只有12.10亿元，就3家涨停。多头转换频繁，开盘后封单稳不稳定，值得关注。",
-      "line": 61,
-      "anchor": "跌停家数增多与亏钱效应扩散",
-      "why_selected": "B显示收盘跌停66家，炸板率高，竞价风险信号在盘中全面扩散验证。",
-      "hlStart": 61,
-      "hlEnd": 62,
-      "view": "jingjia",
-      "table": null,
-      "rowCode": null,
-      "focus": {
-        "mode": "all"
-      },
-      "module": "jhjj",
-      "localIndex": 7,
-      "text_hash": "cc364f2b92e66af9",
-      "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
-      "engine": "http",
-      "audio_format": "mp3",
-      "duration_sec": 21.312,
-      "audio_frames": 640,
-      "audioSrc": "data/20261225/audio/jhjj_07.mp3",
-      "audio_file": "seg_07.mp3",
-      "cues": [
-        {
-          "text": "竞价跌停多了，达到10家",
-          "raw": "竞价跌停多了，达到10家。",
-          "start_frame": 0,
-          "end_frame": 90,
-          "weight": 11.7
-        },
-        {
-          "text": "福星股份、天普股份、美邦服饰、山鹰国际等都封了跌停",
-          "raw": "福星股份、天普股份、美邦服饰、山鹰国际等都封了跌停。",
-          "start_frame": 90,
-          "end_frame": 269,
-          "weight": 23.4
-        },
-        {
-          "text": "说明高位题材在退潮",
-          "raw": "说明高位题材在退潮。",
-          "start_frame": 269,
-          "end_frame": 340,
-          "weight": 9.35
-        },
-        {
-          "text": "涨停总封单只有12.10亿元，就3家涨停",
-          "raw": "涨停总封单只有12.10亿元，就3家涨停。",
-          "start_frame": 340,
-          "end_frame": 486,
-          "weight": 19.05
-        },
-        {
-          "text": "多头转换频繁，开盘后封单稳不稳定，值得关注",
-          "raw": "多头转换频繁，开盘后封单稳不稳定，值得关注。",
-          "start_frame": 486,
-          "end_frame": 640,
-          "weight": 20.05
-        }
-      ],
-      "index": 14
+      "index": 11
     },
     {
       "kind": "rank_buy",
@@ -1095,7 +925,7 @@
           "weight": 14.35
         }
       ],
-      "index": 15
+      "index": 12
     },
     {
       "kind": "rank_sell",
@@ -1182,7 +1012,7 @@
           "weight": 23.4
         }
       ],
-      "index": 16
+      "index": 13
     },
     {
       "kind": "org_buy",
@@ -1269,7 +1099,7 @@
           "weight": 13.35
         }
       ],
-      "index": 17
+      "index": 14
     },
     {
       "kind": "org_sell",
@@ -1363,7 +1193,7 @@
           "weight": 21.35
         }
       ],
-      "index": 18
+      "index": 15
     },
     {
       "kind": "seat",
@@ -1450,7 +1280,7 @@
           "weight": 12.35
         }
       ],
-      "index": 19
+      "index": 16
     },
     {
       "kind": "trend",
@@ -1565,7 +1395,7 @@
           "weight": 21.35
         }
       ],
-      "index": 20
+      "index": 17
     },
     {
       "kind": "reasons",
@@ -1631,7 +1461,7 @@
           "weight": 9.35
         }
       ],
-      "index": 21
+      "index": 18
     },
     {
       "kind": "closing",
@@ -1813,7 +1643,7 @@
           "weight": 11.35
         }
       ],
-      "index": 22
+      "index": 19
     },
     {
       "kind": "sentiment",
@@ -2040,7 +1870,7 @@
           "weight": 7.35
         }
       ],
-      "index": 23
+      "index": 20
     },
     {
       "kind": "intraday",
@@ -2141,7 +1971,7 @@
           "weight": 13.7
         }
       ],
-      "index": 24
+      "index": 21
     },
     {
       "kind": "kline",
@@ -2235,7 +2065,7 @@
           "weight": 17.35
         }
       ],
-      "index": 25
+      "index": 22
     },
     {
       "kind": "outlook",
@@ -2420,7 +2250,7 @@
           "weight": 8.35
         }
       ],
-      "index": 26
+      "index": 23
     },
     {
       "kind": "closing",
@@ -2560,7 +2390,7 @@
           "weight": 13.35
         }
       ],
-      "index": 27
+      "index": 24
     },
     {
       "kind": "index",
@@ -2647,7 +2477,7 @@
       "module": "pmfp",
       "localIndex": 0,
       "audioSrc": "data/20261225/audio/pmfp_00.mp3",
-      "index": 28
+      "index": 25
     },
     {
       "kind": "resonance",
@@ -2727,7 +2557,7 @@
       "module": "pmfp",
       "localIndex": 1,
       "audioSrc": "data/20261225/audio/pmfp_01.mp3",
-      "index": 29
+      "index": 26
     },
     {
       "kind": "news",
@@ -2821,7 +2651,7 @@
       "module": "pmfp",
       "localIndex": 2,
       "audioSrc": "data/20261225/audio/pmfp_02.mp3",
-      "index": 30
+      "index": 27
     },
     {
       "kind": "sector",
@@ -3048,7 +2878,7 @@
       "module": "pmfp",
       "localIndex": 3,
       "audioSrc": "data/20261225/audio/pmfp_03.mp3",
-      "index": 31
+      "index": 28
     },
     {
       "kind": "ladder",
@@ -3135,7 +2965,7 @@
       "module": "pmfp",
       "localIndex": 4,
       "audioSrc": "data/20261225/audio/pmfp_04.mp3",
-      "index": 32
+      "index": 29
     },
     {
       "kind": "movers",
@@ -3223,7 +3053,7 @@
       "module": "pmfp",
       "localIndex": 5,
       "audioSrc": "data/20261225/audio/pmfp_05.mp3",
-      "index": 33
+      "index": 30
     },
     {
       "kind": "overall",
@@ -3310,7 +3140,7 @@
       "module": "pmfp",
       "localIndex": 6,
       "audioSrc": "data/20261225/audio/pmfp_06.mp3",
-      "index": 34
+      "index": 31
     },
     {
       "kind": "closing",
@@ -3374,7 +3204,7 @@
       "module": "pmfp",
       "localIndex": 7,
       "audioSrc": "data/20261225/audio/pmfp_07.mp3",
-      "index": 35
+      "index": 32
     }
   ]
 }
