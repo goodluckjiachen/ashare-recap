@@ -1,6 +1,6 @@
 {
   "date": "20261225",
-  "generatedAt": "2027-01-01T18:47:39+08:00",
+  "generatedAt": "2027-01-01T19:09:48+08:00",
   "ok": true,
   "checks": [
     {
@@ -35,7 +35,7 @@
       "code": "C1",
       "name": "zjzhw 段数与叙事",
       "ok": true,
-      "detail": "段数 5（≥4）空段 无",
+      "detail": "段数 4（≥4）空段 无",
       "fatal": true
     },
     {

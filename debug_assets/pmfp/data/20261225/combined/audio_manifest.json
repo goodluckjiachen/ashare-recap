@@ -1,11 +1,11 @@
 {
   "date": "20261225",
-  "generatedAt": "2027-01-01T18:46:24+08:00",
+  "generatedAt": "2027-01-01T19:08:45+08:00",
   "fps": 30,
   "voice": "zh-CN-YunjianNeural",
   "speed": 1.0,
   "pitch": 1.0,
-  "voiceover_sec": 887.304,
+  "voiceover_sec": 809.4,
   "segments": [
     {
       "cardKey": "card_00",
@@ -1436,233 +1436,6 @@
       "index": 18
     },
     {
-      "kind": "sentiment",
-      "chapter": "市场情绪判断",
-      "part": "",
-      "title": "市场情绪判断",
-      "narration": "上证指数开3577.83点，高3600.39点，低3555.59点，收3557.74点，跌25.99点，跌幅0.73%。盘前稀土永磁、固态电池概念出现A级催化。竞价阶段涨停3家，跌停10家。收盘涨停24家，跌停66家，炸板率38%，成交1.23万亿。上涨家数771家，涨跌比0.16，较前一日1.21下降，上涨家数缩减2154家。连板家数7家，高度为4板，广东鸿图一字涨停。市场情绪处于冰点，资金结构呈现避险特征，出逃明显，主要战场集中在头部高标，后排跟风匮乏。支撑位在3555、3520-3530，压力位在3585-3600。龙虎榜显示净买席位为启明星辰、华宏科技，净卖席位为东方海洋、华胜天成。综合来看，市场短线情绪恶化，恐慌盘集中释放，进入深度调整期。",
-      "line": null,
-      "anchor": "",
-      "why_selected": "",
-      "hlStart": null,
-      "hlEnd": null,
-      "view": "sentiment",
-      "table": null,
-      "rowCode": null,
-      "focus": {
-        "mode": "intro"
-      },
-      "module": "zjzhw",
-      "localIndex": 0,
-      "text_hash": "0967ba1466f9083a",
-      "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
-      "engine": "http",
-      "audio_format": "mp3",
-      "duration_sec": 77.904,
-      "audio_frames": 2338,
-      "audioSrc": "data/20261225/audio/zjzhw_00.mp3",
-      "audio_file": "seg_00.mp3",
-      "cues": [
-        {
-          "text": "上证指数开3577.83点",
-          "raw": "上证指数开3577.83点，",
-          "start_frame": 0,
-          "end_frame": 99,
-          "weight": 12.7
-        },
-        {
-          "text": "高3600.39点",
-          "raw": "高3600.39点，",
-          "start_frame": 99,
-          "end_frame": 167,
-          "weight": 8.7
-        },
-        {
-          "text": "低3555.59点",
-          "raw": "低3555.59点，",
-          "start_frame": 167,
-          "end_frame": 235,
-          "weight": 8.7
-        },
-        {
-          "text": "收3557.74点",
-          "raw": "收3557.74点，",
-          "start_frame": 235,
-          "end_frame": 303,
-          "weight": 8.7
-        },
-        {
-          "text": "跌25.99点",
-          "raw": "跌25.99点，",
-          "start_frame": 303,
-          "end_frame": 356,
-          "weight": 6.7
-        },
-        {
-          "text": "跌幅0.73%",
-          "raw": "跌幅0.73%。",
-          "start_frame": 356,
-          "end_frame": 408,
-          "weight": 6.7
-        },
-        {
-          "text": "盘前稀土永磁、固态电池概念出现A级催化",
-          "raw": "盘前稀土永磁、固态电池概念出现A级催化。",
-          "start_frame": 408,
-          "end_frame": 554,
-          "weight": 18.7
-        },
-        {
-          "text": "竞价阶段涨停3家，跌停10家",
-          "raw": "竞价阶段涨停3家，跌停10家。",
-          "start_frame": 554,
-          "end_frame": 661,
-          "weight": 13.7
-        },
-        {
-          "text": "收盘涨停24家",
-          "raw": "收盘涨停24家，",
-          "start_frame": 661,
-          "end_frame": 719,
-          "weight": 7.35
-        },
-        {
-          "text": "跌停66家，炸板率38%",
-          "raw": "跌停66家，炸板率38%，",
-          "start_frame": 719,
-          "end_frame": 810,
-          "weight": 11.7
-        },
-        {
-          "text": "成交1.23万亿",
-          "raw": "成交1.23万亿。",
-          "start_frame": 810,
-          "end_frame": 870,
-          "weight": 7.7
-        },
-        {
-          "text": "上涨家数771家",
-          "raw": "上涨家数771家，",
-          "start_frame": 870,
-          "end_frame": 936,
-          "weight": 8.35
-        },
-        {
-          "text": "涨跌比0.16",
-          "raw": "涨跌比0.16，",
-          "start_frame": 936,
-          "end_frame": 988,
-          "weight": 6.7
-        },
-        {
-          "text": "较前一日1.21下降",
-          "raw": "较前一日1.21下降，",
-          "start_frame": 988,
-          "end_frame": 1064,
-          "weight": 9.7
-        },
-        {
-          "text": "上涨家数缩减2154家",
-          "raw": "上涨家数缩减2154家。",
-          "start_frame": 1064,
-          "end_frame": 1153,
-          "weight": 11.35
-        },
-        {
-          "text": "连板家数7家，高度为4板，广东鸿图一字涨停",
-          "raw": "连板家数7家，高度为4板，广东鸿图一字涨停。",
-          "start_frame": 1153,
-          "end_frame": 1309,
-          "weight": 20.05
-        },
-        {
-          "text": "市场情绪处于冰点",
-          "raw": "市场情绪处于冰点，",
-          "start_frame": 1309,
-          "end_frame": 1375,
-          "weight": 8.35
-        },
-        {
-          "text": "资金结构呈现避险特征",
-          "raw": "资金结构呈现避险特征，",
-          "start_frame": 1375,
-          "end_frame": 1455,
-          "weight": 10.35
-        },
-        {
-          "text": "出逃明显，主要战场集中在头部高标",
-          "raw": "出逃明显，主要战场集中在头部高标，",
-          "start_frame": 1455,
-          "end_frame": 1578,
-          "weight": 15.7
-        },
-        {
-          "text": "后排跟风匮乏。支撑位在3555",
-          "raw": "后排跟风匮乏。支撑位在3555、",
-          "start_frame": 1578,
-          "end_frame": 1693,
-          "weight": 14.7
-        },
-        {
-          "text": "3520-3530",
-          "raw": "3520-3530，",
-          "start_frame": 1693,
-          "end_frame": 1766,
-          "weight": 9.35
-        },
-        {
-          "text": "压力位在3585-3600",
-          "raw": "压力位在3585-3600。",
-          "start_frame": 1766,
-          "end_frame": 1871,
-          "weight": 13.35
-        },
-        {
-          "text": "龙虎榜显示净买席位为启明星辰",
-          "raw": "龙虎榜显示净买席位为启明星辰、",
-          "start_frame": 1871,
-          "end_frame": 1983,
-          "weight": 14.35
-        },
-        {
-          "text": "华宏科技，净卖席位为东方海洋",
-          "raw": "华宏科技，净卖席位为东方海洋、",
-          "start_frame": 1983,
-          "end_frame": 2090,
-          "weight": 13.7
-        },
-        {
-          "text": "华胜天成。综合来看",
-          "raw": "华胜天成。综合来看，",
-          "start_frame": 2090,
-          "end_frame": 2158,
-          "weight": 8.7
-        },
-        {
-          "text": "市场短线情绪恶化",
-          "raw": "市场短线情绪恶化，",
-          "start_frame": 2158,
-          "end_frame": 2223,
-          "weight": 8.35
-        },
-        {
-          "text": "恐慌盘集中释放",
-          "raw": "恐慌盘集中释放，",
-          "start_frame": 2223,
-          "end_frame": 2281,
-          "weight": 7.35
-        },
-        {
-          "text": "进入深度调整期",
-          "raw": "进入深度调整期。",
-          "start_frame": 2281,
-          "end_frame": 2338,
-          "weight": 7.35
-        }
-      ],
-      "index": 19
-    },
-    {
       "kind": "intraday",
       "chapter": "上证指数分时",
       "part": "",
@@ -1680,15 +1453,15 @@
         "mode": "full"
       },
       "module": "zjzhw",
-      "localIndex": 1,
+      "localIndex": 0,
       "text_hash": "db3b87089b9556e3",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
       "duration_sec": 29.112,
       "audio_frames": 874,
-      "audioSrc": "data/20261225/audio/zjzhw_01.mp3",
-      "audio_file": "seg_01.mp3",
+      "audioSrc": "data/20261225/audio/zjzhw_00.mp3",
+      "audio_file": "seg_00.mp3",
       "cues": [
         {
           "text": "上证指数今日开盘3577.83点",
@@ -1761,7 +1534,7 @@
           "weight": 13.7
         }
       ],
-      "index": 20
+      "index": 19
     },
     {
       "kind": "kline",
@@ -1781,15 +1554,15 @@
         "mode": "full"
       },
       "module": "zjzhw",
-      "localIndex": 2,
+      "localIndex": 1,
       "text_hash": "c3304313f98de334",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
       "duration_sec": 27.312,
       "audio_frames": 820,
-      "audioSrc": "data/20261225/audio/zjzhw_02.mp3",
-      "audio_file": "seg_02.mp3",
+      "audioSrc": "data/20261225/audio/zjzhw_01.mp3",
+      "audio_file": "seg_01.mp3",
       "cues": [
         {
           "text": "上证指数日K线最高3600.39点",
@@ -1855,7 +1628,7 @@
           "weight": 17.35
         }
       ],
-      "index": 21
+      "index": 20
     },
     {
       "kind": "outlook",
@@ -1875,15 +1648,15 @@
         "mode": "structure"
       },
       "module": "zjzhw",
-      "localIndex": 3,
+      "localIndex": 2,
       "text_hash": "4ee3c754bcf1ceaf",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
       "duration_sec": 66.192,
       "audio_frames": 1986,
-      "audioSrc": "data/20261225/audio/zjzhw_03.mp3",
-      "audio_file": "seg_03.mp3",
+      "audioSrc": "data/20261225/audio/zjzhw_02.mp3",
+      "audio_file": "seg_02.mp3",
       "cues": [
         {
           "text": "后市资金结构，资金聚焦网络安全/自主可控主线",
@@ -2040,7 +1813,7 @@
           "weight": 8.35
         }
       ],
-      "index": 22
+      "index": 21
     },
     {
       "kind": "closing",
@@ -2057,15 +1830,15 @@
         "mode": "risks"
       },
       "module": "zjzhw",
-      "localIndex": 4,
+      "localIndex": 3,
       "text_hash": "f7867d1c068df463",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
       "duration_sec": 53.4,
       "audio_frames": 1602,
-      "audioSrc": "data/20261225/audio/zjzhw_04.mp3",
-      "audio_file": "seg_04.mp3",
+      "audioSrc": "data/20261225/audio/zjzhw_03.mp3",
+      "audio_file": "seg_03.mp3",
       "cues": [
         {
           "text": "高位跌停潮持续扩散",
@@ -2187,7 +1960,7 @@
           "weight": 13.7
         }
       ],
-      "index": 23
+      "index": 22
     },
     {
       "kind": "index",
@@ -2274,7 +2047,7 @@
       "module": "pmfp",
       "localIndex": 0,
       "audioSrc": "data/20261225/audio/pmfp_00.mp3",
-      "index": 24
+      "index": 23
     },
     {
       "kind": "resonance",
@@ -2354,7 +2127,7 @@
       "module": "pmfp",
       "localIndex": 1,
       "audioSrc": "data/20261225/audio/pmfp_01.mp3",
-      "index": 25
+      "index": 24
     },
     {
       "kind": "news",
@@ -2448,7 +2221,7 @@
       "module": "pmfp",
       "localIndex": 2,
       "audioSrc": "data/20261225/audio/pmfp_02.mp3",
-      "index": 26
+      "index": 25
     },
     {
       "kind": "sector",
@@ -2675,7 +2448,7 @@
       "module": "pmfp",
       "localIndex": 3,
       "audioSrc": "data/20261225/audio/pmfp_03.mp3",
-      "index": 27
+      "index": 26
     },
     {
       "kind": "ladder",
@@ -2762,7 +2535,7 @@
       "module": "pmfp",
       "localIndex": 4,
       "audioSrc": "data/20261225/audio/pmfp_04.mp3",
-      "index": 28
+      "index": 27
     },
     {
       "kind": "movers",
@@ -2850,7 +2623,7 @@
       "module": "pmfp",
       "localIndex": 5,
       "audioSrc": "data/20261225/audio/pmfp_05.mp3",
-      "index": 29
+      "index": 28
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "date": "20261225",
   "title": "12月25日 A 股复盘",
-  "durationInFrames": 28483,
+  "durationInFrames": 26097,
   "fps": 30,
   "width": 1920,
   "height": 1080,
@@ -45,7 +45,7 @@
       "no": 5,
       "name": "总结展望",
       "startFrame": 20626,
-      "endFrame": 28483,
+      "endFrame": 26097,
       "voiceStart": 20626
     }
   ],
@@ -1773,195 +1773,6 @@
     },
     {
       "index": 25,
-      "kind": "sentiment",
-      "chapter": "市场情绪判断",
-      "title": "市场情绪判断",
-      "part": "",
-      "narration": "上证指数开3577.83点，高3600.39点，低3555.59点，收3557.74点，跌25.99点，跌幅0.73%。盘前稀土永磁、固态电池概念出现A级催化。竞价阶段涨停3家，跌停10家。收盘涨停24家，跌停66家，炸板率38%，成交1.23万亿。上涨家数771家，涨跌比0.16，较前一日1.21下降，上涨家数缩减2154家。连板家数7家，高度为4板，广东鸿图一字涨停。市场情绪处于冰点，资金结构呈现避险特征，出逃明显，主要战场集中在头部高标，后排跟风匮乏。支撑位在3555、3520-3530，压力位在3585-3600。龙虎榜显示净买席位为启明星辰、华宏科技，净卖席位为东方海洋、华胜天成。综合来看，市场短线情绪恶化，恐慌盘集中释放，进入深度调整期。",
-      "view": "sentiment",
-      "focus": {
-        "mode": "intro"
-      },
-      "audioFile": "seg_00.mp3",
-      "audioSrc": "data/20261225/audio/zjzhw_00.mp3",
-      "voiceStart": 20626,
-      "audioFrames": 2338,
-      "durationFrames": 2338,
-      "cues": [
-        {
-          "text": "上证指数开3577.83点",
-          "raw": "上证指数开3577.83点，",
-          "startFrame": 0,
-          "endFrame": 99
-        },
-        {
-          "text": "高3600.39点",
-          "raw": "高3600.39点，",
-          "startFrame": 99,
-          "endFrame": 167
-        },
-        {
-          "text": "低3555.59点",
-          "raw": "低3555.59点，",
-          "startFrame": 167,
-          "endFrame": 235
-        },
-        {
-          "text": "收3557.74点",
-          "raw": "收3557.74点，",
-          "startFrame": 235,
-          "endFrame": 303
-        },
-        {
-          "text": "跌25.99点",
-          "raw": "跌25.99点，",
-          "startFrame": 303,
-          "endFrame": 356
-        },
-        {
-          "text": "跌幅0.73%",
-          "raw": "跌幅0.73%。",
-          "startFrame": 356,
-          "endFrame": 408
-        },
-        {
-          "text": "盘前稀土永磁、固态电池概念出现A级催化",
-          "raw": "盘前稀土永磁、固态电池概念出现A级催化。",
-          "startFrame": 408,
-          "endFrame": 554
-        },
-        {
-          "text": "竞价阶段涨停3家，跌停10家",
-          "raw": "竞价阶段涨停3家，跌停10家。",
-          "startFrame": 554,
-          "endFrame": 661
-        },
-        {
-          "text": "收盘涨停24家",
-          "raw": "收盘涨停24家，",
-          "startFrame": 661,
-          "endFrame": 719
-        },
-        {
-          "text": "跌停66家，炸板率38%",
-          "raw": "跌停66家，炸板率38%，",
-          "startFrame": 719,
-          "endFrame": 810
-        },
-        {
-          "text": "成交1.23万亿",
-          "raw": "成交1.23万亿。",
-          "startFrame": 810,
-          "endFrame": 870
-        },
-        {
-          "text": "上涨家数771家",
-          "raw": "上涨家数771家，",
-          "startFrame": 870,
-          "endFrame": 936
-        },
-        {
-          "text": "涨跌比0.16",
-          "raw": "涨跌比0.16，",
-          "startFrame": 936,
-          "endFrame": 988
-        },
-        {
-          "text": "较前一日1.21下降",
-          "raw": "较前一日1.21下降，",
-          "startFrame": 988,
-          "endFrame": 1064
-        },
-        {
-          "text": "上涨家数缩减2154家",
-          "raw": "上涨家数缩减2154家。",
-          "startFrame": 1064,
-          "endFrame": 1153
-        },
-        {
-          "text": "连板家数7家，高度为4板，广东鸿图一字涨停",
-          "raw": "连板家数7家，高度为4板，广东鸿图一字涨停。",
-          "startFrame": 1153,
-          "endFrame": 1309
-        },
-        {
-          "text": "市场情绪处于冰点",
-          "raw": "市场情绪处于冰点，",
-          "startFrame": 1309,
-          "endFrame": 1375
-        },
-        {
-          "text": "资金结构呈现避险特征",
-          "raw": "资金结构呈现避险特征，",
-          "startFrame": 1375,
-          "endFrame": 1455
-        },
-        {
-          "text": "出逃明显，主要战场集中在头部高标",
-          "raw": "出逃明显，主要战场集中在头部高标，",
-          "startFrame": 1455,
-          "endFrame": 1578
-        },
-        {
-          "text": "后排跟风匮乏。支撑位在3555",
-          "raw": "后排跟风匮乏。支撑位在3555、",
-          "startFrame": 1578,
-          "endFrame": 1693
-        },
-        {
-          "text": "3520-3530",
-          "raw": "3520-3530，",
-          "startFrame": 1693,
-          "endFrame": 1766
-        },
-        {
-          "text": "压力位在3585-3600",
-          "raw": "压力位在3585-3600。",
-          "startFrame": 1766,
-          "endFrame": 1871
-        },
-        {
-          "text": "龙虎榜显示净买席位为启明星辰",
-          "raw": "龙虎榜显示净买席位为启明星辰、",
-          "startFrame": 1871,
-          "endFrame": 1983
-        },
-        {
-          "text": "华宏科技，净卖席位为东方海洋",
-          "raw": "华宏科技，净卖席位为东方海洋、",
-          "startFrame": 1983,
-          "endFrame": 2090
-        },
-        {
-          "text": "华胜天成。综合来看",
-          "raw": "华胜天成。综合来看，",
-          "startFrame": 2090,
-          "endFrame": 2158
-        },
-        {
-          "text": "市场短线情绪恶化",
-          "raw": "市场短线情绪恶化，",
-          "startFrame": 2158,
-          "endFrame": 2223
-        },
-        {
-          "text": "恐慌盘集中释放",
-          "raw": "恐慌盘集中释放，",
-          "startFrame": 2223,
-          "endFrame": 2281
-        },
-        {
-          "text": "进入深度调整期",
-          "raw": "进入深度调整期。",
-          "startFrame": 2281,
-          "endFrame": 2338
-        }
-      ],
-      "module": "zjzhw",
-      "localIndex": 0
-    },
-    {
-      "index": 26,
       "kind": "intraday",
       "chapter": "上证指数分时",
       "title": "上证指数分时",
@@ -1971,9 +1782,9 @@
       "focus": {
         "mode": "full"
       },
-      "audioFile": "seg_01.mp3",
-      "audioSrc": "data/20261225/audio/zjzhw_01.mp3",
-      "voiceStart": 23012,
+      "audioFile": "seg_00.mp3",
+      "audioSrc": "data/20261225/audio/zjzhw_00.mp3",
+      "voiceStart": 20626,
       "audioFrames": 874,
       "durationFrames": 874,
       "cues": [
@@ -2039,10 +1850,10 @@
         }
       ],
       "module": "zjzhw",
-      "localIndex": 1
+      "localIndex": 0
     },
     {
-      "index": 27,
+      "index": 26,
       "kind": "kline",
       "chapter": "上证指数日K",
       "title": "上证指数日K",
@@ -2052,9 +1863,9 @@
       "focus": {
         "mode": "full"
       },
-      "audioFile": "seg_02.mp3",
-      "audioSrc": "data/20261225/audio/zjzhw_02.mp3",
-      "voiceStart": 23934,
+      "audioFile": "seg_01.mp3",
+      "audioSrc": "data/20261225/audio/zjzhw_01.mp3",
+      "voiceStart": 21548,
       "audioFrames": 820,
       "durationFrames": 820,
       "cues": [
@@ -2114,10 +1925,10 @@
         }
       ],
       "module": "zjzhw",
-      "localIndex": 2
+      "localIndex": 1
     },
     {
-      "index": 28,
+      "index": 27,
       "kind": "outlook",
       "chapter": "后市结构与方向",
       "title": "后市结构与方向",
@@ -2127,9 +1938,9 @@
       "focus": {
         "mode": "structure"
       },
-      "audioFile": "seg_03.mp3",
-      "audioSrc": "data/20261225/audio/zjzhw_03.mp3",
-      "voiceStart": 24802,
+      "audioFile": "seg_02.mp3",
+      "audioSrc": "data/20261225/audio/zjzhw_02.mp3",
+      "voiceStart": 22416,
       "audioFrames": 1986,
       "durationFrames": 1986,
       "cues": [
@@ -2267,10 +2078,10 @@
         }
       ],
       "module": "zjzhw",
-      "localIndex": 3
+      "localIndex": 2
     },
     {
-      "index": 29,
+      "index": 28,
       "kind": "closing",
       "chapter": "收尾",
       "title": "收尾",
@@ -2280,9 +2091,9 @@
       "focus": {
         "mode": "risks"
       },
-      "audioFile": "seg_04.mp3",
-      "audioSrc": "data/20261225/audio/zjzhw_04.mp3",
-      "voiceStart": 26836,
+      "audioFile": "seg_03.mp3",
+      "audioSrc": "data/20261225/audio/zjzhw_03.mp3",
+      "voiceStart": 24450,
       "audioFrames": 1602,
       "durationFrames": 1602,
       "cues": [
@@ -2390,7 +2201,7 @@
         }
       ],
       "module": "zjzhw",
-      "localIndex": 4
+      "localIndex": 3
     }
   ],
   "transitions": [
@@ -2537,46 +2348,6 @@
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 22964,
-      "scrollStart": 22988,
-      "scrollEnd": 23006,
-      "settleEnd": 23012,
-      "nextStart": 23012,
-      "module": "zjzhw"
-    },
-    {
-      "fromIndex": 1,
-      "toIndex": 2,
-      "holdStart": 23886,
-      "scrollStart": 23910,
-      "scrollEnd": 23928,
-      "settleEnd": 23934,
-      "nextStart": 23934,
-      "module": "zjzhw"
-    },
-    {
-      "fromIndex": 2,
-      "toIndex": 3,
-      "holdStart": 24754,
-      "scrollStart": 24778,
-      "scrollEnd": 24796,
-      "settleEnd": 24802,
-      "nextStart": 24802,
-      "module": "zjzhw"
-    },
-    {
-      "fromIndex": 3,
-      "toIndex": 4,
-      "holdStart": 26788,
-      "scrollStart": 26812,
-      "scrollEnd": 26830,
-      "settleEnd": 26836,
-      "nextStart": 26836,
-      "module": "zjzhw"
-    },
-    {
-      "fromIndex": 0,
-      "toIndex": 1,
       "holdStart": 15668,
       "scrollStart": 15692,
       "scrollEnd": 15710,
@@ -2633,6 +2404,36 @@
       "settleEnd": 20075,
       "nextStart": 20075,
       "module": "lhbfp"
+    },
+    {
+      "fromIndex": 0,
+      "toIndex": 1,
+      "holdStart": 21500,
+      "scrollStart": 21524,
+      "scrollEnd": 21542,
+      "settleEnd": 21548,
+      "nextStart": 21548,
+      "module": "zjzhw"
+    },
+    {
+      "fromIndex": 1,
+      "toIndex": 2,
+      "holdStart": 22368,
+      "scrollStart": 22392,
+      "scrollEnd": 22410,
+      "settleEnd": 22416,
+      "nextStart": 22416,
+      "module": "zjzhw"
+    },
+    {
+      "fromIndex": 2,
+      "toIndex": 3,
+      "holdStart": 24402,
+      "scrollStart": 24426,
+      "scrollEnd": 24444,
+      "settleEnd": 24450,
+      "nextStart": 24450,
+      "module": "zjzhw"
     }
   ],
   "views": {
@@ -11217,7 +11018,7 @@
       "unit": 5,
       "frames": [
         20626,
-        28483
+        26097
       ],
       "content": "zjzhw"
     }
@@ -11254,9 +11055,9 @@
     {
       "module": "zjzhw",
       "startFrame": 20596,
-      "endFrame": 28483,
+      "endFrame": 26097,
       "lead": 30,
-      "len": 7887
+      "len": 5501
     }
   ],
   "cards": [
@@ -11273,5 +11074,5 @@
   "cardLead": 24,
   "cardTail": 24,
   "cardFade": 12,
-  "generatedAt": "2027-01-01T18:46:24+08:00"
+  "generatedAt": "2027-01-01T19:08:45+08:00"
 }
