@@ -98,7 +98,22 @@ def build_sections(views: dict) -> dict:
         if st.get("risk"):
             part += f"；风险：{st['risk']}"
         strat_parts.append(part)
-    strat_str = "。".join(strat_parts) or "—"
+    # 兜底：确保「短线策略」「中线策略」两个触发词始终存在（LLM 视图偶发缺 strategies 时）
+    if not any("短线策略" in p for p in strat_parts):
+        dirs = [d for d in (out.get("directions") or []) if isinstance(d, dict)]
+        short_items = "；".join(
+            f"{d.get('name', '')}：{d.get('note', '')}".strip("：")
+            for d in dirs[:2] if d.get("name")
+        ) or "关注当日主线方向与资金承接"
+        strat_parts.insert(0, f"短线策略：{short_items}")
+    if not any("中线策略" in p for p in strat_parts):
+        dirs = [d for d in (out.get("directions") or []) if isinstance(d, dict)]
+        mid_items = "；".join(
+            f"{d.get('name', '')}：{d.get('note', '')}".strip("：")
+            for d in dirs[2:4] if d.get("name")
+        ) or "关注机构重仓与景气方向"
+        strat_parts.append(f"中线策略：{mid_items}")
+    strat_str = "。".join(strat_parts)
     s4 = (
         f"后市资金结构，{out.get('structure', '')}。{strat_str}。"
     )
