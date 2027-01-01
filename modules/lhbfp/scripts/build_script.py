@@ -115,15 +115,6 @@ def build_sections(views: dict) -> dict:
     else:
         s7 = "异动原因统计方面，暂无数据。"
 
-    # 收尾（overview/cards）：第一部分总览内容并入，无操作建议、无AI免责声明
-    # 触发词顺序（市场情绪/资金结构/主要战场/龙头/出逃）= overview.reveals 锚点顺序
-    closing = (
-        f"综合来看，{md}龙虎榜数据显示，市场情绪方面，{ov.get('sentiment', '')}。"
-        f"资金结构方面，{ov.get('structure', '')}。"
-        f"主要战场方面，{ov.get('battlefield', '')}。"
-        f"资金追捧的龙头包括{leaders}；资金剧烈出逃的包括{exits}。"
-    )
-
     sections = [
         {"kind": "rank_buy", "title": "净买入前十", "narration": s1,
          "view": "rank", "focus": {"mode": "buy"}},
@@ -142,18 +133,16 @@ def build_sections(views: dict) -> dict:
     ]
 
     # 硬约束校验
-    all_text = "".join(sec["narration"] for sec in sections) + closing
+    all_text = "".join(sec["narration"] for sec in sections)
     for w in FORBIDDEN:
         if w in all_text:
             raise SystemExit(f"[build-script] 命中禁用词「{w}」，请调整模板")
 
+    # 收尾部分已按用户要求删除，仅保留 7 个榜单/席位/趋势/原因段
     script = {
         "date": date,
         "title": f"{md} 龙虎榜复盘",
         "sections": sections,
-        "closing": closing,
-        "closingView": "overview",
-        "closingFocus": {"mode": "cards"},
     }
     return script
 
@@ -168,11 +157,10 @@ def main() -> int:
     views = read_json(d / "views.json")
     script = build_sections(views)
     write_json(d / "script.json", script)
-    total = sum(len(s["narration"]) for s in script["sections"]) + len(script["closing"])
-    print(f"[build-script] 共 {len(script['sections']) + 1} 段，解说词 {total} 字")
+    total = sum(len(s["narration"]) for s in script["sections"])
+    print(f"[build-script] 共 {len(script['sections'])} 段，解说词 {total} 字")
     for i, s in enumerate(script["sections"], start=1):
         print(f"  段{i} [{s['title']}] view={s['view']} focus={s['focus']} {len(s['narration'])}字")
-    print(f"  段{len(script['sections']) + 1} closing {len(script['closing'])}字（含总览并入，无免责声明）")
     return 0
 
 

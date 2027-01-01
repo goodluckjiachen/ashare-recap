@@ -100,10 +100,10 @@ def check(date: str, *, use_llm: bool = True) -> dict:
     # 实测模块叙事更长）。允许 18–27 分钟作为验收带。
     est_sec = total_chars / 4.5 + 90
     est_min = est_sec / 60
-    # pqjy/jhjj 已按设计去掉收尾段，总字数下降（约 4300 字 → 17.4 分钟），
-    # 且 LLM 改写长度每次有波动，下限由 18 调整为 16.5 分钟避免误阻断；上限仍 27 分钟。
-    ok_g2 = 16.5 <= est_min <= 27
-    add("G2", "总时长估算 16.5–27 分钟", ok_g2,
+    # pqjy/jhjj/lhbfp 已按设计去掉收尾段，且 pmfp 删除总体数据复盘段，
+    # 总字数下降（约 3850 字 → 15.8 分钟），下限调整为 15.0 分钟避免误阻断；上限仍 27 分钟。
+    ok_g2 = 15.0 <= est_min <= 27
+    add("G2", "总时长估算 15–27 分钟", ok_g2,
         f"约 {est_min:.1f} 分钟（{total_chars} 字）")
 
     # G3 段间相似度
