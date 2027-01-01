@@ -183,7 +183,40 @@
       ],
       "revealAt": 12,
       "voiceStart": 30,
-      "index": 0
+      "index": 0,
+      "metrics": {
+        "index": {
+          "close": 3557.74,
+          "change": -25.99,
+          "changePct": -0.73,
+          "high": 3600.39,
+          "low": 3555.59,
+          "shape": "冲高回落中阴线，反包昨日阳线（阴包阳破位），砸穿短期均线支撑"
+        },
+        "amount": {
+          "text": "1.23万亿",
+          "deltaText": "+0.03万亿",
+          "yi": 12300.0
+        },
+        "breadth": {
+          "up": 771,
+          "upDelta": -2154,
+          "ratio": "0.16",
+          "limitUp": 24,
+          "limitDown": 66,
+          "brokenRate": 38,
+          "lianban": 7
+        },
+        "sentiment": {
+          "text": "冰点下杀、恐慌情绪放量发泄",
+          "strength": 14
+        },
+        "auction": {
+          "limitUpCount": 3,
+          "limitDownCount": 10,
+          "upCount": 1885
+        }
+      }
     },
     {
       "index": 1,
@@ -12093,7 +12126,40 @@
       "startFrame": 0,
       "endFrame": 1262,
       "voiceStart": 30,
-      "len": 1262
+      "len": 1262,
+      "metrics": {
+        "index": {
+          "close": 3557.74,
+          "change": -25.99,
+          "changePct": -0.73,
+          "high": 3600.39,
+          "low": 3555.59,
+          "shape": "冲高回落中阴线，反包昨日阳线（阴包阳破位），砸穿短期均线支撑"
+        },
+        "amount": {
+          "text": "1.23万亿",
+          "deltaText": "+0.03万亿",
+          "yi": 12300.0
+        },
+        "breadth": {
+          "up": 771,
+          "upDelta": -2154,
+          "ratio": "0.16",
+          "limitUp": 24,
+          "limitDown": 66,
+          "brokenRate": 38,
+          "lianban": 7
+        },
+        "sentiment": {
+          "text": "冰点下杀、恐慌情绪放量发泄",
+          "strength": 14
+        },
+        "auction": {
+          "limitUpCount": 3,
+          "limitDownCount": 10,
+          "upCount": 1885
+        }
+      }
     }
   ],
   "lead": 30,
