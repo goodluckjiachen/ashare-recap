@@ -1,7 +1,7 @@
 {
   "date": "20261225",
   "title": "12月25日 A 股复盘",
-  "durationInFrames": 31755,
+  "durationInFrames": 31369,
   "fps": 30,
   "width": 1920,
   "height": 1080,
@@ -37,16 +37,16 @@
       "no": 4,
       "name": "龙虎榜复盘",
       "startFrame": 15518,
-      "endFrame": 23971,
+      "endFrame": 23585,
       "voiceStart": 15518
     },
     {
       "id": "zjzhw",
       "no": 5,
       "name": "总结展望",
-      "startFrame": 24001,
-      "endFrame": 31755,
-      "voiceStart": 24001
+      "startFrame": 23615,
+      "endFrame": 31369,
+      "voiceStart": 23615
     }
   ],
   "segments": [
@@ -1351,7 +1351,7 @@
       "chapter": "净买入前十",
       "title": "净买入前十",
       "part": "",
-      "narration": "净买入前十方面，启明星辰（3.15亿元）、华宏科技（1.37亿元）、国光电器（1.35亿元）、三川智慧（9922.99万元）、东方嘉盛（9276.01万元）占据前列。启明星辰以3.15亿元居首。资金聚焦网络安全与信息技术、高弹性创业板/科创板标的方向。",
+      "narration": "净买入前十方面，启明星辰（3.15亿元）、华宏科技（1.37亿元）、国光电器（1.35亿元）、三川智慧（9922.99万元）、东方嘉盛（9276.01万元）占据前列。资金聚焦网络安全与信息技术、高弹性创业板/科创板标的方向。",
       "view": "rank",
       "focus": {
         "mode": "buy"
@@ -1359,62 +1359,56 @@
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_00.mp3",
       "voiceStart": 15518,
-      "audioFrames": 800,
-      "durationFrames": 800,
+      "audioFrames": 702,
+      "durationFrames": 702,
       "cues": [
         {
           "text": "净买入前十方面",
           "raw": "净买入前十方面，",
           "startFrame": 0,
-          "endFrame": 54
+          "endFrame": 53
         },
         {
           "text": "启明星辰（3.15亿元）",
           "raw": "启明星辰（3.15亿元）、",
-          "startFrame": 54,
-          "endFrame": 129
+          "startFrame": 53,
+          "endFrame": 128
         },
         {
           "text": "华宏科技（1.37亿元）",
           "raw": "华宏科技（1.37亿元）、",
-          "startFrame": 129,
-          "endFrame": 205
+          "startFrame": 128,
+          "endFrame": 204
         },
         {
           "text": "国光电器（1.35亿元）",
           "raw": "国光电器（1.35亿元）、",
-          "startFrame": 205,
-          "endFrame": 281
+          "startFrame": 204,
+          "endFrame": 279
         },
         {
           "text": "三川智慧（9922.99万元）",
           "raw": "三川智慧（9922.99万元）、",
-          "startFrame": 281,
-          "endFrame": 379
+          "startFrame": 279,
+          "endFrame": 376
         },
         {
           "text": "东方嘉盛（9276.01万元）占据前列",
           "raw": "东方嘉盛（9276.01万元）占据前列。",
-          "startFrame": 379,
-          "endFrame": 506
-        },
-        {
-          "text": "启明星辰以3.15亿元居首",
-          "raw": "启明星辰以3.15亿元居首。",
-          "startFrame": 506,
-          "endFrame": 598
+          "startFrame": 376,
+          "endFrame": 502
         },
         {
           "text": "资金聚焦网络安全与信息技术",
           "raw": "资金聚焦网络安全与信息技术、",
-          "startFrame": 598,
-          "endFrame": 695
+          "startFrame": 502,
+          "endFrame": 598
         },
         {
           "text": "高弹性创业板/科创板标的方向",
           "raw": "高弹性创业板/科创板标的方向。",
-          "startFrame": 695,
-          "endFrame": 800
+          "startFrame": 598,
+          "endFrame": 702
         }
       ],
       "module": "lhbfp",
@@ -1426,16 +1420,16 @@
       "chapter": "净卖出前十",
       "title": "净卖出前十",
       "part": "",
-      "narration": "净卖出前十方面，东方海洋（2.49亿元）、华胜天成（2.42亿元）、九安医疗（2.02亿元）、海能达（1.83亿元）、视涯科技（1.66亿元）占据前列。东方海洋以2.49亿元居首。资金流出集中于东方海洋、九安医疗、海能达、视涯科技。",
+      "narration": "净卖出前十方面，东方海洋（2.49亿元）、华胜天成（2.42亿元）、九安医疗（2.02亿元）、海能达（1.83亿元）、视涯科技（1.66亿元）占据前列。资金流出集中于东方海洋、九安医疗、海能达、视涯科技。",
       "view": "rank",
       "focus": {
         "mode": "sell"
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_01.mp3",
-      "voiceStart": 16366,
-      "audioFrames": 712,
-      "durationFrames": 712,
+      "voiceStart": 16268,
+      "audioFrames": 617,
+      "durationFrames": 617,
       "cues": [
         {
           "text": "净卖出前十方面",
@@ -1453,37 +1447,31 @@
           "text": "华胜天成（2.42亿元）",
           "raw": "华胜天成（2.42亿元）、",
           "startFrame": 128,
-          "endFrame": 204
+          "endFrame": 203
         },
         {
           "text": "九安医疗（2.02亿元）",
           "raw": "九安医疗（2.02亿元）、",
-          "startFrame": 204,
-          "endFrame": 279
+          "startFrame": 203,
+          "endFrame": 277
         },
         {
           "text": "海能达（1.83亿元）",
           "raw": "海能达（1.83亿元）、",
-          "startFrame": 279,
-          "endFrame": 347
+          "startFrame": 277,
+          "endFrame": 345
         },
         {
           "text": "视涯科技（1.66亿元）占据前列",
           "raw": "视涯科技（1.66亿元）占据前列。",
-          "startFrame": 347,
-          "endFrame": 451
-        },
-        {
-          "text": "东方海洋以2.49亿元居首",
-          "raw": "东方海洋以2.49亿元居首。",
-          "startFrame": 451,
-          "endFrame": 543
+          "startFrame": 345,
+          "endFrame": 449
         },
         {
           "text": "资金流出集中于东方海洋、九安医疗、海能达、视涯科技",
           "raw": "资金流出集中于东方海洋、九安医疗、海能达、视涯科技。",
-          "startFrame": 543,
-          "endFrame": 712
+          "startFrame": 449,
+          "endFrame": 617
         }
       ],
       "module": "lhbfp",
@@ -1495,16 +1483,16 @@
       "chapter": "机构净买入",
       "title": "机构净买入",
       "part": "",
-      "narration": "机构净买入方面，启明星辰（1.55亿元）、常山北明（1.42亿元）、吉大正元（5553.51万元）、华宏科技（4358.47万元）、尚水智能（2619.72万元）占据前列。启明星辰以1.55亿元居首。机构席位延续进攻与逆势承接。",
+      "narration": "机构净买入方面，启明星辰（1.55亿元）、常山北明（1.42亿元）、吉大正元（5553.51万元）、华宏科技（4358.47万元）、尚水智能（2619.72万元）占据前列。机构席位延续进攻与逆势承接。",
       "view": "org",
       "focus": {
         "mode": "buy"
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_02.mp3",
-      "voiceStart": 17126,
-      "audioFrames": 749,
-      "durationFrames": 749,
+      "voiceStart": 16933,
+      "audioFrames": 651,
+      "durationFrames": 651,
       "cues": [
         {
           "text": "机构净买入方面",
@@ -1534,25 +1522,19 @@
           "text": "华宏科技（4358.47万元）",
           "raw": "华宏科技（4358.47万元）、",
           "startFrame": 316,
-          "endFrame": 418
+          "endFrame": 417
         },
         {
           "text": "尚水智能（2619.72万元）占据前列",
           "raw": "尚水智能（2619.72万元）占据前列。",
-          "startFrame": 418,
-          "endFrame": 551
-        },
-        {
-          "text": "启明星辰以1.55亿元居首",
-          "raw": "启明星辰以1.55亿元居首。",
-          "startFrame": 551,
-          "endFrame": 647
+          "startFrame": 417,
+          "endFrame": 550
         },
         {
           "text": "机构席位延续进攻与逆势承接",
           "raw": "机构席位延续进攻与逆势承接。",
-          "startFrame": 647,
-          "endFrame": 749
+          "startFrame": 550,
+          "endFrame": 651
         }
       ],
       "module": "lhbfp",
@@ -1564,16 +1546,16 @@
       "chapter": "机构净卖出",
       "title": "机构净卖出",
       "part": "",
-      "narration": "机构净卖出方面，东方海洋（2.49亿元）、华胜天成（2.42亿元）、九安医疗（2.02亿元）、海能达（1.83亿元）、视涯科技（1.66亿元）位列前五。东方海洋以2.49亿元居首。稀土永磁及固态电池板块在盘前获得催化，但当日机构资金对高位与风险标的进行集中减持。",
+      "narration": "机构净卖出方面，东方海洋（2.49亿元）、华胜天成（2.42亿元）、九安医疗（2.02亿元）、海能达（1.83亿元）、视涯科技（1.66亿元）位列前五。稀土永磁及固态电池板块在盘前获得催化，但当日机构资金对高位与风险标的进行集中减持。",
       "view": "org",
       "focus": {
         "mode": "sell"
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_03.mp3",
-      "voiceStart": 17923,
-      "audioFrames": 811,
-      "durationFrames": 811,
+      "voiceStart": 17632,
+      "audioFrames": 716,
+      "durationFrames": 716,
       "cues": [
         {
           "text": "机构净卖出方面",
@@ -1591,43 +1573,37 @@
           "text": "华胜天成（2.42亿元）",
           "raw": "华胜天成（2.42亿元）、",
           "startFrame": 125,
-          "endFrame": 199
+          "endFrame": 198
         },
         {
           "text": "九安医疗（2.02亿元）",
           "raw": "九安医疗（2.02亿元）、",
-          "startFrame": 199,
-          "endFrame": 272
+          "startFrame": 198,
+          "endFrame": 270
         },
         {
           "text": "海能达（1.83亿元）",
           "raw": "海能达（1.83亿元）、",
-          "startFrame": 272,
-          "endFrame": 339
+          "startFrame": 270,
+          "endFrame": 336
         },
         {
           "text": "视涯科技（1.66亿元）位列前五",
           "raw": "视涯科技（1.66亿元）位列前五。",
-          "startFrame": 339,
-          "endFrame": 441
-        },
-        {
-          "text": "东方海洋以2.49亿元居首",
-          "raw": "东方海洋以2.49亿元居首。",
-          "startFrame": 441,
-          "endFrame": 530
+          "startFrame": 336,
+          "endFrame": 437
         },
         {
           "text": "稀土永磁及固态电池板块在盘前获得催化",
           "raw": "稀土永磁及固态电池板块在盘前获得催化，",
-          "startFrame": 530,
-          "endFrame": 660
+          "startFrame": 437,
+          "endFrame": 566
         },
         {
           "text": "但当日机构资金对高位与风险标的进行集中减持",
           "raw": "但当日机构资金对高位与风险标的进行集中减持。",
-          "startFrame": 660,
-          "endFrame": 811
+          "startFrame": 566,
+          "endFrame": 716
         }
       ],
       "module": "lhbfp",
@@ -1646,7 +1622,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_04.mp3",
-      "voiceStart": 18782,
+      "voiceStart": 18396,
       "audioFrames": 985,
       "durationFrames": 985,
       "cues": [
@@ -1715,7 +1691,7 @@
       },
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_05.mp3",
-      "voiceStart": 19815,
+      "voiceStart": 19429,
       "audioFrames": 1150,
       "durationFrames": 1150,
       "cues": [
@@ -1808,7 +1784,7 @@
       },
       "audioFile": "seg_06.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_06.mp3",
-      "voiceStart": 21013,
+      "voiceStart": 20627,
       "audioFrames": 476,
       "durationFrames": 476,
       "cues": [
@@ -1859,7 +1835,7 @@
       },
       "audioFile": "seg_07.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_07.mp3",
-      "voiceStart": 21537,
+      "voiceStart": 21151,
       "audioFrames": 2389,
       "durationFrames": 2389,
       "cues": [
@@ -2012,7 +1988,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_00.mp3",
-      "voiceStart": 24001,
+      "voiceStart": 23615,
       "audioFrames": 2338,
       "durationFrames": 2338,
       "cues": [
@@ -2201,7 +2177,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_01.mp3",
-      "voiceStart": 26387,
+      "voiceStart": 26001,
       "audioFrames": 874,
       "durationFrames": 874,
       "cues": [
@@ -2282,7 +2258,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_02.mp3",
-      "voiceStart": 27309,
+      "voiceStart": 26923,
       "audioFrames": 820,
       "durationFrames": 820,
       "cues": [
@@ -2357,7 +2333,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_03.mp3",
-      "voiceStart": 28177,
+      "voiceStart": 27791,
       "audioFrames": 1986,
       "durationFrames": 1986,
       "cues": [
@@ -2510,7 +2486,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_04.mp3",
-      "voiceStart": 30211,
+      "voiceStart": 29825,
       "audioFrames": 1499,
       "durationFrames": 1499,
       "cues": [
@@ -2769,112 +2745,112 @@
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 16318,
-      "scrollStart": 16342,
-      "scrollEnd": 16360,
-      "settleEnd": 16366,
-      "nextStart": 16366,
+      "holdStart": 25953,
+      "scrollStart": 25977,
+      "scrollEnd": 25995,
+      "settleEnd": 26001,
+      "nextStart": 26001,
+      "module": "zjzhw"
+    },
+    {
+      "fromIndex": 1,
+      "toIndex": 2,
+      "holdStart": 26875,
+      "scrollStart": 26899,
+      "scrollEnd": 26917,
+      "settleEnd": 26923,
+      "nextStart": 26923,
+      "module": "zjzhw"
+    },
+    {
+      "fromIndex": 2,
+      "toIndex": 3,
+      "holdStart": 27743,
+      "scrollStart": 27767,
+      "scrollEnd": 27785,
+      "settleEnd": 27791,
+      "nextStart": 27791,
+      "module": "zjzhw"
+    },
+    {
+      "fromIndex": 3,
+      "toIndex": 4,
+      "holdStart": 29777,
+      "scrollStart": 29801,
+      "scrollEnd": 29819,
+      "settleEnd": 29825,
+      "nextStart": 29825,
+      "module": "zjzhw"
+    },
+    {
+      "fromIndex": 0,
+      "toIndex": 1,
+      "holdStart": 16220,
+      "scrollStart": 16244,
+      "scrollEnd": 16262,
+      "settleEnd": 16268,
+      "nextStart": 16268,
       "module": "lhbfp"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 17078,
-      "scrollStart": 17102,
-      "scrollEnd": 17120,
-      "settleEnd": 17126,
-      "nextStart": 17126,
+      "holdStart": 16885,
+      "scrollStart": 16909,
+      "scrollEnd": 16927,
+      "settleEnd": 16933,
+      "nextStart": 16933,
       "module": "lhbfp"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 17875,
-      "scrollStart": 17899,
-      "scrollEnd": 17917,
-      "settleEnd": 17923,
-      "nextStart": 17923,
+      "holdStart": 17584,
+      "scrollStart": 17608,
+      "scrollEnd": 17626,
+      "settleEnd": 17632,
+      "nextStart": 17632,
       "module": "lhbfp"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 18734,
-      "scrollStart": 18758,
-      "scrollEnd": 18776,
-      "settleEnd": 18782,
-      "nextStart": 18782,
+      "holdStart": 18348,
+      "scrollStart": 18372,
+      "scrollEnd": 18390,
+      "settleEnd": 18396,
+      "nextStart": 18396,
       "module": "lhbfp"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 19767,
-      "scrollStart": 19791,
-      "scrollEnd": 19809,
-      "settleEnd": 19815,
-      "nextStart": 19815,
+      "holdStart": 19381,
+      "scrollStart": 19405,
+      "scrollEnd": 19423,
+      "settleEnd": 19429,
+      "nextStart": 19429,
       "module": "lhbfp"
     },
     {
       "fromIndex": 5,
       "toIndex": 6,
-      "holdStart": 20965,
-      "scrollStart": 20989,
-      "scrollEnd": 21007,
-      "settleEnd": 21013,
-      "nextStart": 21013,
+      "holdStart": 20579,
+      "scrollStart": 20603,
+      "scrollEnd": 20621,
+      "settleEnd": 20627,
+      "nextStart": 20627,
       "module": "lhbfp"
     },
     {
       "fromIndex": 6,
       "toIndex": 7,
-      "holdStart": 21489,
-      "scrollStart": 21513,
-      "scrollEnd": 21531,
-      "settleEnd": 21537,
-      "nextStart": 21537,
+      "holdStart": 21103,
+      "scrollStart": 21127,
+      "scrollEnd": 21145,
+      "settleEnd": 21151,
+      "nextStart": 21151,
       "module": "lhbfp"
-    },
-    {
-      "fromIndex": 0,
-      "toIndex": 1,
-      "holdStart": 26339,
-      "scrollStart": 26363,
-      "scrollEnd": 26381,
-      "settleEnd": 26387,
-      "nextStart": 26387,
-      "module": "zjzhw"
-    },
-    {
-      "fromIndex": 1,
-      "toIndex": 2,
-      "holdStart": 27261,
-      "scrollStart": 27285,
-      "scrollEnd": 27303,
-      "settleEnd": 27309,
-      "nextStart": 27309,
-      "module": "zjzhw"
-    },
-    {
-      "fromIndex": 2,
-      "toIndex": 3,
-      "holdStart": 28129,
-      "scrollStart": 28153,
-      "scrollEnd": 28171,
-      "settleEnd": 28177,
-      "nextStart": 28177,
-      "module": "zjzhw"
-    },
-    {
-      "fromIndex": 3,
-      "toIndex": 4,
-      "holdStart": 30163,
-      "scrollStart": 30187,
-      "scrollEnd": 30205,
-      "settleEnd": 30211,
-      "nextStart": 30211,
-      "module": "zjzhw"
     }
   ],
   "views": {
@@ -11451,15 +11427,15 @@
       "unit": 4,
       "frames": [
         15518,
-        24001
+        23615
       ],
       "content": "lhbfp"
     },
     {
       "unit": 5,
       "frames": [
-        24001,
-        31755
+        23615,
+        31369
       ],
       "content": "zjzhw"
     }
@@ -11489,14 +11465,14 @@
     {
       "module": "lhbfp",
       "startFrame": 15488,
-      "endFrame": 23971,
+      "endFrame": 23585,
       "lead": 30,
-      "len": 8483
+      "len": 8097
     },
     {
       "module": "zjzhw",
-      "startFrame": 23971,
-      "endFrame": 31755,
+      "startFrame": 23585,
+      "endFrame": 31369,
       "lead": 30,
       "len": 7784
     }
@@ -11515,5 +11491,5 @@
   "cardLead": 24,
   "cardTail": 24,
   "cardFade": 12,
-  "generatedAt": "2027-01-01T17:36:16+08:00"
+  "generatedAt": "2027-01-01T17:42:04+08:00"
 }

@@ -1,11 +1,11 @@
 {
   "date": "20261225",
-  "generatedAt": "2027-01-01T17:36:16+08:00",
+  "generatedAt": "2027-01-01T17:42:04+08:00",
   "fps": 30,
   "voice": "zh-CN-YunjianNeural",
   "speed": 1.0,
   "pitch": 1.0,
-  "voiceover_sec": 993.12,
+  "voiceover_sec": 980.256,
   "segments": [
     {
       "cardKey": "card_00",
@@ -838,7 +838,7 @@
       "chapter": "净买入前十",
       "part": "",
       "title": "净买入前十",
-      "narration": "净买入前十方面，启明星辰（3.15亿元）、华宏科技（1.37亿元）、国光电器（1.35亿元）、三川智慧（9922.99万元）、东方嘉盛（9276.01万元）占据前列。启明星辰以3.15亿元居首。资金聚焦网络安全与信息技术、高弹性创业板/科创板标的方向。",
+      "narration": "净买入前十方面，启明星辰（3.15亿元）、华宏科技（1.37亿元）、国光电器（1.35亿元）、三川智慧（9922.99万元）、东方嘉盛（9276.01万元）占据前列。资金聚焦网络安全与信息技术、高弹性创业板/科创板标的方向。",
       "line": null,
       "anchor": "",
       "why_selected": "",
@@ -852,12 +852,12 @@
       },
       "module": "lhbfp",
       "localIndex": 0,
-      "text_hash": "4d335bf932a8ae15",
+      "text_hash": "88371e1b7a934d38",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
-      "duration_sec": 26.664,
-      "audio_frames": 800,
+      "duration_sec": 23.376,
+      "audio_frames": 702,
       "audioSrc": "data/20261225/audio/lhbfp_00.mp3",
       "audio_file": "seg_00.mp3",
       "cues": [
@@ -865,63 +865,56 @@
           "text": "净买入前十方面",
           "raw": "净买入前十方面，",
           "start_frame": 0,
-          "end_frame": 54,
+          "end_frame": 53,
           "weight": 7.35
         },
         {
           "text": "启明星辰（3.15亿元）",
           "raw": "启明星辰（3.15亿元）、",
-          "start_frame": 54,
-          "end_frame": 129,
+          "start_frame": 53,
+          "end_frame": 128,
           "weight": 10.4
         },
         {
           "text": "华宏科技（1.37亿元）",
           "raw": "华宏科技（1.37亿元）、",
-          "start_frame": 129,
-          "end_frame": 205,
+          "start_frame": 128,
+          "end_frame": 204,
           "weight": 10.4
         },
         {
           "text": "国光电器（1.35亿元）",
           "raw": "国光电器（1.35亿元）、",
-          "start_frame": 205,
-          "end_frame": 281,
+          "start_frame": 204,
+          "end_frame": 279,
           "weight": 10.4
         },
         {
           "text": "三川智慧（9922.99万元）",
           "raw": "三川智慧（9922.99万元）、",
-          "start_frame": 281,
-          "end_frame": 379,
+          "start_frame": 279,
+          "end_frame": 376,
           "weight": 13.4
         },
         {
           "text": "东方嘉盛（9276.01万元）占据前列",
           "raw": "东方嘉盛（9276.01万元）占据前列。",
-          "start_frame": 379,
-          "end_frame": 506,
+          "start_frame": 376,
+          "end_frame": 502,
           "weight": 17.4
-        },
-        {
-          "text": "启明星辰以3.15亿元居首",
-          "raw": "启明星辰以3.15亿元居首。",
-          "start_frame": 506,
-          "end_frame": 598,
-          "weight": 12.7
         },
         {
           "text": "资金聚焦网络安全与信息技术",
           "raw": "资金聚焦网络安全与信息技术、",
-          "start_frame": 598,
-          "end_frame": 695,
+          "start_frame": 502,
+          "end_frame": 598,
           "weight": 13.35
         },
         {
           "text": "高弹性创业板/科创板标的方向",
           "raw": "高弹性创业板/科创板标的方向。",
-          "start_frame": 695,
-          "end_frame": 800,
+          "start_frame": 598,
+          "end_frame": 702,
           "weight": 14.35
         }
       ],
@@ -932,7 +925,7 @@
       "chapter": "净卖出前十",
       "part": "",
       "title": "净卖出前十",
-      "narration": "净卖出前十方面，东方海洋（2.49亿元）、华胜天成（2.42亿元）、九安医疗（2.02亿元）、海能达（1.83亿元）、视涯科技（1.66亿元）占据前列。东方海洋以2.49亿元居首。资金流出集中于东方海洋、九安医疗、海能达、视涯科技。",
+      "narration": "净卖出前十方面，东方海洋（2.49亿元）、华胜天成（2.42亿元）、九安医疗（2.02亿元）、海能达（1.83亿元）、视涯科技（1.66亿元）占据前列。资金流出集中于东方海洋、九安医疗、海能达、视涯科技。",
       "line": null,
       "anchor": "",
       "why_selected": "",
@@ -946,12 +939,12 @@
       },
       "module": "lhbfp",
       "localIndex": 1,
-      "text_hash": "b8cd8bfc989b902e",
+      "text_hash": "724c0fc2fb50b26d",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
-      "duration_sec": 23.712,
-      "audio_frames": 712,
+      "duration_sec": 20.544,
+      "audio_frames": 617,
       "audioSrc": "data/20261225/audio/lhbfp_01.mp3",
       "audio_file": "seg_01.mp3",
       "cues": [
@@ -973,42 +966,35 @@
           "text": "华胜天成（2.42亿元）",
           "raw": "华胜天成（2.42亿元）、",
           "start_frame": 128,
-          "end_frame": 204,
+          "end_frame": 203,
           "weight": 10.4
         },
         {
           "text": "九安医疗（2.02亿元）",
           "raw": "九安医疗（2.02亿元）、",
-          "start_frame": 204,
-          "end_frame": 279,
+          "start_frame": 203,
+          "end_frame": 277,
           "weight": 10.4
         },
         {
           "text": "海能达（1.83亿元）",
           "raw": "海能达（1.83亿元）、",
-          "start_frame": 279,
-          "end_frame": 347,
+          "start_frame": 277,
+          "end_frame": 345,
           "weight": 9.4
         },
         {
           "text": "视涯科技（1.66亿元）占据前列",
           "raw": "视涯科技（1.66亿元）占据前列。",
-          "start_frame": 347,
-          "end_frame": 451,
+          "start_frame": 345,
+          "end_frame": 449,
           "weight": 14.4
-        },
-        {
-          "text": "东方海洋以2.49亿元居首",
-          "raw": "东方海洋以2.49亿元居首。",
-          "start_frame": 451,
-          "end_frame": 543,
-          "weight": 12.7
         },
         {
           "text": "资金流出集中于东方海洋、九安医疗、海能达、视涯科技",
           "raw": "资金流出集中于东方海洋、九安医疗、海能达、视涯科技。",
-          "start_frame": 543,
-          "end_frame": 712,
+          "start_frame": 449,
+          "end_frame": 617,
           "weight": 23.4
         }
       ],
@@ -1019,7 +1005,7 @@
       "chapter": "机构净买入",
       "part": "",
       "title": "机构净买入",
-      "narration": "机构净买入方面，启明星辰（1.55亿元）、常山北明（1.42亿元）、吉大正元（5553.51万元）、华宏科技（4358.47万元）、尚水智能（2619.72万元）占据前列。启明星辰以1.55亿元居首。机构席位延续进攻与逆势承接。",
+      "narration": "机构净买入方面，启明星辰（1.55亿元）、常山北明（1.42亿元）、吉大正元（5553.51万元）、华宏科技（4358.47万元）、尚水智能（2619.72万元）占据前列。机构席位延续进攻与逆势承接。",
       "line": null,
       "anchor": "",
       "why_selected": "",
@@ -1033,12 +1019,12 @@
       },
       "module": "lhbfp",
       "localIndex": 2,
-      "text_hash": "3d3e726247921181",
+      "text_hash": "888d8fee905fd93b",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
-      "duration_sec": 24.936,
-      "audio_frames": 749,
+      "duration_sec": 21.696,
+      "audio_frames": 651,
       "audioSrc": "data/20261225/audio/lhbfp_02.mp3",
       "audio_file": "seg_02.mp3",
       "cues": [
@@ -1074,28 +1060,21 @@
           "text": "华宏科技（4358.47万元）",
           "raw": "华宏科技（4358.47万元）、",
           "start_frame": 316,
-          "end_frame": 418,
+          "end_frame": 417,
           "weight": 13.4
         },
         {
           "text": "尚水智能（2619.72万元）占据前列",
           "raw": "尚水智能（2619.72万元）占据前列。",
-          "start_frame": 418,
-          "end_frame": 551,
+          "start_frame": 417,
+          "end_frame": 550,
           "weight": 17.4
-        },
-        {
-          "text": "启明星辰以1.55亿元居首",
-          "raw": "启明星辰以1.55亿元居首。",
-          "start_frame": 551,
-          "end_frame": 647,
-          "weight": 12.7
         },
         {
           "text": "机构席位延续进攻与逆势承接",
           "raw": "机构席位延续进攻与逆势承接。",
-          "start_frame": 647,
-          "end_frame": 749,
+          "start_frame": 550,
+          "end_frame": 651,
           "weight": 13.35
         }
       ],
@@ -1106,7 +1085,7 @@
       "chapter": "机构净卖出",
       "part": "",
       "title": "机构净卖出",
-      "narration": "机构净卖出方面，东方海洋（2.49亿元）、华胜天成（2.42亿元）、九安医疗（2.02亿元）、海能达（1.83亿元）、视涯科技（1.66亿元）位列前五。东方海洋以2.49亿元居首。稀土永磁及固态电池板块在盘前获得催化，但当日机构资金对高位与风险标的进行集中减持。",
+      "narration": "机构净卖出方面，东方海洋（2.49亿元）、华胜天成（2.42亿元）、九安医疗（2.02亿元）、海能达（1.83亿元）、视涯科技（1.66亿元）位列前五。稀土永磁及固态电池板块在盘前获得催化，但当日机构资金对高位与风险标的进行集中减持。",
       "line": null,
       "anchor": "",
       "why_selected": "",
@@ -1120,12 +1099,12 @@
       },
       "module": "lhbfp",
       "localIndex": 3,
-      "text_hash": "6e4fe3d4e9cf9c65",
+      "text_hash": "b52e2948f306d4d0",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_format": "mp3",
-      "duration_sec": 27.024,
-      "audio_frames": 811,
+      "duration_sec": 23.856,
+      "audio_frames": 716,
       "audioSrc": "data/20261225/audio/lhbfp_03.mp3",
       "audio_file": "seg_03.mp3",
       "cues": [
@@ -1147,49 +1126,42 @@
           "text": "华胜天成（2.42亿元）",
           "raw": "华胜天成（2.42亿元）、",
           "start_frame": 125,
-          "end_frame": 199,
+          "end_frame": 198,
           "weight": 10.4
         },
         {
           "text": "九安医疗（2.02亿元）",
           "raw": "九安医疗（2.02亿元）、",
-          "start_frame": 199,
-          "end_frame": 272,
+          "start_frame": 198,
+          "end_frame": 270,
           "weight": 10.4
         },
         {
           "text": "海能达（1.83亿元）",
           "raw": "海能达（1.83亿元）、",
-          "start_frame": 272,
-          "end_frame": 339,
+          "start_frame": 270,
+          "end_frame": 336,
           "weight": 9.4
         },
         {
           "text": "视涯科技（1.66亿元）位列前五",
           "raw": "视涯科技（1.66亿元）位列前五。",
-          "start_frame": 339,
-          "end_frame": 441,
+          "start_frame": 336,
+          "end_frame": 437,
           "weight": 14.4
-        },
-        {
-          "text": "东方海洋以2.49亿元居首",
-          "raw": "东方海洋以2.49亿元居首。",
-          "start_frame": 441,
-          "end_frame": 530,
-          "weight": 12.7
         },
         {
           "text": "稀土永磁及固态电池板块在盘前获得催化",
           "raw": "稀土永磁及固态电池板块在盘前获得催化，",
-          "start_frame": 530,
-          "end_frame": 660,
+          "start_frame": 437,
+          "end_frame": 566,
           "weight": 18.35
         },
         {
           "text": "但当日机构资金对高位与风险标的进行集中减持",
           "raw": "但当日机构资金对高位与风险标的进行集中减持。",
-          "start_frame": 660,
-          "end_frame": 811,
+          "start_frame": 566,
+          "end_frame": 716,
           "weight": 21.35
         }
       ],
