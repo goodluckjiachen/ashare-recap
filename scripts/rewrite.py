@@ -120,8 +120,8 @@ def required_triggers(date: str, module: str, kind: str) -> tuple[str, ...]:
     return REQUIRED_TRIGGERS.get((module, kind), ())
 
 # 全片最后一句固定收束语（用户要求：仅在最后部分解说完后保留「复盘完毕」提示，
-# 并在解说词中增加「今天的复盘就到这里。」）
-FINAL_LINE = "今天的复盘就到这里。"
+# 并在解说词中增加「今天的复盘就到这里，谢谢观看。」）
+FINAL_LINE = "今天的复盘就到这里，谢谢观看。"
 
 # 基线冲突（v0.2 方案决定）
 _BASELINE_FIX = [

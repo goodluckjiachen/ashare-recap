@@ -126,7 +126,7 @@ def build_sections(views: dict) -> dict:
         f"综合来看，{md}市场情绪呈现{headline}特征，上证指数收于{close_}点，"
         f"较前一交易日{chgword}{fmt(abs(chg))}点（{pct}%），"
         f"后市结构上，{out.get('structure', '')}。"
-        f"今天的复盘就到这里。"
+        f"今天的复盘就到这里，谢谢观看。"
     )
 
     sections = [
