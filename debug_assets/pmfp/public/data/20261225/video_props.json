@@ -1,7 +1,7 @@
 {
   "date": "20261225",
   "title": "12月25日 A 股复盘",
-  "durationInFrames": 32674,
+  "durationInFrames": 32565,
   "fps": 30,
   "width": 1920,
   "height": 1080,
@@ -29,24 +29,24 @@
       "no": 3,
       "name": "盘面复盘",
       "startFrame": 7477,
-      "endFrame": 16407,
+      "endFrame": 16298,
       "voiceStart": 7477
     },
     {
       "id": "lhbfp",
       "no": 4,
       "name": "龙虎榜复盘",
-      "startFrame": 16437,
-      "endFrame": 24890,
-      "voiceStart": 16437
+      "startFrame": 16328,
+      "endFrame": 24781,
+      "voiceStart": 16328
     },
     {
       "id": "zjzhw",
       "no": 5,
       "name": "总结展望",
-      "startFrame": 24920,
-      "endFrame": 32674,
-      "voiceStart": 24920
+      "startFrame": 24811,
+      "endFrame": 32565,
+      "voiceStart": 24811
     }
   ],
   "segments": [
@@ -1230,7 +1230,7 @@
       "chapter": "个股复盘",
       "title": "个股复盘",
       "part": "",
-      "narration": "广东鸿图机器人4天4板。恒宝股份人工智能3天3板。一彬科技机器人09:25一字跌停。龙版传媒AI出版13:05跌停。常山北明算力14:52踩踏跌停。科恒股份稀土20cm涨停。中国科传人工智能09:31炸板未回封。中银证券大金融09:50炸板。",
+      "narration": "今天市场最高连板的是广东鸿图，4板。龙虎榜净买入最多的是启明星辰，净买入3.15亿元。龙虎榜净卖出最多的是东方海洋，净卖出2.49亿元。连续三天及以上跌停的有7只，分别是福星股份、荣盛发展、美邦服饰、天普股份、山鹰国际、中公教育、立航科技。",
       "view": "yidong",
       "focus": {
         "mode": "sort",
@@ -1239,56 +1239,56 @@
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/pmfp_05.mp3",
       "voiceStart": 14109,
-      "audioFrames": 891,
-      "durationFrames": 891,
+      "audioFrames": 782,
+      "durationFrames": 782,
       "cues": [
         {
-          "text": "广东鸿图机器人4天4板",
-          "raw": "广东鸿图机器人4天4板。",
+          "text": "今天市场最高连板的是广东鸿图，4板",
+          "raw": "今天市场最高连板的是广东鸿图，4板。",
           "startFrame": 0,
-          "endFrame": 90
+          "endFrame": 119
         },
         {
-          "text": "恒宝股份人工智能3天3板",
-          "raw": "恒宝股份人工智能3天3板。",
-          "startFrame": 90,
-          "endFrame": 188
+          "text": "龙虎榜净买入最多的是启明星辰，净买入3.15亿元",
+          "raw": "龙虎榜净买入最多的是启明星辰，净买入3.15亿元。",
+          "startFrame": 119,
+          "endFrame": 284
         },
         {
-          "text": "一彬科技机器人09:25一字跌停",
-          "raw": "一彬科技机器人09:25一字跌停。",
-          "startFrame": 188,
-          "endFrame": 312
+          "text": "龙虎榜净卖出最多的是东方海洋，净卖出2.49亿元",
+          "raw": "龙虎榜净卖出最多的是东方海洋，净卖出2.49亿元。",
+          "startFrame": 284,
+          "endFrame": 448
         },
         {
-          "text": "龙版传媒AI出版13:05跌停",
-          "raw": "龙版传媒AI出版13:05跌停。",
-          "startFrame": 312,
-          "endFrame": 428
+          "text": "连续三天及以上跌停的有7只",
+          "raw": "连续三天及以上跌停的有7只，",
+          "startFrame": 448,
+          "endFrame": 543
         },
         {
-          "text": "常山北明算力14:52踩踏跌停",
-          "raw": "常山北明算力14:52踩踏跌停。",
-          "startFrame": 428,
-          "endFrame": 545
+          "text": "分别是福星股份",
+          "raw": "分别是福星股份、",
+          "startFrame": 543,
+          "endFrame": 596
         },
         {
-          "text": "科恒股份稀土20cm涨停",
-          "raw": "科恒股份稀土20cm涨停。",
-          "startFrame": 545,
-          "endFrame": 642
+          "text": "荣盛发展、美邦服饰",
+          "raw": "荣盛发展、美邦服饰、",
+          "startFrame": 596,
+          "endFrame": 658
         },
         {
-          "text": "中国科传人工智能09:31炸板未回封",
-          "raw": "中国科传人工智能09:31炸板未回封。",
-          "startFrame": 642,
-          "endFrame": 783
+          "text": "天普股份、山鹰国际",
+          "raw": "天普股份、山鹰国际、",
+          "startFrame": 658,
+          "endFrame": 720
         },
         {
-          "text": "中银证券大金融09:50炸板",
-          "raw": "中银证券大金融09:50炸板。",
-          "startFrame": 783,
-          "endFrame": 891
+          "text": "中公教育、立航科技",
+          "raw": "中公教育、立航科技。",
+          "startFrame": 720,
+          "endFrame": 782
         }
       ],
       "module": "pmfp",
@@ -1307,7 +1307,7 @@
       },
       "audioFile": "seg_06.mp3",
       "audioSrc": "data/20261225/audio/pmfp_06.mp3",
-      "voiceStart": 15048,
+      "voiceStart": 14939,
       "audioFrames": 762,
       "durationFrames": 762,
       "cues": [
@@ -1376,7 +1376,7 @@
       },
       "audioFile": "seg_07.mp3",
       "audioSrc": "data/20261225/audio/pmfp_07.mp3",
-      "voiceStart": 15858,
+      "voiceStart": 15749,
       "audioFrames": 504,
       "durationFrames": 504,
       "cues": [
@@ -1427,7 +1427,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_00.mp3",
-      "voiceStart": 16437,
+      "voiceStart": 16328,
       "audioFrames": 800,
       "durationFrames": 800,
       "cues": [
@@ -1502,7 +1502,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_01.mp3",
-      "voiceStart": 17285,
+      "voiceStart": 17176,
       "audioFrames": 712,
       "durationFrames": 712,
       "cues": [
@@ -1571,7 +1571,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_02.mp3",
-      "voiceStart": 18045,
+      "voiceStart": 17936,
       "audioFrames": 749,
       "durationFrames": 749,
       "cues": [
@@ -1640,7 +1640,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_03.mp3",
-      "voiceStart": 18842,
+      "voiceStart": 18733,
       "audioFrames": 811,
       "durationFrames": 811,
       "cues": [
@@ -1715,7 +1715,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_04.mp3",
-      "voiceStart": 19701,
+      "voiceStart": 19592,
       "audioFrames": 985,
       "durationFrames": 985,
       "cues": [
@@ -1784,7 +1784,7 @@
       },
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_05.mp3",
-      "voiceStart": 20734,
+      "voiceStart": 20625,
       "audioFrames": 1150,
       "durationFrames": 1150,
       "cues": [
@@ -1877,7 +1877,7 @@
       },
       "audioFile": "seg_06.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_06.mp3",
-      "voiceStart": 21932,
+      "voiceStart": 21823,
       "audioFrames": 476,
       "durationFrames": 476,
       "cues": [
@@ -1928,7 +1928,7 @@
       },
       "audioFile": "seg_07.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_07.mp3",
-      "voiceStart": 22456,
+      "voiceStart": 22347,
       "audioFrames": 2389,
       "durationFrames": 2389,
       "cues": [
@@ -2081,7 +2081,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_00.mp3",
-      "voiceStart": 24920,
+      "voiceStart": 24811,
       "audioFrames": 2338,
       "durationFrames": 2338,
       "cues": [
@@ -2270,7 +2270,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_01.mp3",
-      "voiceStart": 27306,
+      "voiceStart": 27197,
       "audioFrames": 874,
       "durationFrames": 874,
       "cues": [
@@ -2351,7 +2351,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_02.mp3",
-      "voiceStart": 28228,
+      "voiceStart": 28119,
       "audioFrames": 820,
       "durationFrames": 820,
       "cues": [
@@ -2426,7 +2426,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_03.mp3",
-      "voiceStart": 29096,
+      "voiceStart": 28987,
       "audioFrames": 1986,
       "durationFrames": 1986,
       "cues": [
@@ -2579,7 +2579,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_04.mp3",
-      "voiceStart": 31130,
+      "voiceStart": 31021,
       "audioFrames": 1499,
       "durationFrames": 1499,
       "cues": [
@@ -2828,131 +2828,131 @@
     {
       "fromIndex": 5,
       "toIndex": 6,
-      "holdStart": 15000,
-      "scrollStart": 15024,
-      "scrollEnd": 15042,
-      "settleEnd": 15048,
-      "nextStart": 15048,
+      "holdStart": 14891,
+      "scrollStart": 14915,
+      "scrollEnd": 14933,
+      "settleEnd": 14939,
+      "nextStart": 14939,
       "module": "pmfp"
     },
     {
       "fromIndex": 6,
       "toIndex": 7,
-      "holdStart": 15810,
-      "scrollStart": 15834,
-      "scrollEnd": 15852,
-      "settleEnd": 15858,
-      "nextStart": 15858,
+      "holdStart": 15701,
+      "scrollStart": 15725,
+      "scrollEnd": 15743,
+      "settleEnd": 15749,
+      "nextStart": 15749,
       "module": "pmfp"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 17237,
-      "scrollStart": 17261,
-      "scrollEnd": 17279,
-      "settleEnd": 17285,
-      "nextStart": 17285,
+      "holdStart": 17128,
+      "scrollStart": 17152,
+      "scrollEnd": 17170,
+      "settleEnd": 17176,
+      "nextStart": 17176,
       "module": "lhbfp"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 17997,
-      "scrollStart": 18021,
-      "scrollEnd": 18039,
-      "settleEnd": 18045,
-      "nextStart": 18045,
+      "holdStart": 17888,
+      "scrollStart": 17912,
+      "scrollEnd": 17930,
+      "settleEnd": 17936,
+      "nextStart": 17936,
       "module": "lhbfp"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 18794,
-      "scrollStart": 18818,
-      "scrollEnd": 18836,
-      "settleEnd": 18842,
-      "nextStart": 18842,
+      "holdStart": 18685,
+      "scrollStart": 18709,
+      "scrollEnd": 18727,
+      "settleEnd": 18733,
+      "nextStart": 18733,
       "module": "lhbfp"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 19653,
-      "scrollStart": 19677,
-      "scrollEnd": 19695,
-      "settleEnd": 19701,
-      "nextStart": 19701,
+      "holdStart": 19544,
+      "scrollStart": 19568,
+      "scrollEnd": 19586,
+      "settleEnd": 19592,
+      "nextStart": 19592,
       "module": "lhbfp"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 20686,
-      "scrollStart": 20710,
-      "scrollEnd": 20728,
-      "settleEnd": 20734,
-      "nextStart": 20734,
+      "holdStart": 20577,
+      "scrollStart": 20601,
+      "scrollEnd": 20619,
+      "settleEnd": 20625,
+      "nextStart": 20625,
       "module": "lhbfp"
     },
     {
       "fromIndex": 5,
       "toIndex": 6,
-      "holdStart": 21884,
-      "scrollStart": 21908,
-      "scrollEnd": 21926,
-      "settleEnd": 21932,
-      "nextStart": 21932,
+      "holdStart": 21775,
+      "scrollStart": 21799,
+      "scrollEnd": 21817,
+      "settleEnd": 21823,
+      "nextStart": 21823,
       "module": "lhbfp"
     },
     {
       "fromIndex": 6,
       "toIndex": 7,
-      "holdStart": 22408,
-      "scrollStart": 22432,
-      "scrollEnd": 22450,
-      "settleEnd": 22456,
-      "nextStart": 22456,
+      "holdStart": 22299,
+      "scrollStart": 22323,
+      "scrollEnd": 22341,
+      "settleEnd": 22347,
+      "nextStart": 22347,
       "module": "lhbfp"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 27258,
-      "scrollStart": 27282,
-      "scrollEnd": 27300,
-      "settleEnd": 27306,
-      "nextStart": 27306,
+      "holdStart": 27149,
+      "scrollStart": 27173,
+      "scrollEnd": 27191,
+      "settleEnd": 27197,
+      "nextStart": 27197,
       "module": "zjzhw"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 28180,
-      "scrollStart": 28204,
-      "scrollEnd": 28222,
-      "settleEnd": 28228,
-      "nextStart": 28228,
+      "holdStart": 28071,
+      "scrollStart": 28095,
+      "scrollEnd": 28113,
+      "settleEnd": 28119,
+      "nextStart": 28119,
       "module": "zjzhw"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 29048,
-      "scrollStart": 29072,
-      "scrollEnd": 29090,
-      "settleEnd": 29096,
-      "nextStart": 29096,
+      "holdStart": 28939,
+      "scrollStart": 28963,
+      "scrollEnd": 28981,
+      "settleEnd": 28987,
+      "nextStart": 28987,
       "module": "zjzhw"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 31082,
-      "scrollStart": 31106,
-      "scrollEnd": 31124,
-      "settleEnd": 31130,
-      "nextStart": 31130,
+      "holdStart": 30973,
+      "scrollStart": 30997,
+      "scrollEnd": 31015,
+      "settleEnd": 31021,
+      "nextStart": 31021,
       "module": "zjzhw"
     }
   ],
@@ -10477,6 +10477,177 @@
             "inWindow": true,
             "reveal": 0.6628
           }
+        ],
+        "moversReview": [
+          {
+            "rule": 1,
+            "ruleLabel": "当日最高连板",
+            "code": "002101",
+            "name": "广东鸿图",
+            "board": "4板",
+            "theme": "机器人概念",
+            "note": "4板 · 机器人概念",
+            "change": "10.01%",
+            "rules": [
+              1
+            ],
+            "market": "sz",
+            "chart": "data/20261225/charts/movers_002101.png",
+            "reveal": 0.0895
+          },
+          {
+            "rule": 4,
+            "ruleLabel": "龙虎榜净买入最多",
+            "code": "002439",
+            "name": "启明星辰",
+            "board": "",
+            "theme": "人工智能",
+            "note": "净买入3.15亿元",
+            "net": "3.15亿元",
+            "change": "+9.98%",
+            "rules": [
+              4
+            ],
+            "market": "sz",
+            "chart": "data/20261225/charts/movers_002439.png",
+            "reveal": 0.2401
+          },
+          {
+            "rule": 5,
+            "ruleLabel": "龙虎榜净卖出最多",
+            "code": "002086",
+            "name": "东方海洋",
+            "board": "",
+            "theme": "",
+            "note": "净卖出2.49亿元",
+            "net": "2.49亿元",
+            "change": "-7.23%",
+            "rules": [
+              5
+            ],
+            "market": "sz",
+            "chart": "data/20261225/charts/movers_002086.png",
+            "reveal": 0.4506
+          },
+          {
+            "rule": 6,
+            "ruleLabel": "连续三天及以上跌停",
+            "code": "000926",
+            "name": "福星股份",
+            "board": "",
+            "theme": "房地产开",
+            "note": "连续7天跌停",
+            "days": 7,
+            "change": "-10.71%",
+            "rules": [
+              6
+            ],
+            "market": "sz",
+            "chart": "data/20261225/charts/movers_000926.png",
+            "reveal": 0.7234
+          },
+          {
+            "rule": 6,
+            "ruleLabel": "连续三天及以上跌停",
+            "code": "002146",
+            "name": "荣盛发展",
+            "board": "",
+            "theme": "房地产",
+            "note": "连续6天跌停",
+            "days": 6,
+            "change": "-8.89%",
+            "rules": [
+              6
+            ],
+            "market": "sz",
+            "chart": "data/20261225/charts/movers_002146.png",
+            "reveal": 0.7621
+          },
+          {
+            "rule": 6,
+            "ruleLabel": "连续三天及以上跌停",
+            "code": "002269",
+            "name": "美邦服饰",
+            "board": "",
+            "theme": "大消费",
+            "note": "连续6天跌停",
+            "days": 6,
+            "change": "-9.84%",
+            "rules": [
+              6
+            ],
+            "market": "sz",
+            "chart": "data/20261225/charts/movers_002269.png",
+            "reveal": 0.8062
+          },
+          {
+            "rule": 6,
+            "ruleLabel": "连续三天及以上跌停",
+            "code": "605255",
+            "name": "天普股份",
+            "board": "",
+            "theme": "芯片",
+            "note": "连续5天跌停",
+            "days": 5,
+            "change": "-9.99%",
+            "rules": [
+              6
+            ],
+            "market": "sh",
+            "chart": "data/20261225/charts/movers_605255.png",
+            "reveal": 0.8414
+          },
+          {
+            "rule": 6,
+            "ruleLabel": "连续三天及以上跌停",
+            "code": "600567",
+            "name": "山鹰国际",
+            "board": "",
+            "theme": "造纸",
+            "note": "连续4天跌停",
+            "days": 4,
+            "change": "-10.34%",
+            "rules": [
+              6
+            ],
+            "market": "sh",
+            "chart": "data/20261225/charts/movers_600567.png",
+            "reveal": 0.8855
+          },
+          {
+            "rule": 6,
+            "ruleLabel": "连续三天及以上跌停",
+            "code": "002607",
+            "name": "中公教育",
+            "board": "",
+            "theme": "人工智能",
+            "note": "连续3天跌停",
+            "days": 3,
+            "change": "-9.73%",
+            "rules": [
+              6
+            ],
+            "market": "sz",
+            "chart": "data/20261225/charts/movers_002607.png",
+            "reveal": 0.9207
+          },
+          {
+            "rule": 6,
+            "ruleLabel": "连续三天及以上跌停",
+            "code": "603261",
+            "name": "立航科技",
+            "board": "",
+            "theme": "公告",
+            "note": "连续3天跌停",
+            "days": 3,
+            "change": "-10.00%",
+            "rules": [
+              6
+            ],
+            "market": "sh",
+            "chart": "data/20261225/charts/movers_603261.png",
+            "reveal": 0.93
+          }
         ]
       }
     },
@@ -11344,23 +11515,23 @@
       "unit": 3,
       "frames": [
         7477,
-        16437
+        16328
       ],
       "content": "pmfp"
     },
     {
       "unit": 4,
       "frames": [
-        16437,
-        24920
+        16328,
+        24811
       ],
       "content": "lhbfp"
     },
     {
       "unit": 5,
       "frames": [
-        24920,
-        32674
+        24811,
+        32565
       ],
       "content": "zjzhw"
     }
@@ -11383,21 +11554,21 @@
     {
       "module": "pmfp",
       "startFrame": 7447,
-      "endFrame": 16407,
+      "endFrame": 16298,
       "lead": 30,
-      "len": 8960
+      "len": 8851
     },
     {
       "module": "lhbfp",
-      "startFrame": 16407,
-      "endFrame": 24890,
+      "startFrame": 16298,
+      "endFrame": 24781,
       "lead": 30,
       "len": 8483
     },
     {
       "module": "zjzhw",
-      "startFrame": 24890,
-      "endFrame": 32674,
+      "startFrame": 24781,
+      "endFrame": 32565,
       "lead": 30,
       "len": 7784
     }
@@ -11416,5 +11587,5 @@
   "cardLead": 24,
   "cardTail": 24,
   "cardFade": 12,
-  "generatedAt": "2027-01-01T16:09:14+08:00"
+  "generatedAt": "2027-01-01T17:12:27+08:00"
 }

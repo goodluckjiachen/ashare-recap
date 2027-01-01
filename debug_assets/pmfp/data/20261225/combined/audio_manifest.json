@@ -5,7 +5,7 @@
   "voice": "zh-CN-YunjianNeural",
   "speed": 1.0,
   "pitch": 1.0,
-  "voiceover_sec": 1022.112,
+  "voiceover_sec": 1018.488,
   "segments": [
     {
       "cardKey": "card_00",
@@ -2972,7 +2972,7 @@
       "chapter": "个股复盘",
       "part": "",
       "title": "个股复盘",
-      "narration": "广东鸿图机器人4天4板。恒宝股份人工智能3天3板。一彬科技机器人09:25一字跌停。龙版传媒AI出版13:05跌停。常山北明算力14:52踩踏跌停。科恒股份稀土20cm涨停。中国科传人工智能09:31炸板未回封。中银证券大金融09:50炸板。",
+      "narration": "今天市场最高连板的是广东鸿图，4板。龙虎榜净买入最多的是启明星辰，净买入3.15亿元。龙虎榜净卖出最多的是东方海洋，净卖出2.49亿元。连续三天及以上跌停的有7只，分别是福星股份、荣盛发展、美邦服饰、天普股份、山鹰国际、中公教育、立航科技。",
       "line": null,
       "anchor": "",
       "why_selected": "",
@@ -2984,70 +2984,70 @@
         "mode": "sort",
         "sort": "board"
       },
-      "text_hash": "731d731a45d4bbfb",
+      "text_hash": "3eb1a28979ae0eb1",
       "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
       "engine": "http",
       "audio_file": "seg_05.mp3",
       "audio_format": "mp3",
       "audio_rel": "data/20261225/audio/seg_05.mp3",
-      "duration_sec": 29.688,
-      "audio_frames": 891,
+      "duration_sec": 26.064,
+      "audio_frames": 782,
       "cues": [
         {
-          "text": "广东鸿图机器人4天4板",
-          "raw": "广东鸿图机器人4天4板。",
+          "text": "今天市场最高连板的是广东鸿图，4板",
+          "raw": "今天市场最高连板的是广东鸿图，4板。",
           "start_frame": 0,
-          "end_frame": 90,
-          "weight": 11.35
+          "end_frame": 119,
+          "weight": 16.7
         },
         {
-          "text": "恒宝股份人工智能3天3板",
-          "raw": "恒宝股份人工智能3天3板。",
-          "start_frame": 90,
-          "end_frame": 188,
-          "weight": 12.35
+          "text": "龙虎榜净买入最多的是启明星辰，净买入3.15亿元",
+          "raw": "龙虎榜净买入最多的是启明星辰，净买入3.15亿元。",
+          "start_frame": 119,
+          "end_frame": 284,
+          "weight": 23.05
         },
         {
-          "text": "一彬科技机器人09:25一字跌停",
-          "raw": "一彬科技机器人09:25一字跌停。",
-          "start_frame": 188,
-          "end_frame": 312,
-          "weight": 15.7
+          "text": "龙虎榜净卖出最多的是东方海洋，净卖出2.49亿元",
+          "raw": "龙虎榜净卖出最多的是东方海洋，净卖出2.49亿元。",
+          "start_frame": 284,
+          "end_frame": 448,
+          "weight": 23.05
         },
         {
-          "text": "龙版传媒AI出版13:05跌停",
-          "raw": "龙版传媒AI出版13:05跌停。",
-          "start_frame": 312,
-          "end_frame": 428,
-          "weight": 14.7
+          "text": "连续三天及以上跌停的有7只",
+          "raw": "连续三天及以上跌停的有7只，",
+          "start_frame": 448,
+          "end_frame": 543,
+          "weight": 13.35
         },
         {
-          "text": "常山北明算力14:52踩踏跌停",
-          "raw": "常山北明算力14:52踩踏跌停。",
-          "start_frame": 428,
-          "end_frame": 545,
-          "weight": 14.7
+          "text": "分别是福星股份",
+          "raw": "分别是福星股份、",
+          "start_frame": 543,
+          "end_frame": 596,
+          "weight": 7.35
         },
         {
-          "text": "科恒股份稀土20cm涨停",
-          "raw": "科恒股份稀土20cm涨停。",
-          "start_frame": 545,
-          "end_frame": 642,
-          "weight": 12.35
+          "text": "荣盛发展、美邦服饰",
+          "raw": "荣盛发展、美邦服饰、",
+          "start_frame": 596,
+          "end_frame": 658,
+          "weight": 8.7
         },
         {
-          "text": "中国科传人工智能09:31炸板未回封",
-          "raw": "中国科传人工智能09:31炸板未回封。",
-          "start_frame": 642,
-          "end_frame": 783,
-          "weight": 17.7
+          "text": "天普股份、山鹰国际",
+          "raw": "天普股份、山鹰国际、",
+          "start_frame": 658,
+          "end_frame": 720,
+          "weight": 8.7
         },
         {
-          "text": "中银证券大金融09:50炸板",
-          "raw": "中银证券大金融09:50炸板。",
-          "start_frame": 783,
-          "end_frame": 891,
-          "weight": 13.7
+          "text": "中公教育、立航科技",
+          "raw": "中公教育、立航科技。",
+          "start_frame": 720,
+          "end_frame": 782,
+          "weight": 8.7
         }
       ],
       "module": "pmfp",

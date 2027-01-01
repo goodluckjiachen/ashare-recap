@@ -1,0 +1,165 @@
+{
+  "date": "20261225",
+  "items": [
+    {
+      "rule": 1,
+      "ruleLabel": "当日最高连板",
+      "code": "002101",
+      "name": "广东鸿图",
+      "board": "4板",
+      "theme": "机器人概念",
+      "note": "4板 · 机器人概念",
+      "change": "10.01%",
+      "rules": [
+        1
+      ],
+      "market": "sz",
+      "chart": "data/20261225/charts/movers_002101.png"
+    },
+    {
+      "rule": 4,
+      "ruleLabel": "龙虎榜净买入最多",
+      "code": "002439",
+      "name": "启明星辰",
+      "board": "",
+      "theme": "人工智能",
+      "note": "净买入3.15亿元",
+      "net": "3.15亿元",
+      "change": "+9.98%",
+      "rules": [
+        4
+      ],
+      "market": "sz",
+      "chart": "data/20261225/charts/movers_002439.png"
+    },
+    {
+      "rule": 5,
+      "ruleLabel": "龙虎榜净卖出最多",
+      "code": "002086",
+      "name": "东方海洋",
+      "board": "",
+      "theme": "",
+      "note": "净卖出2.49亿元",
+      "net": "2.49亿元",
+      "change": "-7.23%",
+      "rules": [
+        5
+      ],
+      "market": "sz",
+      "chart": "data/20261225/charts/movers_002086.png"
+    },
+    {
+      "rule": 6,
+      "ruleLabel": "连续三天及以上跌停",
+      "code": "000926",
+      "name": "福星股份",
+      "board": "",
+      "theme": "房地产开",
+      "note": "连续7天跌停",
+      "days": 7,
+      "change": "-10.71%",
+      "rules": [
+        6
+      ],
+      "market": "sz",
+      "chart": "data/20261225/charts/movers_000926.png"
+    },
+    {
+      "rule": 6,
+      "ruleLabel": "连续三天及以上跌停",
+      "code": "002146",
+      "name": "荣盛发展",
+      "board": "",
+      "theme": "房地产",
+      "note": "连续6天跌停",
+      "days": 6,
+      "change": "-8.89%",
+      "rules": [
+        6
+      ],
+      "market": "sz",
+      "chart": "data/20261225/charts/movers_002146.png"
+    },
+    {
+      "rule": 6,
+      "ruleLabel": "连续三天及以上跌停",
+      "code": "002269",
+      "name": "美邦服饰",
+      "board": "",
+      "theme": "大消费",
+      "note": "连续6天跌停",
+      "days": 6,
+      "change": "-9.84%",
+      "rules": [
+        6
+      ],
+      "market": "sz",
+      "chart": "data/20261225/charts/movers_002269.png"
+    },
+    {
+      "rule": 6,
+      "ruleLabel": "连续三天及以上跌停",
+      "code": "605255",
+      "name": "天普股份",
+      "board": "",
+      "theme": "芯片",
+      "note": "连续5天跌停",
+      "days": 5,
+      "change": "-9.99%",
+      "rules": [
+        6
+      ],
+      "market": "sh",
+      "chart": "data/20261225/charts/movers_605255.png"
+    },
+    {
+      "rule": 6,
+      "ruleLabel": "连续三天及以上跌停",
+      "code": "600567",
+      "name": "山鹰国际",
+      "board": "",
+      "theme": "造纸",
+      "note": "连续4天跌停",
+      "days": 4,
+      "change": "-10.34%",
+      "rules": [
+        6
+      ],
+      "market": "sh",
+      "chart": "data/20261225/charts/movers_600567.png"
+    },
+    {
+      "rule": 6,
+      "ruleLabel": "连续三天及以上跌停",
+      "code": "002607",
+      "name": "中公教育",
+      "board": "",
+      "theme": "人工智能",
+      "note": "连续3天跌停",
+      "days": 3,
+      "change": "-9.73%",
+      "rules": [
+        6
+      ],
+      "market": "sz",
+      "chart": "data/20261225/charts/movers_002607.png"
+    },
+    {
+      "rule": 6,
+      "ruleLabel": "连续三天及以上跌停",
+      "code": "603261",
+      "name": "立航科技",
+      "board": "",
+      "theme": "公告",
+      "note": "连续3天跌停",
+      "days": 3,
+      "change": "-10.00%",
+      "rules": [
+        6
+      ],
+      "market": "sh",
+      "chart": "data/20261225/charts/movers_603261.png"
+    }
+  ],
+  "narration": "今天市场最高连板的是广东鸿图，4板。龙虎榜净买入最多的是启明星辰，净买入3.15亿元。龙虎榜净卖出最多的是东方海洋，净卖出2.49亿元。连续三天及以上跌停的有7只，分别是福星股份、荣盛发展、美邦服饰、天普股份、山鹰国际、中公教育、立航科技。"
+}
