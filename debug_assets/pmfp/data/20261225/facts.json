@@ -4,7 +4,7 @@
   "dateCn": "12月25日",
   "title": "12月25日 A 股复盘",
   "prevDate": "20261224",
-  "generatedAt": "2026-12-29T16:14:12+08:00",
+  "generatedAt": "2027-01-01T08:23:04+08:00",
   "prev": {
     "limitUp": 62,
     "limitDown": 14,
@@ -12,7 +12,7 @@
     "lianban": 8,
     "amountText": "1.20万亿",
     "amountYi": 12000.0,
-    "maxBoard": 3
+    "maxBoard": null
   },
   "close": {
     "up": 771,
@@ -52,7 +52,7 @@
       "intradayLowTouch": 3556.0,
       "intradayHighTime": "09:39",
       "intradayLowTime": "13:47",
-      "intradayPct": -0.72,
+      "intradayPct": -0.73,
       "shape": "冲高回落中阴线，反包昨日阳线（阴包阳破位），砸穿短期均线支撑"
     }
   },
@@ -262,12 +262,7 @@
         "昨日封单",
         "收盘3连板"
       ],
-      "lhb": {
-        "orgNet": "5402.29万元",
-        "orgNetYi": 0.540229,
-        "orgSide": "sell",
-        "orgRank": 8
-      },
+      "lhb": null,
       "sealFunds": "0.39亿"
     },
     "东方嘉盛": {
@@ -597,10 +592,10 @@
         "change": "-7.23%",
         "netType": "sell",
         "rank": 1,
-        "orgNet": "1.41亿元",
-        "orgNetYi": 1.41,
+        "orgNet": "2.49亿元",
+        "orgNetYi": 2.49,
         "orgSide": "sell",
-        "orgRank": 2
+        "orgRank": 1
       }
     },
     "华胜天成": {
@@ -613,7 +608,11 @@
         "netYi": 2.42,
         "change": "-0.91%",
         "netType": "sell",
-        "rank": 2
+        "rank": 2,
+        "orgNet": "2.42亿元",
+        "orgNetYi": 2.42,
+        "orgSide": "sell",
+        "orgRank": 2
       }
     },
     "九安医疗": {
@@ -627,10 +626,10 @@
         "change": "-10.00%",
         "netType": "sell",
         "rank": 3,
-        "orgNet": "4234.17万元",
-        "orgNetYi": 0.423417,
+        "orgNet": "2.02亿元",
+        "orgNetYi": 2.02,
         "orgSide": "sell",
-        "orgRank": 10
+        "orgRank": 3
       }
     },
     "海能达": {
@@ -643,7 +642,11 @@
         "netYi": 1.83,
         "change": "-9.96%",
         "netType": "sell",
-        "rank": 4
+        "rank": 4,
+        "orgNet": "1.83亿元",
+        "orgNetYi": 1.83,
+        "orgSide": "sell",
+        "orgRank": 4
       }
     },
     "视涯科技": {
@@ -657,10 +660,10 @@
         "change": "-16.92%",
         "netType": "sell",
         "rank": 5,
-        "orgNet": "2.78亿元",
-        "orgNetYi": 2.78,
+        "orgNet": "1.66亿元",
+        "orgNetYi": 1.66,
         "orgSide": "sell",
-        "orgRank": 1
+        "orgRank": 5
       }
     },
     "百花医药": {
@@ -673,7 +676,11 @@
         "netYi": 1.12,
         "change": "-1.22%",
         "netType": "sell",
-        "rank": 6
+        "rank": 6,
+        "orgNet": "1.12亿元",
+        "orgNetYi": 1.12,
+        "orgSide": "sell",
+        "orgRank": 6
       }
     },
     "荣联科技": {
@@ -687,10 +694,10 @@
         "change": "-9.98%",
         "netType": "sell",
         "rank": 7,
-        "orgNet": "9751.28万元",
-        "orgNetYi": 0.975128,
+        "orgNet": "9180.08万元",
+        "orgNetYi": 0.918008,
         "orgSide": "sell",
-        "orgRank": 4
+        "orgRank": 7
       }
     },
     "合富中国": {
@@ -703,7 +710,11 @@
         "netYi": 0.834077,
         "change": "-0.50%",
         "netType": "sell",
-        "rank": 8
+        "rank": 8,
+        "orgNet": "8340.77万元",
+        "orgNetYi": 0.834077,
+        "orgSide": "sell",
+        "orgRank": 8
       }
     },
     "二六三": {
@@ -717,10 +728,10 @@
         "change": "-3.91%",
         "netType": "sell",
         "rank": 9,
-        "orgNet": "5638.82万元",
-        "orgNetYi": 0.563882,
+        "orgNet": "7230.41万元",
+        "orgNetYi": 0.723041,
         "orgSide": "sell",
-        "orgRank": 7
+        "orgRank": 9
       }
     },
     "ST太重": {
@@ -733,7 +744,11 @@
         "netYi": 0.65719,
         "change": "-10.04%",
         "netType": "sell",
-        "rank": 10
+        "rank": 10,
+        "orgNet": "6571.90万元",
+        "orgNetYi": 0.65719,
+        "orgSide": "sell",
+        "orgRank": 10
       }
     },
     "尚水智能": {
@@ -796,54 +811,6 @@
         "orgNetYi": 0.04668,
         "orgSide": "buy",
         "orgRank": 10
-      }
-    },
-    "粤宏远A": {
-      "name": "粤宏远A",
-      "board": null,
-      "themes": [],
-      "tags": [],
-      "lhb": {
-        "orgNet": "1.07亿元",
-        "orgNetYi": 1.07,
-        "orgSide": "sell",
-        "orgRank": 3
-      }
-    },
-    "天圣制药": {
-      "name": "天圣制药",
-      "board": null,
-      "themes": [],
-      "tags": [],
-      "lhb": {
-        "orgNet": "8100.84万元",
-        "orgNetYi": 0.810084,
-        "orgSide": "sell",
-        "orgRank": 5
-      }
-    },
-    "珂玛科技": {
-      "name": "珂玛科技",
-      "board": null,
-      "themes": [],
-      "tags": [],
-      "lhb": {
-        "orgNet": "5884.13万元",
-        "orgNetYi": 0.588413,
-        "orgSide": "sell",
-        "orgRank": 6
-      }
-    },
-    "科森科技": {
-      "name": "科森科技",
-      "board": null,
-      "themes": [],
-      "tags": [],
-      "lhb": {
-        "orgNet": "4494.50万元",
-        "orgNetYi": 0.44945,
-        "orgSide": "sell",
-        "orgRank": 9
       }
     },
     "盛和资源": {
@@ -998,38 +965,38 @@
     "orgSell": [
       {
         "rank": 1,
-        "name": "视涯科技",
-        "net": "2.78亿元",
-        "netYi": 2.78,
-        "change": "-16.92%"
-      },
-      {
-        "rank": 2,
         "name": "东方海洋",
-        "net": "1.41亿元",
-        "netYi": 1.41,
+        "net": "2.49亿元",
+        "netYi": 2.49,
         "change": "-7.23%"
       },
       {
+        "rank": 2,
+        "name": "华胜天成",
+        "net": "2.42亿元",
+        "netYi": 2.42,
+        "change": "-0.91%"
+      },
+      {
         "rank": 3,
-        "name": "粤宏远A",
-        "net": "1.07亿元",
-        "netYi": 1.07,
-        "change": "-2.17%"
+        "name": "九安医疗",
+        "net": "2.02亿元",
+        "netYi": 2.02,
+        "change": "-10.00%"
       },
       {
         "rank": 4,
-        "name": "荣联科技",
-        "net": "9751.28万元",
-        "netYi": 0.975128,
-        "change": "-9.98%"
+        "name": "海能达",
+        "net": "1.83亿元",
+        "netYi": 1.83,
+        "change": "-9.96%"
       },
       {
         "rank": 5,
-        "name": "天圣制药",
-        "net": "8100.84万元",
-        "netYi": 0.810084,
-        "change": "+4.60%"
+        "name": "视涯科技",
+        "net": "1.66亿元",
+        "netYi": 1.66,
+        "change": "-16.92%"
       }
     ],
     "leaders": [
@@ -1307,9 +1274,10 @@
         "level": "mid"
       }
     ],
-    "support": "3530-3550",
-    "resistance": "3580"
+    "support": "3555 / 3520-3530",
+    "resistance": "3585-3600",
+    "source": "curated"
   },
   "catalysts": [],
-  "factsDigest": "548411a00a322d23"
+  "factsDigest": "85ff39ccdfd29851"
 }

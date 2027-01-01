@@ -1,7 +1,7 @@
 {
   "date": "20261225",
   "title": "12月25日 A 股复盘",
-  "durationInFrames": 42056,
+  "durationInFrames": 34640,
   "fps": 30,
   "width": 1920,
   "height": 1080,
@@ -12,41 +12,41 @@
       "id": "pqjy",
       "no": 1,
       "name": "盘前纪要复盘",
-      "startFrame": 1292,
-      "endFrame": 7527,
-      "voiceStart": 1292
+      "startFrame": 1211,
+      "endFrame": 4550,
+      "voiceStart": 1211
     },
     {
       "id": "jhjj",
       "no": 2,
       "name": "集合竞价复盘",
-      "startFrame": 7557,
-      "endFrame": 18411,
-      "voiceStart": 7557
+      "startFrame": 4580,
+      "endFrame": 9413,
+      "voiceStart": 4580
     },
     {
       "id": "pmfp",
       "no": 3,
       "name": "盘面复盘",
-      "startFrame": 18441,
-      "endFrame": 27371,
-      "voiceStart": 18441
+      "startFrame": 9443,
+      "endFrame": 18373,
+      "voiceStart": 9443
     },
     {
       "id": "lhbfp",
       "no": 4,
       "name": "龙虎榜复盘",
-      "startFrame": 27401,
-      "endFrame": 34738,
-      "voiceStart": 27401
+      "startFrame": 18403,
+      "endFrame": 26856,
+      "voiceStart": 18403
     },
     {
       "id": "zjzhw",
       "no": 5,
       "name": "总结展望",
-      "startFrame": 34768,
-      "endFrame": 42056,
-      "voiceStart": 34768
+      "startFrame": 26886,
+      "endFrame": 34640,
+      "voiceStart": 26886
     }
   ],
   "segments": [
@@ -55,7 +55,7 @@
       "kind": "opening",
       "chapter": "开场",
       "title": "今日总览",
-      "narration": "各位好，这里是12月25日的A股复盘。今天市场弱势整理，上证指数收于3557.74点，下跌25.99点，跌幅0.73%，盘中最高3600.39点、最低3555.59点。全市场上涨771家，涨停24家、跌停66家，炸板率38%，两市成交额1.23万亿。冰点下杀、恐慌情绪放量发泄。下面按盘前纪要、集合竞价、盘面、龙虎榜、总结展望五个部分，对今天做一个完整复盘。",
+      "narration": "12月25日A股市场表现：市场弱势整理，上证指数收于3557.74点，下跌25.99点，跌幅0.73%，盘中最高3600.39点、最低3555.59点。全市场上涨771家，涨停24家、跌停66家，炸板率38%，两市成交额1.23万亿。盘面显示冰点下杀、恐慌情绪放量释放。复盘涵盖盘前纪要、集合竞价、盘面、龙虎榜、总结展望五个部分。",
       "chips": [
         {
           "label": "上证 0.73%",
@@ -70,120 +70,6 @@
           "tone": "warn"
         }
       ],
-      "module": "card",
-      "audioSrc": "data/20261225/audio/card_00.mp3",
-      "audioFrames": 1208,
-      "durationFrames": 1262,
-      "cues": [
-        {
-          "text": "各位好，这里是12月25日的A股复盘",
-          "raw": "各位好，这里是12月25日的A股复盘。",
-          "start_frame": 0,
-          "end_frame": 132,
-          "weight": 17.7
-        },
-        {
-          "text": "今天市场弱势整理",
-          "raw": "今天市场弱势整理，",
-          "start_frame": 132,
-          "end_frame": 195,
-          "weight": 8.35
-        },
-        {
-          "text": "上证指数收于3557.74点",
-          "raw": "上证指数收于3557.74点，",
-          "start_frame": 195,
-          "end_frame": 297,
-          "weight": 13.7
-        },
-        {
-          "text": "下跌25.99点",
-          "raw": "下跌25.99点，",
-          "start_frame": 297,
-          "end_frame": 355,
-          "weight": 7.7
-        },
-        {
-          "text": "跌幅0.73%",
-          "raw": "跌幅0.73%，",
-          "start_frame": 355,
-          "end_frame": 405,
-          "weight": 6.7
-        },
-        {
-          "text": "盘中最高3600.39点",
-          "raw": "盘中最高3600.39点、",
-          "start_frame": 405,
-          "end_frame": 493,
-          "weight": 11.7
-        },
-        {
-          "text": "最低3555.59点",
-          "raw": "最低3555.59点。",
-          "start_frame": 493,
-          "end_frame": 565,
-          "weight": 9.7
-        },
-        {
-          "text": "全市场上涨771家",
-          "raw": "全市场上涨771家，",
-          "start_frame": 565,
-          "end_frame": 635,
-          "weight": 9.35
-        },
-        {
-          "text": "涨停24家、跌停66家",
-          "raw": "涨停24家、跌停66家，",
-          "start_frame": 635,
-          "end_frame": 715,
-          "weight": 10.7
-        },
-        {
-          "text": "炸板率38%，两市成交额1.23万亿",
-          "raw": "炸板率38%，两市成交额1.23万亿。",
-          "start_frame": 715,
-          "end_frame": 843,
-          "weight": 17.05
-        },
-        {
-          "text": "冰点下杀、恐慌情绪放量发泄",
-          "raw": "冰点下杀、恐慌情绪放量发泄。",
-          "start_frame": 843,
-          "end_frame": 938,
-          "weight": 12.7
-        },
-        {
-          "text": "下面按盘前纪要",
-          "raw": "下面按盘前纪要、",
-          "start_frame": 938,
-          "end_frame": 993,
-          "weight": 7.35
-        },
-        {
-          "text": "集合竞价、盘面、龙虎榜",
-          "raw": "集合竞价、盘面、龙虎榜、",
-          "start_frame": 993,
-          "end_frame": 1068,
-          "weight": 10.05
-        },
-        {
-          "text": "总结展望五个部分",
-          "raw": "总结展望五个部分，",
-          "start_frame": 1068,
-          "end_frame": 1131,
-          "weight": 8.35
-        },
-        {
-          "text": "对今天做一个完整复盘",
-          "raw": "对今天做一个完整复盘。",
-          "start_frame": 1131,
-          "end_frame": 1208,
-          "weight": 10.35
-        }
-      ],
-      "revealAt": 12,
-      "voiceStart": 30,
-      "index": 0,
       "metrics": {
         "index": {
           "close": 3557.74,
@@ -216,102 +102,166 @@
           "limitDownCount": 10,
           "upCount": 1885
         }
-      }
+      },
+      "module": "card",
+      "audioSrc": "data/20261225/audio/card_00.mp3",
+      "audioFrames": 1127,
+      "durationFrames": 1181,
+      "cues": [
+        {
+          "text": "12月25日A股市场表现",
+          "raw": "12月25日A股市场表现：",
+          "start_frame": 0,
+          "end_frame": 94,
+          "weight": 12.35
+        },
+        {
+          "text": "市场弱势整理，上证指数收于3557.74点",
+          "raw": "市场弱势整理，上证指数收于3557.74点，",
+          "start_frame": 94,
+          "end_frame": 245,
+          "weight": 20.05
+        },
+        {
+          "text": "下跌25.99点",
+          "raw": "下跌25.99点，",
+          "start_frame": 245,
+          "end_frame": 304,
+          "weight": 7.7
+        },
+        {
+          "text": "跌幅0.73%",
+          "raw": "跌幅0.73%，",
+          "start_frame": 304,
+          "end_frame": 355,
+          "weight": 6.7
+        },
+        {
+          "text": "盘中最高3600.39点",
+          "raw": "盘中最高3600.39点、",
+          "start_frame": 355,
+          "end_frame": 443,
+          "weight": 11.7
+        },
+        {
+          "text": "最低3555.59点",
+          "raw": "最低3555.59点。",
+          "start_frame": 443,
+          "end_frame": 517,
+          "weight": 9.7
+        },
+        {
+          "text": "全市场上涨771家",
+          "raw": "全市场上涨771家，",
+          "start_frame": 517,
+          "end_frame": 588,
+          "weight": 9.35
+        },
+        {
+          "text": "涨停24家、跌停66家",
+          "raw": "涨停24家、跌停66家，",
+          "start_frame": 588,
+          "end_frame": 669,
+          "weight": 10.7
+        },
+        {
+          "text": "炸板率38%，两市成交额1.23万亿",
+          "raw": "炸板率38%，两市成交额1.23万亿。",
+          "start_frame": 669,
+          "end_frame": 798,
+          "weight": 17.05
+        },
+        {
+          "text": "盘面显示冰点下杀、恐慌情绪放量释放",
+          "raw": "盘面显示冰点下杀、恐慌情绪放量释放。",
+          "start_frame": 798,
+          "end_frame": 924,
+          "weight": 16.7
+        },
+        {
+          "text": "复盘涵盖盘前纪要",
+          "raw": "复盘涵盖盘前纪要、",
+          "start_frame": 924,
+          "end_frame": 988,
+          "weight": 8.35
+        },
+        {
+          "text": "集合竞价、盘面、龙虎榜",
+          "raw": "集合竞价、盘面、龙虎榜、",
+          "start_frame": 988,
+          "end_frame": 1064,
+          "weight": 10.05
+        },
+        {
+          "text": "总结展望五个部分",
+          "raw": "总结展望五个部分。",
+          "start_frame": 1064,
+          "end_frame": 1127,
+          "weight": 8.35
+        }
+      ],
+      "revealAt": 12,
+      "voiceStart": 30,
+      "index": 0
     },
     {
       "index": 1,
       "kind": "opening",
-      "chapter": "昨日盘面回顾",
+      "chapter": "盘面总览",
       "title": "上一交易日情况",
       "part": "一、大势与宏观",
-      "narration": "上一交易日（12月24日）行情回顾：三大指数收盘上涨，上证指数收报3583.72点。当日市场情绪与资金结构方面，沪深两市成交约1.20万亿元，较前日缩量，成交量有所减少。盘面主要战场中，涨停62家、跌停14家，炸板率26%，连板高度压缩至3板。整体市场处于冰点后的缩量修复阶段。盘前催化层面，涉及招商港口、高股息及大金融红利板块，同时央行MLF操作及稳市措施成为当日关注焦点。",
+      "narration": "上一交易日（12月24日），沪深两市缩量修复，成交额约1.20万亿。涨停62家，跌停14家，炸板率26%。连板高度压到3板，三大指数收盘都是上涨的，市场整体在冰点后的调整阶段。",
       "line": 7,
       "anchor": "上一交易日（12月24日），上证指数收报35",
       "hlStart": 7,
       "hlEnd": 7,
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/pqjy_00.mp3",
-      "voiceStart": 1292,
-      "audioFrames": 1248,
-      "durationFrames": 1248,
+      "voiceStart": 1211,
+      "audioFrames": 611,
+      "durationFrames": 611,
       "cues": [
         {
-          "text": "上一交易日（12月24日）行情回顾",
-          "raw": "上一交易日（12月24日）行情回顾：",
+          "text": "上一交易日（12月24日）",
+          "raw": "上一交易日（12月24日），",
           "startFrame": 0,
-          "endFrame": 115
+          "endFrame": 92
         },
         {
-          "text": "三大指数收盘上涨",
-          "raw": "三大指数收盘上涨，",
-          "startFrame": 115,
-          "endFrame": 175
+          "text": "沪深两市缩量修复",
+          "raw": "沪深两市缩量修复，",
+          "startFrame": 92,
+          "endFrame": 155
         },
         {
-          "text": "上证指数收报3583.72点",
-          "raw": "上证指数收报3583.72点。",
-          "startFrame": 175,
-          "endFrame": 273
+          "text": "成交额约1.20万亿",
+          "raw": "成交额约1.20万亿。",
+          "startFrame": 155,
+          "endFrame": 229
         },
         {
-          "text": "当日市场情绪与资金结构方面",
-          "raw": "当日市场情绪与资金结构方面，",
-          "startFrame": 273,
-          "endFrame": 368
+          "text": "涨停62家，跌停14家，炸板率26%",
+          "raw": "涨停62家，跌停14家，炸板率26%。",
+          "startFrame": 229,
+          "endFrame": 359
         },
         {
-          "text": "沪深两市成交约1.20万亿元",
-          "raw": "沪深两市成交约1.20万亿元，",
-          "startFrame": 368,
-          "endFrame": 466
+          "text": "连板高度压到3板",
+          "raw": "连板高度压到3板，",
+          "startFrame": 359,
+          "endFrame": 423
         },
         {
-          "text": "较前日缩量，成交量有所减少",
-          "raw": "较前日缩量，成交量有所减少。",
-          "startFrame": 466,
-          "endFrame": 557
+          "text": "三大指数收盘都是上涨的",
+          "raw": "三大指数收盘都是上涨的，",
+          "startFrame": 423,
+          "endFrame": 509
         },
         {
-          "text": "盘面主要战场中",
-          "raw": "盘面主要战场中，",
-          "startFrame": 557,
-          "endFrame": 610
-        },
-        {
-          "text": "涨停62家、跌停14家",
-          "raw": "涨停62家、跌停14家，",
-          "startFrame": 610,
-          "endFrame": 686
-        },
-        {
-          "text": "炸板率26%，连板高度压缩至3板",
-          "raw": "炸板率26%，连板高度压缩至3板。",
-          "startFrame": 686,
-          "endFrame": 799
-        },
-        {
-          "text": "整体市场处于冰点后的缩量修复阶段",
-          "raw": "整体市场处于冰点后的缩量修复阶段。",
-          "startFrame": 799,
-          "endFrame": 916
-        },
-        {
-          "text": "盘前催化层面，涉及招商港口",
-          "raw": "盘前催化层面，涉及招商港口、",
-          "startFrame": 916,
-          "endFrame": 1007
-        },
-        {
-          "text": "高股息及大金融红利板块",
-          "raw": "高股息及大金融红利板块，",
-          "startFrame": 1007,
-          "endFrame": 1088
-        },
-        {
-          "text": "同时央行MLF操作及稳市措施成为当日关注焦点",
-          "raw": "同时央行MLF操作及稳市措施成为当日关注焦点。",
-          "startFrame": 1088,
-          "endFrame": 1248
+          "text": "市场整体在冰点后的调整阶段",
+          "raw": "市场整体在冰点后的调整阶段。",
+          "startFrame": 509,
+          "endFrame": 611
         }
       ],
       "module": "pqjy",
@@ -320,43 +270,43 @@
     {
       "index": 2,
       "kind": "topic",
-      "chapter": "央行释放暖意",
-      "title": "央行释放暖意",
-      "part": "一、大势与宏观",
-      "narration": "央行开展2000亿元MLF操作，与证监会主席会晤商谈稳市机制，构成盘前主要催化；资金面呈现宽松信号，支撑大金融与高股息板块表现。",
-      "line": 9,
-      "anchor": "央行于12月25日以固定数量",
-      "hlStart": 9,
-      "hlEnd": 9,
+      "chapter": "盘前芯片动态",
+      "title": "盘前芯片动态",
+      "part": "二、重大产业与政策",
+      "narration": "盘前，特朗普说台积电在美投资可能到4500亿美元，远超之前规划。另外他提了芯片出口管制法案，外交部回应坚决反对。美财长说中美同意将釜山协议延长六个月。",
+      "line": 19,
+      "anchor": "特朗普公开表示台积电在美国得州的投资将攀升至40",
+      "hlStart": 19,
+      "hlEnd": 19,
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/pqjy_01.mp3",
-      "voiceStart": 2618,
-      "audioFrames": 388,
-      "durationFrames": 388,
+      "voiceStart": 1900,
+      "audioFrames": 503,
+      "durationFrames": 503,
       "cues": [
         {
-          "text": "央行开展2000亿元MLF操作",
-          "raw": "央行开展2000亿元MLF操作，",
+          "text": "盘前，特朗普说台积电在美投资可能到4500亿美元",
+          "raw": "盘前，特朗普说台积电在美投资可能到4500亿美元，",
           "startFrame": 0,
-          "endFrame": 98
+          "endFrame": 168
         },
         {
-          "text": "与证监会主席会晤商谈稳市机制",
-          "raw": "与证监会主席会晤商谈稳市机制，",
-          "startFrame": 98,
-          "endFrame": 190
+          "text": "远超之前规划",
+          "raw": "远超之前规划。",
+          "startFrame": 168,
+          "endFrame": 213
         },
         {
-          "text": "构成盘前主要催化",
-          "raw": "构成盘前主要催化；",
-          "startFrame": 190,
-          "endFrame": 243
+          "text": "另外他提了芯片出口管制法案，外交部回应坚决反对",
+          "raw": "另外他提了芯片出口管制法案，外交部回应坚决反对。",
+          "startFrame": 213,
+          "endFrame": 373
         },
         {
-          "text": "资金面呈现宽松信号，支撑大金融与高股息板块表现",
-          "raw": "资金面呈现宽松信号，支撑大金融与高股息板块表现。",
-          "startFrame": 243,
-          "endFrame": 388
+          "text": "美财长说中美同意将釜山协议延长六个月",
+          "raw": "美财长说中美同意将釜山协议延长六个月。",
+          "startFrame": 373,
+          "endFrame": 503
         }
       ],
       "module": "pqjy",
@@ -364,86 +314,38 @@
     },
     {
       "index": 3,
-      "kind": "topic",
-      "chapter": "芯片多空博弈",
-      "title": "芯片多空博弈",
-      "part": "二、重大产业与政策",
-      "narration": "聚焦芯片方向。台积电在美投资额升至4500亿美元，对上游设备材料形成需求增量，叠加中方对芯片出口管制立场的博弈，板块内出现多空分歧。资金结构上，龙虎榜显示启明星辰、华宏科技获净买，东方海洋、华胜天成遭净卖。市场情绪方面，上证收于3557.74，跌0.73%，涨停24家，跌停66家，炸板率38%。主要战场集中于高位股，内部出现分化，资金呈轮动迹象。",
-      "line": 19,
-      "anchor": "特朗普公开表示台积电在美国",
-      "hlStart": 19,
-      "hlEnd": 19,
+      "kind": "mandatory",
+      "chapter": "原油与黄金",
+      "title": "原油与黄金",
+      "part": "四、国际市场与商品",
+      "narration": "WTI原油收跌，国内汽柴油价格每吨下调超270元。COMEX黄金收涨，现货黄金盘中突破了3660美元。地缘风险和美元走弱让金价站上了新台阶。",
+      "line": 120,
+      "anchor": "WTI原油收跌0.81%，报80.63美元/桶。",
+      "hlStart": 120,
+      "hlEnd": 122,
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/pqjy_02.mp3",
-      "voiceStart": 3084,
-      "audioFrames": 1173,
-      "durationFrames": 1173,
+      "voiceStart": 2481,
+      "audioFrames": 476,
+      "durationFrames": 476,
       "cues": [
         {
-          "text": "聚焦芯片方向。台积电在美投资额升至4500亿美元",
-          "raw": "聚焦芯片方向。台积电在美投资额升至4500亿美元，",
+          "text": "WTI原油收跌，国内汽柴油价格每吨下调超270元",
+          "raw": "WTI原油收跌，国内汽柴油价格每吨下调超270元。",
           "startFrame": 0,
-          "endFrame": 173
+          "endFrame": 169
         },
         {
-          "text": "对上游设备材料形成需求增量",
-          "raw": "对上游设备材料形成需求增量，",
-          "startFrame": 173,
-          "endFrame": 271
+          "text": "COMEX黄金收涨，现货黄金盘中突破了3660美元",
+          "raw": "COMEX黄金收涨，现货黄金盘中突破了3660美元。",
+          "startFrame": 169,
+          "endFrame": 345
         },
         {
-          "text": "叠加中方对芯片出口管制立场的博弈",
-          "raw": "叠加中方对芯片出口管制立场的博弈，",
-          "startFrame": 271,
-          "endFrame": 391
-        },
-        {
-          "text": "板块内出现多空分歧",
-          "raw": "板块内出现多空分歧。",
-          "startFrame": 391,
-          "endFrame": 459
-        },
-        {
-          "text": "资金结构上，龙虎榜显示启明星辰",
-          "raw": "资金结构上，龙虎榜显示启明星辰、",
-          "startFrame": 459,
-          "endFrame": 567
-        },
-        {
-          "text": "华宏科技获净买",
-          "raw": "华宏科技获净买，",
-          "startFrame": 567,
-          "endFrame": 620
-        },
-        {
-          "text": "东方海洋、华胜天成遭净卖",
-          "raw": "东方海洋、华胜天成遭净卖。",
-          "startFrame": 620,
-          "endFrame": 706
-        },
-        {
-          "text": "市场情绪方面，上证收于3557.74",
-          "raw": "市场情绪方面，上证收于3557.74，",
-          "startFrame": 706,
-          "endFrame": 831
-        },
-        {
-          "text": "跌0.73%，涨停24家",
-          "raw": "跌0.73%，涨停24家，",
-          "startFrame": 831,
-          "endFrame": 911
-        },
-        {
-          "text": "跌停66家，炸板率38%",
-          "raw": "跌停66家，炸板率38%。",
-          "startFrame": 911,
-          "endFrame": 997
-        },
-        {
-          "text": "主要战场集中于高位股，内部出现分化，资金呈轮动迹象",
-          "raw": "主要战场集中于高位股，内部出现分化，资金呈轮动迹象。",
-          "startFrame": 997,
-          "endFrame": 1173
+          "text": "地缘风险和美元走弱让金价站上了新台阶",
+          "raw": "地缘风险和美元走弱让金价站上了新台阶。",
+          "startFrame": 345,
+          "endFrame": 476
         }
       ],
       "module": "pqjy",
@@ -452,49 +354,37 @@
     {
       "index": 4,
       "kind": "mandatory",
-      "chapter": "隔夜美股表现",
-      "title": "隔夜美股表现",
+      "chapter": "美股收盘",
+      "title": "美股收盘",
       "part": "四、国际市场与商品",
-      "narration": "隔夜外盘方面，美股三大指数集体收涨，道指、纳指及标普500均录得上涨。中国金龙指数表现亮眼，成为当晚显著亮点。外盘整体情绪向上，对A股中概股及港股科技板块构成正面映射。",
+      "narration": "隔夜美股因为平安夜提前收盘，三大指数都涨了。纳斯达克中国金龙指数大涨2.03%。整体风险偏好有所回升，中概股表现比较亮眼。",
       "line": 131,
-      "anchor": "道指收涨0.86%，纳指收涨0.6",
+      "anchor": "道指收涨0.86%，纳指收涨0.63%，标普500收涨",
       "hlStart": 131,
       "hlEnd": 132,
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/pqjy_03.mp3",
-      "voiceStart": 4335,
-      "audioFrames": 576,
-      "durationFrames": 576,
+      "voiceStart": 3035,
+      "audioFrames": 418,
+      "durationFrames": 418,
       "cues": [
         {
-          "text": "隔夜外盘方面，美股三大指数集体收涨",
-          "raw": "隔夜外盘方面，美股三大指数集体收涨，",
+          "text": "隔夜美股因为平安夜提前收盘，三大指数都涨了",
+          "raw": "隔夜美股因为平安夜提前收盘，三大指数都涨了。",
           "startFrame": 0,
-          "endFrame": 122
+          "endFrame": 152
         },
         {
-          "text": "道指、纳指及标普500均录得上涨",
-          "raw": "道指、纳指及标普500均录得上涨。",
-          "startFrame": 122,
-          "endFrame": 237
+          "text": "纳斯达克中国金龙指数大涨2.03%",
+          "raw": "纳斯达克中国金龙指数大涨2.03%。",
+          "startFrame": 152,
+          "endFrame": 274
         },
         {
-          "text": "中国金龙指数表现亮眼，成为当晚显著亮点",
-          "raw": "中国金龙指数表现亮眼，成为当晚显著亮点。",
-          "startFrame": 237,
-          "endFrame": 374
-        },
-        {
-          "text": "外盘整体情绪向上",
-          "raw": "外盘整体情绪向上，",
-          "startFrame": 374,
-          "endFrame": 435
-        },
-        {
-          "text": "对A股中概股及港股科技板块构成正面映射",
-          "raw": "对A股中概股及港股科技板块构成正面映射。",
-          "startFrame": 435,
-          "endFrame": 576
+          "text": "整体风险偏好有所回升，中概股表现比较亮眼",
+          "raw": "整体风险偏好有所回升，中概股表现比较亮眼。",
+          "startFrame": 274,
+          "endFrame": 418
         }
       ],
       "module": "pqjy",
@@ -503,91 +393,43 @@
     {
       "index": 5,
       "kind": "mandatory",
-      "chapter": "日韩股市平稳",
-      "title": "日韩股市平稳",
+      "chapter": "日韩股市",
+      "title": "日韩股市",
       "part": "四、国际市场与商品",
-      "narration": "日韩股市平稳，日经225微涨，韩国KOSPI亦小幅高开、平稳震荡，未出现剧烈避险情绪，亚太市场整体氛围正常。对照此背景，A股上证今日高开于3577.83点，最高触及3600.39点，最低下探3555.59点，最终收报3557.74点，下跌25.99点，跌幅0.73%，走势独立于平稳节奏，呈现自身分化行情。",
+      "narration": "日韩股市当天都是高开高走。日经指数微涨，韩国KOSPI也是小幅上涨。两个市场开盘后表现平稳，没有大幅波动，风险偏好整体比较稳。",
       "line": 136,
-      "anchor": "日经225现价60691.96，涨0",
+      "anchor": "日经225现价60691.96，涨0.13%（今开60",
       "hlStart": 136,
       "hlEnd": 136,
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/pqjy_04.mp3",
-      "voiceStart": 4989,
-      "audioFrames": 967,
-      "durationFrames": 967,
+      "voiceStart": 3531,
+      "audioFrames": 404,
+      "durationFrames": 404,
       "cues": [
         {
-          "text": "日韩股市平稳，日经225微涨",
-          "raw": "日韩股市平稳，日经225微涨，",
+          "text": "日韩股市当天都是高开高走",
+          "raw": "日韩股市当天都是高开高走。",
           "startFrame": 0,
-          "endFrame": 95
+          "endFrame": 84
         },
         {
-          "text": "韩国KOSPI亦小幅高开",
-          "raw": "韩国KOSPI亦小幅高开、",
-          "startFrame": 95,
-          "endFrame": 181
+          "text": "日经指数微涨，韩国KOSPI也是小幅上涨",
+          "raw": "日经指数微涨，韩国KOSPI也是小幅上涨。",
+          "startFrame": 84,
+          "endFrame": 219
         },
         {
-          "text": "平稳震荡，未出现剧烈避险情绪",
-          "raw": "平稳震荡，未出现剧烈避险情绪，",
-          "startFrame": 181,
-          "endFrame": 276
+          "text": "两个市场开盘后表现平稳",
+          "raw": "两个市场开盘后表现平稳，",
+          "startFrame": 219,
+          "endFrame": 297
         },
         {
-          "text": "亚太市场整体氛围正常",
-          "raw": "亚太市场整体氛围正常。",
-          "startFrame": 276,
-          "endFrame": 348
-        },
-        {
-          "text": "对照此背景，A股上证今日高开于3577.83点",
-          "raw": "对照此背景，A股上证今日高开于3577.83点，",
-          "startFrame": 348,
-          "endFrame": 501
-        },
-        {
-          "text": "最高触及3600.39点",
-          "raw": "最高触及3600.39点，",
-          "startFrame": 501,
-          "endFrame": 582
-        },
-        {
-          "text": "最低下探3555.59点",
-          "raw": "最低下探3555.59点，",
-          "startFrame": 582,
-          "endFrame": 663
-        },
-        {
-          "text": "最终收报3557.74点",
-          "raw": "最终收报3557.74点，",
-          "startFrame": 663,
-          "endFrame": 744
-        },
-        {
-          "text": "下跌25.99点",
-          "raw": "下跌25.99点，",
-          "startFrame": 744,
-          "endFrame": 798
-        },
-        {
-          "text": "跌幅0.73%",
-          "raw": "跌幅0.73%，",
-          "startFrame": 798,
-          "endFrame": 844
-        },
-        {
-          "text": "走势独立于平稳节奏",
-          "raw": "走势独立于平稳节奏，",
-          "startFrame": 844,
-          "endFrame": 909
-        },
-        {
-          "text": "呈现自身分化行情",
-          "raw": "呈现自身分化行情。",
-          "startFrame": 909,
-          "endFrame": 967
+          "text": "没有大幅波动，风险偏好整体比较稳",
+          "raw": "没有大幅波动，风险偏好整体比较稳。",
+          "startFrame": 297,
+          "endFrame": 404
         }
       ],
       "module": "pqjy",
@@ -595,104 +437,50 @@
     },
     {
       "index": 6,
-      "kind": "closing",
-      "chapter": "收尾",
-      "title": "收尾",
-      "part": "",
-      "narration": "综合来看，今日大盘冲高回落，上证指数收报3557.74点，跌幅0.73%，全天成交1.23万亿元。盘面显示高位股退潮迹象明显，市场情绪偏向谨慎。资金结构方面，龙虎榜显示启明星辰、华宏科技获净买入，东方海洋、华胜天成遭净卖出。技术面上，上证指数3555点构成短期支撑，3585-3600点为上方压力区间。盘前高股息及大金融红利方向在盘中有所呼应，但整体表现弱于预期。后续需观察市场量能配合情况，以判断低位轮动资金的承接力度。",
-      "line": null,
-      "anchor": "",
-      "hlStart": null,
-      "hlEnd": null,
+      "kind": "mandatory",
+      "chapter": "地缘动态",
+      "title": "地缘动态",
+      "part": "五、地缘政治风险",
+      "narration": "美方正评估对古巴采取军事行动，将在几周内决定，之前已在加勒比海演习。以色列正筹划配合美国对伊朗封锁。俄乌圣诞停火期间，双方记录对方违规，前线大体平静。",
+      "line": 140,
+      "anchor": "特朗普表示美方正评估是否对古巴采取军事行动",
+      "hlStart": 140,
+      "hlEnd": 142,
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/pqjy_05.mp3",
-      "voiceStart": 6034,
-      "audioFrames": 1448,
-      "durationFrames": 1448,
+      "voiceStart": 4013,
+      "audioFrames": 492,
+      "durationFrames": 492,
       "cues": [
         {
-          "text": "综合来看，今日大盘冲高回落",
-          "raw": "综合来看，今日大盘冲高回落，",
+          "text": "美方正评估对古巴采取军事行动",
+          "raw": "美方正评估对古巴采取军事行动，",
           "startFrame": 0,
-          "endFrame": 93
+          "endFrame": 100
         },
         {
-          "text": "上证指数收报3557.74点",
-          "raw": "上证指数收报3557.74点，",
-          "startFrame": 93,
-          "endFrame": 194
+          "text": "将在几周内决定",
+          "raw": "将在几周内决定，",
+          "startFrame": 100,
+          "endFrame": 152
         },
         {
-          "text": "跌幅0.73%",
-          "raw": "跌幅0.73%，",
-          "startFrame": 194,
-          "endFrame": 244
+          "text": "之前已在加勒比海演习",
+          "raw": "之前已在加勒比海演习。",
+          "startFrame": 152,
+          "endFrame": 224
         },
         {
-          "text": "全天成交1.23万亿元",
-          "raw": "全天成交1.23万亿元。",
-          "startFrame": 244,
-          "endFrame": 322
+          "text": "以色列正筹划配合美国对伊朗封锁",
+          "raw": "以色列正筹划配合美国对伊朗封锁。",
+          "startFrame": 224,
+          "endFrame": 331
         },
         {
-          "text": "盘面显示高位股退潮迹象明显，市场情绪偏向谨慎",
-          "raw": "盘面显示高位股退潮迹象明显，市场情绪偏向谨慎。",
-          "startFrame": 322,
-          "endFrame": 482
-        },
-        {
-          "text": "资金结构方面，龙虎榜显示启明星辰",
-          "raw": "资金结构方面，龙虎榜显示启明星辰、",
-          "startFrame": 482,
-          "endFrame": 598
-        },
-        {
-          "text": "华宏科技获净买入",
-          "raw": "华宏科技获净买入，",
-          "startFrame": 598,
-          "endFrame": 659
-        },
-        {
-          "text": "东方海洋、华胜天成遭净卖出",
-          "raw": "东方海洋、华胜天成遭净卖出。",
-          "startFrame": 659,
-          "endFrame": 753
-        },
-        {
-          "text": "技术面上，上证指数3555点构成短期支撑",
-          "raw": "技术面上，上证指数3555点构成短期支撑，",
-          "startFrame": 753,
-          "endFrame": 898
-        },
-        {
-          "text": "3585-3600点为上方压力区间",
-          "raw": "3585-3600点为上方压力区间。",
-          "startFrame": 898,
-          "endFrame": 1025
-        },
-        {
-          "text": "盘前高股息及大金融红利方向在盘中有所呼应",
-          "raw": "盘前高股息及大金融红利方向在盘中有所呼应，",
-          "startFrame": 1025,
-          "endFrame": 1175
-        },
-        {
-          "text": "但整体表现弱于预期",
-          "raw": "但整体表现弱于预期。",
-          "startFrame": 1175,
-          "endFrame": 1244
-        },
-        {
-          "text": "后续需观察市场量能配合情况",
-          "raw": "后续需观察市场量能配合情况，",
-          "startFrame": 1244,
-          "endFrame": 1342
-        },
-        {
-          "text": "以判断低位轮动资金的承接力度",
-          "raw": "以判断低位轮动资金的承接力度。",
-          "startFrame": 1342,
-          "endFrame": 1448
+          "text": "俄乌圣诞停火期间，双方记录对方违规，前线大体平静",
+          "raw": "俄乌圣诞停火期间，双方记录对方违规，前线大体平静。",
+          "startFrame": 331,
+          "endFrame": 492
         }
       ],
       "module": "pqjy",
@@ -704,31 +492,31 @@
       "chapter": "竞价数据",
       "title": "竞价数据概览",
       "part": "一、竞价数据",
-      "narration": "竞价数据概览显示市场情绪偏冷。竞价阶段，涨停3家，跌停10家，上涨1885家。总封单12.10亿元，全A指数开盘下跌0.11%。盘前催化方面，招商港口、高股息/大金融红利、央行、MLF、稳市等因素构成主要背景。客观来看，开盘资金观望情绪浓厚，市场处于谨慎状态。",
+      "narration": "咱们聊聊今天的竞价。竞价涨停3家，跌停10家，上涨1885家。总封单12.10亿元。全A指数开盘微跌。",
       "line": 5,
       "anchor": "隔夜最大封单: 11.30（0.00）",
-      "view": "jingjia",
-      "table": null,
+      "view": "jjlive",
+      "table": "daban",
       "rowCode": null,
-      "hlStart": 3,
-      "hlEnd": 17,
+      "hlStart": null,
+      "hlEnd": null,
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/jhjj_00.mp3",
-      "voiceStart": 7557,
-      "audioFrames": 884,
-      "durationFrames": 884,
+      "voiceStart": 4580,
+      "audioFrames": 385,
+      "durationFrames": 385,
       "cues": [
         {
-          "text": "竞价数据概览显示市场情绪偏冷",
-          "raw": "竞价数据概览显示市场情绪偏冷。",
+          "text": "咱们聊聊今天的竞价",
+          "raw": "咱们聊聊今天的竞价。",
           "startFrame": 0,
-          "endFrame": 107
+          "endFrame": 77
         },
         {
-          "text": "竞价阶段，涨停3家，跌停10家，上涨1885家",
-          "raw": "竞价阶段，涨停3家，跌停10家，上涨1885家。",
-          "startFrame": 107,
-          "endFrame": 267,
+          "text": "竞价涨停3家，跌停10家，上涨1885家",
+          "raw": "竞价涨停3家，跌停10家，上涨1885家。",
+          "startFrame": 77,
+          "endFrame": 235,
           "targets": [
             "stats:竞价涨停家数",
             "stats:竞价跌停家数",
@@ -736,38 +524,22 @@
           ]
         },
         {
-          "text": "总封单12.10亿元，全A指数开盘下跌0.11%",
-          "raw": "总封单12.10亿元，全A指数开盘下跌0.11%。",
-          "startFrame": 267,
-          "endFrame": 435,
+          "text": "总封单12.10亿元",
+          "raw": "总封单12.10亿元。",
+          "startFrame": 235,
+          "endFrame": 316,
           "targets": [
-            "stats:竞价涨停总封单(亿)",
-            "stats:全A指数开盘(%)"
+            "stats:竞价涨停总封单(亿)"
           ]
         },
         {
-          "text": "盘前催化方面，招商港口",
-          "raw": "盘前催化方面，招商港口、",
-          "startFrame": 435,
-          "endFrame": 514
-        },
-        {
-          "text": "高股息/大金融红利",
-          "raw": "高股息/大金融红利、",
-          "startFrame": 514,
-          "endFrame": 584
-        },
-        {
-          "text": "央行、MLF、稳市等因素构成主要背景",
-          "raw": "央行、MLF、稳市等因素构成主要背景。",
-          "startFrame": 584,
-          "endFrame": 712
-        },
-        {
-          "text": "客观来看，开盘资金观望情绪浓厚，市场处于谨慎状态",
-          "raw": "客观来看，开盘资金观望情绪浓厚，市场处于谨慎状态。",
-          "startFrame": 712,
-          "endFrame": 884
+          "text": "全A指数开盘微跌",
+          "raw": "全A指数开盘微跌。",
+          "startFrame": 316,
+          "endFrame": 385,
+          "targets": [
+            "stats:全A指数开盘(%)"
+          ]
         }
       ],
       "module": "jhjj",
@@ -779,9 +551,9 @@
       "chapter": "竞价涨停",
       "title": "竞价涨停",
       "part": "竞价涨停",
-      "narration": "看下竞价封单表。竞价涨停一共3家，都是前排热门股。分别是广东鸿图、恒宝股份、东方嘉盛。这几只票竞价就封住了，抢筹明显，集中在机器人、AI和芯片方向。它们是今天支撑情绪的亮点，可以留意它们的封单变化。",
-      "line": 62,
-      "anchor": "竞价涨停个股缩减至3家（广东鸿图",
+      "narration": "竞价涨停3家。分别是广东鸿图、恒宝股份、东方嘉盛。总封单12.10亿元。前排个股集中在机器人、人工智能和芯片领域。",
+      "line": 52,
+      "anchor": "广东鸿图（002101）（机器人）",
       "view": "jjlive",
       "table": "daban",
       "rowCode": "002101",
@@ -789,27 +561,15 @@
       "hlEnd": null,
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/jhjj_01.mp3",
-      "voiceStart": 8519,
-      "audioFrames": 665,
-      "durationFrames": 665,
+      "voiceStart": 5043,
+      "audioFrames": 430,
+      "durationFrames": 430,
       "cues": [
         {
-          "text": "看下竞价封单表",
-          "raw": "看下竞价封单表。",
+          "text": "竞价涨停3家。分别是广东鸿图、恒宝股份、东方嘉盛",
+          "raw": "竞价涨停3家。分别是广东鸿图、恒宝股份、东方嘉盛。",
           "startFrame": 0,
-          "endFrame": 54
-        },
-        {
-          "text": "竞价涨停一共3家，都是前排热门股",
-          "raw": "竞价涨停一共3家，都是前排热门股。",
-          "startFrame": 54,
-          "endFrame": 168
-        },
-        {
-          "text": "分别是广东鸿图、恒宝股份、东方嘉盛",
-          "raw": "分别是广东鸿图、恒宝股份、东方嘉盛。",
-          "startFrame": 168,
-          "endFrame": 285,
+          "endFrame": 186,
           "targets": [
             "stock:002101",
             "stock:002104",
@@ -817,28 +577,16 @@
           ]
         },
         {
-          "text": "这几只票竞价就封住了",
-          "raw": "这几只票竞价就封住了，",
-          "startFrame": 285,
-          "endFrame": 361
+          "text": "总封单12.10亿元",
+          "raw": "总封单12.10亿元。",
+          "startFrame": 186,
+          "endFrame": 266
         },
         {
-          "text": "抢筹明显，集中在机器人",
-          "raw": "抢筹明显，集中在机器人、",
-          "startFrame": 361,
-          "endFrame": 439
-        },
-        {
-          "text": "AI和芯片方向",
-          "raw": "AI和芯片方向。",
-          "startFrame": 439,
-          "endFrame": 492
-        },
-        {
-          "text": "它们是今天支撑情绪的亮点，可以留意它们的封单变化",
-          "raw": "它们是今天支撑情绪的亮点，可以留意它们的封单变化。",
-          "startFrame": 492,
-          "endFrame": 665
+          "text": "前排个股集中在机器人、人工智能和芯片领域",
+          "raw": "前排个股集中在机器人、人工智能和芯片领域。",
+          "startFrame": 266,
+          "endFrame": 430
         }
       ],
       "module": "jhjj",
@@ -850,74 +598,48 @@
       "chapter": "竞价跌停",
       "title": "竞价跌停",
       "part": "竞价跌停",
-      "narration": "再说说竞价跌停，今天有10家。集中在房地产、化工和芯片等弱势方向，福星股份、天普股份、美邦服饰都封了。说明高位或弱势票，开盘资金就顶不住，直接砸到跌停。亏钱效应竞价就显现了，大家看盘面多留个心眼，观察扩散情况。",
-      "line": 61,
-      "anchor": "包括福星股份、天普股份、美邦服饰、",
+      "narration": "竞价跌停10家。集中在房地产、芯片、大消费等板块。包括福星股份、盈新发展、美邦服饰等。显示高位退潮与避险情绪。",
+      "line": 48,
+      "anchor": "盈新发展（000620）（芯片）竞价",
       "view": "jjlive",
       "table": "daban",
-      "rowCode": "000926",
+      "rowCode": "000620",
       "hlStart": null,
       "hlEnd": null,
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/jhjj_02.mp3",
-      "voiceStart": 9262,
-      "audioFrames": 690,
-      "durationFrames": 690,
+      "voiceStart": 5551,
+      "audioFrames": 402,
+      "durationFrames": 402,
       "cues": [
         {
-          "text": "再说说竞价跌停，今天有10家",
-          "raw": "再说说竞价跌停，今天有10家。",
+          "text": "竞价跌停10家",
+          "raw": "竞价跌停10家。",
           "startFrame": 0,
-          "endFrame": 98
+          "endFrame": 59
         },
         {
-          "text": "集中在房地产、化工和芯片等弱势方向",
-          "raw": "集中在房地产、化工和芯片等弱势方向，",
-          "startFrame": 98,
-          "endFrame": 217
+          "text": "集中在房地产、芯片、大消费等板块",
+          "raw": "集中在房地产、芯片、大消费等板块。",
+          "startFrame": 59,
+          "endFrame": 181
         },
         {
-          "text": "福星股份、天普股份",
-          "raw": "福星股份、天普股份、",
-          "startFrame": 217,
-          "endFrame": 279,
+          "text": "包括福星股份、盈新发展、美邦服饰等",
+          "raw": "包括福星股份、盈新发展、美邦服饰等。",
+          "startFrame": 181,
+          "endFrame": 310,
           "targets": [
+            "stock:000620",
             "stock:000926",
-            "stock:605255"
-          ]
-        },
-        {
-          "text": "美邦服饰都封了",
-          "raw": "美邦服饰都封了。",
-          "startFrame": 279,
-          "endFrame": 332,
-          "targets": [
             "stock:002269"
           ]
         },
         {
-          "text": "说明高位或弱势票，开盘资金就顶不住，直接砸到跌停",
-          "raw": "说明高位或弱势票，开盘资金就顶不住，直接砸到跌停。",
-          "startFrame": 332,
-          "endFrame": 497
-        },
-        {
-          "text": "亏钱效应竞价就显现了",
-          "raw": "亏钱效应竞价就显现了，",
-          "startFrame": 497,
-          "endFrame": 571
-        },
-        {
-          "text": "大家看盘面多留个心眼",
-          "raw": "大家看盘面多留个心眼，",
-          "startFrame": 571,
-          "endFrame": 645
-        },
-        {
-          "text": "观察扩散情况",
-          "raw": "观察扩散情况。",
-          "startFrame": 645,
-          "endFrame": 690
+          "text": "显示高位退潮与避险情绪",
+          "raw": "显示高位退潮与避险情绪。",
+          "startFrame": 310,
+          "endFrame": 402
         }
       ],
       "module": "jhjj",
@@ -926,10 +648,10 @@
     {
       "index": 10,
       "kind": "sentiment",
-      "chapter": "市场情绪承压",
-      "title": "市场情绪承压",
+      "chapter": "情绪降温分化",
+      "title": "情绪降温分化",
       "part": "二、整体情绪",
-      "narration": "市场情绪承压。上证开3577.83点，高3600.39点，低3555.59点，收3557.74点，跌25.99点（-0.73%）。全A上涨家数减少1338家，仅剩1885家，科创50下跌1.02%。竞价阶段，涨停3家，跌停10家。收盘涨停24家，跌停66家，炸板率38%，成交额1.23万亿元。招商港口、高股息及大金融红利方向作为盘前催化，未形成明显承接，资金结构偏向防御。龙虎榜显示，净买入个股包括启明星辰、华宏科技，净卖出个股包括东方海洋、华胜天成。主要战场集中在高股息与大金融红利板块的防御属性上，龙头股表现分化，部分资金从高位科技股出逃，转向低位红利资产。综合来看，市场情绪在弱震荡中维持防御姿态，3555支撑及3520-3530区间为下方观察位，3585-3600为上方压力位。",
+      "narration": "竞价上涨的家数少了1338家，只剩下1885家。主要股指全低开，科创50指数开盘下跌。做多意愿不强，涨停就3家，跌停涨到10家。高位标的在退潮，大家避险情绪上来，资金接盘不积极。",
       "line": 21,
       "anchor": "情绪明显回落： 竞价上涨家数",
       "view": "jingjia",
@@ -939,159 +661,33 @@
       "hlEnd": 22,
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/jhjj_03.mp3",
-      "voiceStart": 10030,
-      "audioFrames": 2433,
-      "durationFrames": 2433,
+      "voiceStart": 6031,
+      "audioFrames": 616,
+      "durationFrames": 616,
       "cues": [
         {
-          "text": "市场情绪承压。上证开3577.83点",
-          "raw": "市场情绪承压。上证开3577.83点，",
+          "text": "竞价上涨的家数少了1338家，只剩下1885家",
+          "raw": "竞价上涨的家数少了1338家，只剩下1885家。",
           "startFrame": 0,
-          "endFrame": 131
+          "endFrame": 169
         },
         {
-          "text": "高3600.39点",
-          "raw": "高3600.39点，",
-          "startFrame": 131,
-          "endFrame": 198
+          "text": "主要股指全低开，科创50指数开盘下跌",
+          "raw": "主要股指全低开，科创50指数开盘下跌。",
+          "startFrame": 169,
+          "endFrame": 302
         },
         {
-          "text": "低3555.59点",
-          "raw": "低3555.59点，",
-          "startFrame": 198,
-          "endFrame": 265
+          "text": "做多意愿不强，涨停就3家，跌停涨到10家",
+          "raw": "做多意愿不强，涨停就3家，跌停涨到10家。",
+          "startFrame": 302,
+          "endFrame": 444
         },
         {
-          "text": "收3557.74点",
-          "raw": "收3557.74点，",
-          "startFrame": 265,
-          "endFrame": 332
-        },
-        {
-          "text": "跌25.99点（-0.73%）",
-          "raw": "跌25.99点（-0.73%）。",
-          "startFrame": 332,
-          "endFrame": 430
-        },
-        {
-          "text": "全A上涨家数减少1338家",
-          "raw": "全A上涨家数减少1338家，",
-          "startFrame": 430,
-          "endFrame": 533
-        },
-        {
-          "text": "仅剩1885家",
-          "raw": "仅剩1885家，",
-          "startFrame": 533,
-          "endFrame": 590
-        },
-        {
-          "text": "科创50下跌1.02%",
-          "raw": "科创50下跌1.02%。",
-          "startFrame": 590,
-          "endFrame": 672
-        },
-        {
-          "text": "竞价阶段，涨停3家，跌停10家",
-          "raw": "竞价阶段，涨停3家，跌停10家。",
-          "startFrame": 672,
-          "endFrame": 780
-        },
-        {
-          "text": "收盘涨停24家",
-          "raw": "收盘涨停24家，",
-          "startFrame": 780,
-          "endFrame": 837
-        },
-        {
-          "text": "跌停66家，炸板率38%",
-          "raw": "跌停66家，炸板率38%，",
-          "startFrame": 837,
-          "endFrame": 927
-        },
-        {
-          "text": "成交额1.23万亿元",
-          "raw": "成交额1.23万亿元。",
-          "startFrame": 927,
-          "endFrame": 1002
-        },
-        {
-          "text": "招商港口、高股息及大金融红利方向作为盘前催化",
-          "raw": "招商港口、高股息及大金融红利方向作为盘前催化，",
-          "startFrame": 1002,
-          "endFrame": 1169
-        },
-        {
-          "text": "未形成明显承接",
-          "raw": "未形成明显承接，",
-          "startFrame": 1169,
-          "endFrame": 1225
-        },
-        {
-          "text": "资金结构偏向防御",
-          "raw": "资金结构偏向防御。",
-          "startFrame": 1225,
-          "endFrame": 1289
-        },
-        {
-          "text": "龙虎榜显示，净买入个股包括启明星辰",
-          "raw": "龙虎榜显示，净买入个股包括启明星辰、",
-          "startFrame": 1289,
-          "endFrame": 1418
-        },
-        {
-          "text": "华宏科技，净卖出个股包括东方海洋",
-          "raw": "华宏科技，净卖出个股包括东方海洋、",
-          "startFrame": 1418,
-          "endFrame": 1539
-        },
-        {
-          "text": "华胜天成",
-          "raw": "华胜天成。",
-          "startFrame": 1539,
-          "endFrame": 1572
-        },
-        {
-          "text": "主要战场集中在高股息与大金融红利板块的防御属性上",
-          "raw": "主要战场集中在高股息与大金融红利板块的防御属性上，",
-          "startFrame": 1572,
-          "endFrame": 1760
-        },
-        {
-          "text": "龙头股表现分化",
-          "raw": "龙头股表现分化，",
-          "startFrame": 1760,
-          "endFrame": 1816
-        },
-        {
-          "text": "部分资金从高位科技股出逃",
-          "raw": "部分资金从高位科技股出逃，",
-          "startFrame": 1816,
-          "endFrame": 1911
-        },
-        {
-          "text": "转向低位红利资产",
-          "raw": "转向低位红利资产。",
-          "startFrame": 1911,
-          "endFrame": 1976
-        },
-        {
-          "text": "综合来看，市场情绪在弱震荡中维持防御姿态",
-          "raw": "综合来看，市场情绪在弱震荡中维持防御姿态，",
-          "startFrame": 1976,
-          "endFrame": 2127
-        },
-        {
-          "text": "3555支撑及3520-3530区间为下方观察位",
-          "raw": "3555支撑及3520-3530区间为下方观察位，",
-          "startFrame": 2127,
-          "endFrame": 2315
-        },
-        {
-          "text": "3585-3600为上方压力位",
-          "raw": "3585-3600为上方压力位。",
-          "startFrame": 2315,
-          "endFrame": 2433
+          "text": "高位标的在退潮，大家避险情绪上来，资金接盘不积极",
+          "raw": "高位标的在退潮，大家避险情绪上来，资金接盘不积极。",
+          "startFrame": 444,
+          "endFrame": 616
         }
       ],
       "module": "jhjj",
@@ -1100,12 +696,12 @@
     {
       "index": 11,
       "kind": "topic",
-      "chapter": "芯片分化剧烈",
-      "title": "芯片分化剧烈",
+      "chapter": "芯片算力分化",
+      "title": "芯片算力分化",
       "part": "三、盘前热竞价表现",
-      "narration": "芯片算力板块内部分化剧烈。台积电拟将对美投资上调至4500亿美元，同时美方推动签署管制法案。盘面上，东方嘉盛竞价涨停，走势稳健；盈新发展、天普股份跌停，表现不及预期，资金博弈激烈。",
+      "narration": "台积电要在美国追加投资，但出口管制法案也要签。芯片板块极度分化。东方嘉盛竞价涨停，但盈新发展、天普股份直接跌停。整体表现没达到预期，资金集中在前排，后排抛压大。",
       "line": 27,
-      "anchor": "消息面上，台积电在美投资额预计",
+      "anchor": "消息面上，台积电在美投资",
       "view": "jingjia",
       "table": null,
       "rowCode": null,
@@ -1113,39 +709,33 @@
       "hlEnd": 28,
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/jhjj_04.mp3",
-      "voiceStart": 12541,
-      "audioFrames": 604,
-      "durationFrames": 604,
+      "voiceStart": 6725,
+      "audioFrames": 561,
+      "durationFrames": 561,
       "cues": [
         {
-          "text": "芯片算力板块内部分化剧烈",
-          "raw": "芯片算力板块内部分化剧烈。",
+          "text": "台积电要在美国追加投资，但出口管制法案也要签",
+          "raw": "台积电要在美国追加投资，但出口管制法案也要签。",
           "startFrame": 0,
-          "endFrame": 89
+          "endFrame": 164
         },
         {
-          "text": "台积电拟将对美投资上调至4500亿美元",
-          "raw": "台积电拟将对美投资上调至4500亿美元，",
-          "startFrame": 89,
-          "endFrame": 229
+          "text": "芯片板块极度分化",
+          "raw": "芯片板块极度分化。",
+          "startFrame": 164,
+          "endFrame": 227
         },
         {
-          "text": "同时美方推动签署管制法案",
-          "raw": "同时美方推动签署管制法案。",
-          "startFrame": 229,
-          "endFrame": 319
+          "text": "东方嘉盛竞价涨停，但盈新发展、天普股份直接跌停",
+          "raw": "东方嘉盛竞价涨停，但盈新发展、天普股份直接跌停。",
+          "startFrame": 227,
+          "endFrame": 394
         },
         {
-          "text": "盘面上，东方嘉盛竞价涨停，走势稳健",
-          "raw": "盘面上，东方嘉盛竞价涨停，走势稳健；",
-          "startFrame": 319,
-          "endFrame": 435
-        },
-        {
-          "text": "盈新发展、天普股份跌停，表现不及预期，资金博弈激烈",
-          "raw": "盈新发展、天普股份跌停，表现不及预期，资金博弈激烈。",
-          "startFrame": 435,
-          "endFrame": 604
+          "text": "整体表现没达到预期，资金集中在前排，后排抛压大",
+          "raw": "整体表现没达到预期，资金集中在前排，后排抛压大。",
+          "startFrame": 394,
+          "endFrame": 561
         }
       ],
       "module": "jhjj",
@@ -1154,70 +744,52 @@
     {
       "index": 12,
       "kind": "topic",
-      "chapter": "流动性难托底",
-      "title": "流动性难托底",
+      "chapter": "机器人高位博弈",
+      "title": "机器人高位博弈",
       "part": "三、盘前热竞价表现",
-      "narration": "宏观流动性与监管层面，央行开展了2000亿元MLF操作，监管层亦表态稳市场、保流动性。结合盘前高股息及大金融红利等催化因素，市场原本预期存在支撑。但盘面显示，主要股指全线低开，资金未被带动，未形成合力。整体呈现防守态势，流动性暂未扭转弱势。",
-      "line": 30,
-      "anchor": "央行开展2000亿元MLF操作及监管",
+      "narration": "机器人板块也在分化。广东鸿图竞价涨停，成功晋级。但一彬科技直接封跌停。连板高度压缩，资金只盯着确定性强的前排个股。后排和断板的，面临二次计价风险，要小心。",
+      "line": 39,
+      "anchor": "表现：广东鸿图（机器人）竞",
       "view": "jingjia",
       "table": null,
       "rowCode": null,
-      "hlStart": 30,
-      "hlEnd": 32,
+      "hlStart": 38,
+      "hlEnd": 39,
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/jhjj_05.mp3",
-      "voiceStart": 13223,
-      "audioFrames": 805,
-      "durationFrames": 805,
+      "voiceStart": 7364,
+      "audioFrames": 560,
+      "durationFrames": 560,
       "cues": [
         {
-          "text": "宏观流动性与监管层面",
-          "raw": "宏观流动性与监管层面，",
+          "text": "机器人板块也在分化",
+          "raw": "机器人板块也在分化。",
           "startFrame": 0,
           "endFrame": 74
         },
         {
-          "text": "央行开展了2000亿元MLF操作",
-          "raw": "央行开展了2000亿元MLF操作，",
+          "text": "广东鸿图竞价涨停，成功晋级",
+          "raw": "广东鸿图竞价涨停，成功晋级。",
           "startFrame": 74,
-          "endFrame": 192
+          "endFrame": 174
         },
         {
-          "text": "监管层亦表态稳市场",
-          "raw": "监管层亦表态稳市场、",
-          "startFrame": 192,
-          "endFrame": 259
+          "text": "但一彬科技直接封跌停",
+          "raw": "但一彬科技直接封跌停。",
+          "startFrame": 174,
+          "endFrame": 255
         },
         {
-          "text": "保流动性。结合盘前高股息及大金融红利等催化因素",
-          "raw": "保流动性。结合盘前高股息及大金融红利等催化因素，",
-          "startFrame": 259,
-          "endFrame": 422
+          "text": "连板高度压缩，资金只盯着确定性强的前排个股",
+          "raw": "连板高度压缩，资金只盯着确定性强的前排个股。",
+          "startFrame": 255,
+          "endFrame": 418
         },
         {
-          "text": "市场原本预期存在支撑",
-          "raw": "市场原本预期存在支撑。",
-          "startFrame": 422,
-          "endFrame": 496
-        },
-        {
-          "text": "但盘面显示，主要股指全线低开",
-          "raw": "但盘面显示，主要股指全线低开，",
-          "startFrame": 496,
-          "endFrame": 594
-        },
-        {
-          "text": "资金未被带动，未形成合力",
-          "raw": "资金未被带动，未形成合力。",
-          "startFrame": 594,
-          "endFrame": 678
-        },
-        {
-          "text": "整体呈现防守态势，流动性暂未扭转弱势",
-          "raw": "整体呈现防守态势，流动性暂未扭转弱势。",
-          "startFrame": 678,
-          "endFrame": 805
+          "text": "后排和断板的，面临二次计价风险，要小心",
+          "raw": "后排和断板的，面临二次计价风险，要小心。",
+          "startFrame": 418,
+          "endFrame": 560
         }
       ],
       "module": "jhjj",
@@ -1226,82 +798,64 @@
     {
       "index": 13,
       "kind": "hotspot",
-      "chapter": "资金抱团前排",
-      "title": "资金抱团前排",
+      "chapter": "三大资金合力",
+      "title": "三大资金合力",
       "part": "四、核心热点解析",
-      "narration": "收盘后复盘视角，市场资金结构呈现向核心热点前排抱团的特征。芯片、机器人、AI概念前排表现强势，东方嘉盛、广东鸿图封板；但后排承压明显，盈新发展、天普股份跌停。房地产及传统周期板块出逃迹象显著，福星股份、东华能源等个股跌停。整体盘面亏钱效应持续扩散，主要战场集中于高位核心标的，防守意愿较强。",
-      "line": 45,
-      "anchor": "三大方向形成资金合力",
+      "narration": "资金盯着三个方向。芯片上，东方嘉盛涨停，但盈新发展、天普股份跌停。机器人上，广东鸿图、恒宝股份晋级，但一彬科技、中公教育跌停。房地产和传统周期跌停集中，福星股份等多股封死，亏钱效应明显。",
+      "line": 47,
+      "anchor": "1. 芯片/半导体：利好与情绪",
       "view": "jingjia",
       "table": null,
       "rowCode": null,
-      "hlStart": 45,
-      "hlEnd": 45,
+      "hlStart": 47,
+      "hlEnd": 49,
       "audioFile": "seg_06.mp3",
       "audioSrc": "data/20261225/audio/jhjj_06.mp3",
-      "voiceStart": 14106,
-      "audioFrames": 972,
-      "durationFrames": 972,
+      "voiceStart": 8002,
+      "audioFrames": 648,
+      "durationFrames": 648,
       "cues": [
         {
-          "text": "收盘后复盘视角",
-          "raw": "收盘后复盘视角，",
+          "text": "资金盯着三个方向",
+          "raw": "资金盯着三个方向。",
           "startFrame": 0,
-          "endFrame": 53
+          "endFrame": 64
         },
         {
-          "text": "市场资金结构呈现向核心热点前排抱团的特征",
-          "raw": "市场资金结构呈现向核心热点前排抱团的特征。",
-          "startFrame": 53,
-          "endFrame": 200
+          "text": "芯片上，东方嘉盛涨停，但盈新发展、天普股份跌停",
+          "raw": "芯片上，东方嘉盛涨停，但盈新发展、天普股份跌停。",
+          "startFrame": 64,
+          "endFrame": 228
         },
         {
-          "text": "芯片、机器人、AI概念前排表现强势",
-          "raw": "芯片、机器人、AI概念前排表现强势，",
-          "startFrame": 200,
-          "endFrame": 316
+          "text": "机器人上，广东鸿图",
+          "raw": "机器人上，广东鸿图、",
+          "startFrame": 228,
+          "endFrame": 295
         },
         {
-          "text": "东方嘉盛、广东鸿图封板",
-          "raw": "东方嘉盛、广东鸿图封板；",
-          "startFrame": 316,
-          "endFrame": 393
+          "text": "恒宝股份晋级，但一彬科技",
+          "raw": "恒宝股份晋级，但一彬科技、",
+          "startFrame": 295,
+          "endFrame": 384
         },
         {
-          "text": "但后排承压明显，盈新发展、天普股份跌停",
-          "raw": "但后排承压明显，盈新发展、天普股份跌停。",
-          "startFrame": 393,
-          "endFrame": 524
+          "text": "中公教育跌停。房地产和传统周期跌停集中",
+          "raw": "中公教育跌停。房地产和传统周期跌停集中，",
+          "startFrame": 384,
+          "endFrame": 528
         },
         {
-          "text": "房地产及传统周期板块出逃迹象显著",
-          "raw": "房地产及传统周期板块出逃迹象显著，",
-          "startFrame": 524,
-          "endFrame": 642
+          "text": "福星股份等多股封死",
+          "raw": "福星股份等多股封死，",
+          "startFrame": 528,
+          "endFrame": 599
         },
         {
-          "text": "福星股份、东华能源等个股跌停",
-          "raw": "福星股份、东华能源等个股跌停。",
-          "startFrame": 642,
-          "endFrame": 741
-        },
-        {
-          "text": "整体盘面亏钱效应持续扩散",
-          "raw": "整体盘面亏钱效应持续扩散，",
-          "startFrame": 741,
-          "endFrame": 830
-        },
-        {
-          "text": "主要战场集中于高位核心标的",
-          "raw": "主要战场集中于高位核心标的，",
-          "startFrame": 830,
-          "endFrame": 926
-        },
-        {
-          "text": "防守意愿较强",
-          "raw": "防守意愿较强。",
-          "startFrame": 926,
-          "endFrame": 972
+          "text": "亏钱效应明显",
+          "raw": "亏钱效应明显。",
+          "startFrame": 599,
+          "endFrame": 648
         }
       ],
       "module": "jhjj",
@@ -1310,10 +864,10 @@
     {
       "index": 14,
       "kind": "risk",
-      "chapter": "风险信号密集",
-      "title": "风险信号密集",
+      "chapter": "风险信号释放",
+      "title": "风险信号释放",
       "part": "五、竞价异动与风险信号",
-      "narration": "最后看风险信号。跌停家数增至10家，福星股份、天普股份、美邦服饰等封死跌停。高位题材和弱势品种持续退潮。涨停总封单12.10亿元，涉及3家：广东鸿图、恒宝股份、东方嘉盛。多头换手频繁，封单稳定性不足。盘前催化显示招商港口、高股息、大金融等方向具备资金支撑。",
+      "narration": "竞价跌停多了，达到10家。福星股份、天普股份、美邦服饰、山鹰国际等都封了跌停。说明高位题材在退潮。涨停总封单只有12.10亿元，就3家涨停。多头转换频繁，开盘后封单稳不稳定，值得关注。",
       "line": 61,
       "anchor": "跌停家数增多与亏钱效应扩散",
       "view": "jingjia",
@@ -1323,75 +877,39 @@
       "hlEnd": 62,
       "audioFile": "seg_07.mp3",
       "audioSrc": "data/20261225/audio/jhjj_07.mp3",
-      "voiceStart": 15156,
-      "audioFrames": 917,
-      "durationFrames": 917,
+      "voiceStart": 8728,
+      "audioFrames": 640,
+      "durationFrames": 640,
       "cues": [
         {
-          "text": "最后看风险信号",
-          "raw": "最后看风险信号。",
+          "text": "竞价跌停多了，达到10家",
+          "raw": "竞价跌停多了，达到10家。",
           "startFrame": 0,
-          "endFrame": 58
+          "endFrame": 90
         },
         {
-          "text": "跌停家数增至10家",
-          "raw": "跌停家数增至10家，",
-          "startFrame": 58,
-          "endFrame": 131
+          "text": "福星股份、天普股份、美邦服饰、山鹰国际等都封了跌停",
+          "raw": "福星股份、天普股份、美邦服饰、山鹰国际等都封了跌停。",
+          "startFrame": 90,
+          "endFrame": 269
         },
         {
-          "text": "福星股份、天普股份",
-          "raw": "福星股份、天普股份、",
-          "startFrame": 131,
-          "endFrame": 199
+          "text": "说明高位题材在退潮",
+          "raw": "说明高位题材在退潮。",
+          "startFrame": 269,
+          "endFrame": 340
         },
         {
-          "text": "美邦服饰等封死跌停",
-          "raw": "美邦服饰等封死跌停。",
-          "startFrame": 199,
-          "endFrame": 272
+          "text": "涨停总封单只有12.10亿元，就3家涨停",
+          "raw": "涨停总封单只有12.10亿元，就3家涨停。",
+          "startFrame": 340,
+          "endFrame": 486
         },
         {
-          "text": "高位题材和弱势品种持续退潮",
-          "raw": "高位题材和弱势品种持续退潮。",
-          "startFrame": 272,
-          "endFrame": 377
-        },
-        {
-          "text": "涨停总封单12.10亿元",
-          "raw": "涨停总封单12.10亿元，",
-          "startFrame": 377,
-          "endFrame": 469
-        },
-        {
-          "text": "涉及3家：广东鸿图",
-          "raw": "涉及3家：广东鸿图、",
-          "startFrame": 469,
-          "endFrame": 537
-        },
-        {
-          "text": "恒宝股份、东方嘉盛",
-          "raw": "恒宝股份、东方嘉盛。",
-          "startFrame": 537,
-          "endFrame": 605
-        },
-        {
-          "text": "多头换手频繁，封单稳定性不足",
-          "raw": "多头换手频繁，封单稳定性不足。",
-          "startFrame": 605,
-          "endFrame": 713
-        },
-        {
-          "text": "盘前催化显示招商港口",
-          "raw": "盘前催化显示招商港口、",
-          "startFrame": 713,
-          "endFrame": 794
-        },
-        {
-          "text": "高股息、大金融等方向具备资金支撑",
-          "raw": "高股息、大金融等方向具备资金支撑。",
-          "startFrame": 794,
-          "endFrame": 917
+          "text": "多头转换频繁，开盘后封单稳不稳定，值得关注",
+          "raw": "多头转换频繁，开盘后封单稳不稳定，值得关注。",
+          "startFrame": 486,
+          "endFrame": 640
         }
       ],
       "module": "jhjj",
@@ -1399,150 +917,6 @@
     },
     {
       "index": 15,
-      "kind": "closing",
-      "chapter": "收尾",
-      "title": "总结",
-      "part": "六、总结",
-      "narration": "综合来看，盘前招商港口、高股息及大金融红利、央行、MLF、稳市等催化因素未能在竞价环节形成有效承接，竞价数据显示涨停3家、跌停10家，指数开盘即面临缩量压力。日内资金结构呈现明显防守特征，主要战场聚焦于高位分歧与低位补跌的博弈，市场情绪在涨停家数收敛与跌停家数扩大的对比中趋于谨慎。截至收盘，上证指数收报3557.74点，下跌25.99点（跌幅0.73%），日内波动区间3555.59至3600.39，成交1.23万亿元。盘面数据显示，涨停24家，跌停66家，炸板率38%。龙虎榜显示，启明星辰、华宏科技获净买入，东方海洋、华胜天成遭集中抛售。技术面上，3555点为短期关键支撑，下方3520-3530区间构成第二道防线，上方3585-3600区域形成压力带。",
-      "line": 66,
-      "anchor": "今日竞价阶段市场呈现出缩量承压与风险释放特征",
-      "view": "jingjia",
-      "table": null,
-      "rowCode": null,
-      "hlStart": 66,
-      "hlEnd": 66,
-      "audioFile": "seg_08.mp3",
-      "audioSrc": "data/20261225/audio/jhjj_08.mp3",
-      "voiceStart": 16151,
-      "audioFrames": 2215,
-      "durationFrames": 2215,
-      "cues": [
-        {
-          "text": "综合来看，盘前招商港口",
-          "raw": "综合来看，盘前招商港口、",
-          "startFrame": 0,
-          "endFrame": 78
-        },
-        {
-          "text": "高股息及大金融红利",
-          "raw": "高股息及大金融红利、",
-          "startFrame": 78,
-          "endFrame": 145
-        },
-        {
-          "text": "央行、MLF",
-          "raw": "央行、MLF、",
-          "startFrame": 145,
-          "endFrame": 187
-        },
-        {
-          "text": "稳市等催化因素未能在竞价环节形成有效承接",
-          "raw": "稳市等催化因素未能在竞价环节形成有效承接，",
-          "startFrame": 187,
-          "endFrame": 334
-        },
-        {
-          "text": "竞价数据显示涨停3家",
-          "raw": "竞价数据显示涨停3家、",
-          "startFrame": 334,
-          "endFrame": 410
-        },
-        {
-          "text": "跌停10家，指数开盘即面临缩量压力",
-          "raw": "跌停10家，指数开盘即面临缩量压力。",
-          "startFrame": 410,
-          "endFrame": 531
-        },
-        {
-          "text": "日内资金结构呈现明显防守特征",
-          "raw": "日内资金结构呈现明显防守特征，",
-          "startFrame": 531,
-          "endFrame": 635
-        },
-        {
-          "text": "主要战场聚焦于高位分歧与低位补跌的博弈",
-          "raw": "主要战场聚焦于高位分歧与低位补跌的博弈，",
-          "startFrame": 635,
-          "endFrame": 775
-        },
-        {
-          "text": "市场情绪在涨停家数收敛与跌停家数扩大的对比中趋于谨慎",
-          "raw": "市场情绪在涨停家数收敛与跌停家数扩大的对比中趋于谨慎",
-          "startFrame": 775,
-          "endFrame": 964
-        },
-        {
-          "text": "。截至收盘，上证指数收报3557.74点",
-          "raw": "。截至收盘，上证指数收报3557.74点，",
-          "startFrame": 964,
-          "endFrame": 1097
-        },
-        {
-          "text": "下跌25.99点（跌幅0.73%）",
-          "raw": "下跌25.99点（跌幅0.73%），",
-          "startFrame": 1097,
-          "endFrame": 1204
-        },
-        {
-          "text": "日内波动区间3555.59至3600.39",
-          "raw": "日内波动区间3555.59至3600.39，",
-          "startFrame": 1204,
-          "endFrame": 1350
-        },
-        {
-          "text": "成交1.23万亿元",
-          "raw": "成交1.23万亿元。",
-          "startFrame": 1350,
-          "endFrame": 1413
-        },
-        {
-          "text": "盘面数据显示，涨停24家，跌停66家，炸板率38%",
-          "raw": "盘面数据显示，涨停24家，跌停66家，炸板率38%。",
-          "startFrame": 1413,
-          "endFrame": 1583
-        },
-        {
-          "text": "龙虎榜显示，启明星辰",
-          "raw": "龙虎榜显示，启明星辰、",
-          "startFrame": 1583,
-          "endFrame": 1653
-        },
-        {
-          "text": "华宏科技获净买入",
-          "raw": "华宏科技获净买入，",
-          "startFrame": 1653,
-          "endFrame": 1714
-        },
-        {
-          "text": "东方海洋、华胜天成遭集中抛售",
-          "raw": "东方海洋、华胜天成遭集中抛售。",
-          "startFrame": 1714,
-          "endFrame": 1813
-        },
-        {
-          "text": "技术面上，3555点为短期关键支撑",
-          "raw": "技术面上，3555点为短期关键支撑，",
-          "startFrame": 1813,
-          "endFrame": 1934
-        },
-        {
-          "text": "下方3520-3530区间构成第二道防线",
-          "raw": "下方3520-3530区间构成第二道防线，",
-          "startFrame": 1934,
-          "endFrame": 2082
-        },
-        {
-          "text": "上方3585-3600区域形成压力带",
-          "raw": "上方3585-3600区域形成压力带。",
-          "startFrame": 2082,
-          "endFrame": 2215
-        }
-      ],
-      "module": "jhjj",
-      "localIndex": 8
-    },
-    {
-      "index": 16,
       "kind": "index",
       "chapter": "指数复盘",
       "title": "指数复盘",
@@ -1554,7 +928,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/pmfp_00.mp3",
-      "voiceStart": 18441,
+      "voiceStart": 9443,
       "audioFrames": 1119,
       "durationFrames": 1119,
       "cues": [
@@ -1611,7 +985,7 @@
       "localIndex": 0
     },
     {
-      "index": 17,
+      "index": 16,
       "kind": "resonance",
       "chapter": "共振复盘",
       "title": "共振复盘",
@@ -1623,7 +997,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/pmfp_01.mp3",
-      "voiceStart": 19608,
+      "voiceStart": 10610,
       "audioFrames": 826,
       "durationFrames": 826,
       "cues": [
@@ -1674,7 +1048,7 @@
       "localIndex": 1
     },
     {
-      "index": 18,
+      "index": 17,
       "kind": "news",
       "chapter": "消息逻辑复盘",
       "title": "消息逻辑复盘",
@@ -1686,7 +1060,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/pmfp_02.mp3",
-      "voiceStart": 20482,
+      "voiceStart": 11484,
       "audioFrames": 1045,
       "durationFrames": 1045,
       "cues": [
@@ -1749,7 +1123,7 @@
       "localIndex": 2
     },
     {
-      "index": 19,
+      "index": 18,
       "kind": "sector",
       "chapter": "板块复盘",
       "title": "板块复盘",
@@ -1761,7 +1135,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/pmfp_03.mp3",
-      "voiceStart": 21575,
+      "voiceStart": 12577,
       "audioFrames": 2742,
       "durationFrames": 2742,
       "cues": [
@@ -1938,7 +1312,7 @@
       "localIndex": 3
     },
     {
-      "index": 20,
+      "index": 19,
       "kind": "ladder",
       "chapter": "连板复盘",
       "title": "连板复盘",
@@ -1950,7 +1324,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/pmfp_04.mp3",
-      "voiceStart": 24365,
+      "voiceStart": 15367,
       "audioFrames": 660,
       "durationFrames": 660,
       "cues": [
@@ -2007,7 +1381,7 @@
       "localIndex": 4
     },
     {
-      "index": 21,
+      "index": 20,
       "kind": "movers",
       "chapter": "个股复盘",
       "title": "个股复盘",
@@ -2020,7 +1394,7 @@
       },
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/pmfp_05.mp3",
-      "voiceStart": 25073,
+      "voiceStart": 16075,
       "audioFrames": 891,
       "durationFrames": 891,
       "cues": [
@@ -2077,7 +1451,7 @@
       "localIndex": 5
     },
     {
-      "index": 22,
+      "index": 21,
       "kind": "overall",
       "chapter": "总体数据复盘",
       "title": "总体数据复盘",
@@ -2089,7 +1463,7 @@
       },
       "audioFile": "seg_06.mp3",
       "audioSrc": "data/20261225/audio/pmfp_06.mp3",
-      "voiceStart": 26012,
+      "voiceStart": 17014,
       "audioFrames": 762,
       "durationFrames": 762,
       "cues": [
@@ -2146,7 +1520,7 @@
       "localIndex": 6
     },
     {
-      "index": 23,
+      "index": 22,
       "kind": "closing",
       "chapter": "收尾",
       "title": "收尾",
@@ -2158,7 +1532,7 @@
       },
       "audioFile": "seg_07.mp3",
       "audioSrc": "data/20261225/audio/pmfp_07.mp3",
-      "voiceStart": 26822,
+      "voiceStart": 17824,
       "audioFrames": 504,
       "durationFrames": 504,
       "cues": [
@@ -2197,7 +1571,7 @@
       "localIndex": 7
     },
     {
-      "index": 24,
+      "index": 23,
       "kind": "rank_buy",
       "chapter": "净买入前十",
       "title": "净买入前十",
@@ -2209,7 +1583,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_00.mp3",
-      "voiceStart": 27401,
+      "voiceStart": 18403,
       "audioFrames": 800,
       "durationFrames": 800,
       "cues": [
@@ -2272,7 +1646,7 @@
       "localIndex": 0
     },
     {
-      "index": 25,
+      "index": 24,
       "kind": "rank_sell",
       "chapter": "净卖出前十",
       "title": "净卖出前十",
@@ -2284,7 +1658,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_01.mp3",
-      "voiceStart": 28249,
+      "voiceStart": 19251,
       "audioFrames": 712,
       "durationFrames": 712,
       "cues": [
@@ -2341,7 +1715,7 @@
       "localIndex": 1
     },
     {
-      "index": 26,
+      "index": 25,
       "kind": "org_buy",
       "chapter": "机构净买入",
       "title": "机构净买入",
@@ -2353,7 +1727,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_02.mp3",
-      "voiceStart": 29009,
+      "voiceStart": 20011,
       "audioFrames": 749,
       "durationFrames": 749,
       "cues": [
@@ -2410,21 +1784,21 @@
       "localIndex": 2
     },
     {
-      "index": 27,
+      "index": 26,
       "kind": "org_sell",
       "chapter": "机构净卖出",
       "title": "机构净卖出",
       "part": "",
-      "narration": "机构净卖出方面，视涯科技（2.78亿元）、东方海洋（1.41亿元）、粤宏远A（1.07亿元）、荣联科技（9751.28万元）、天圣制药（8100.84万元）占据前列。视涯科技以2.78亿元居首。高位与风险标的遭机构集中减码。",
+      "narration": "机构净卖出方面，东方海洋（2.49亿元）、华胜天成（2.42亿元）、九安医疗（2.02亿元）、海能达（1.83亿元）、视涯科技（1.66亿元）位列前五。东方海洋以2.49亿元居首。稀土永磁及固态电池板块在盘前获得催化，但当日机构资金对高位与风险标的进行集中减持。",
       "view": "org",
       "focus": {
         "mode": "sell"
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_03.mp3",
-      "voiceStart": 29806,
-      "audioFrames": 682,
-      "durationFrames": 682,
+      "voiceStart": 20808,
+      "audioFrames": 811,
+      "durationFrames": 811,
       "cues": [
         {
           "text": "机构净卖出方面",
@@ -2433,53 +1807,59 @@
           "endFrame": 52
         },
         {
-          "text": "视涯科技（2.78亿元）",
-          "raw": "视涯科技（2.78亿元）、",
+          "text": "东方海洋（2.49亿元）",
+          "raw": "东方海洋（2.49亿元）、",
           "startFrame": 52,
-          "endFrame": 126
+          "endFrame": 125
         },
         {
-          "text": "东方海洋（1.41亿元）",
-          "raw": "东方海洋（1.41亿元）、",
-          "startFrame": 126,
+          "text": "华胜天成（2.42亿元）",
+          "raw": "华胜天成（2.42亿元）、",
+          "startFrame": 125,
           "endFrame": 199
         },
         {
-          "text": "粤宏远A（1.07亿元）",
-          "raw": "粤宏远A（1.07亿元）、",
+          "text": "九安医疗（2.02亿元）",
+          "raw": "九安医疗（2.02亿元）、",
           "startFrame": 199,
-          "endFrame": 273
+          "endFrame": 272
         },
         {
-          "text": "荣联科技（9751.28万元）",
-          "raw": "荣联科技（9751.28万元）、",
-          "startFrame": 273,
-          "endFrame": 368
+          "text": "海能达（1.83亿元）",
+          "raw": "海能达（1.83亿元）、",
+          "startFrame": 272,
+          "endFrame": 339
         },
         {
-          "text": "天圣制药（8100.84万元）占据前列",
-          "raw": "天圣制药（8100.84万元）占据前列。",
-          "startFrame": 368,
-          "endFrame": 491
+          "text": "视涯科技（1.66亿元）位列前五",
+          "raw": "视涯科技（1.66亿元）位列前五。",
+          "startFrame": 339,
+          "endFrame": 441
         },
         {
-          "text": "视涯科技以2.78亿元居首",
-          "raw": "视涯科技以2.78亿元居首。",
-          "startFrame": 491,
-          "endFrame": 580
+          "text": "东方海洋以2.49亿元居首",
+          "raw": "东方海洋以2.49亿元居首。",
+          "startFrame": 441,
+          "endFrame": 530
         },
         {
-          "text": "高位与风险标的遭机构集中减码",
-          "raw": "高位与风险标的遭机构集中减码。",
-          "startFrame": 580,
-          "endFrame": 682
+          "text": "稀土永磁及固态电池板块在盘前获得催化",
+          "raw": "稀土永磁及固态电池板块在盘前获得催化，",
+          "startFrame": 530,
+          "endFrame": 660
+        },
+        {
+          "text": "但当日机构资金对高位与风险标的进行集中减持",
+          "raw": "但当日机构资金对高位与风险标的进行集中减持。",
+          "startFrame": 660,
+          "endFrame": 811
         }
       ],
       "module": "lhbfp",
       "localIndex": 3
     },
     {
-      "index": 28,
+      "index": 27,
       "kind": "seat",
       "chapter": "游资席位与协同共振",
       "title": "游资席位与协同共振",
@@ -2491,7 +1871,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_04.mp3",
-      "voiceStart": 30536,
+      "voiceStart": 21667,
       "audioFrames": 985,
       "durationFrames": 985,
       "cues": [
@@ -2548,385 +1928,493 @@
       "localIndex": 4
     },
     {
-      "index": 29,
+      "index": 28,
       "kind": "trend",
       "chapter": "三日趋势",
       "title": "三日趋势",
       "part": "",
-      "narration": "三日趋势方面，市场情绪从大分化，东方海洋、九阳股份涨停领涨，但部分个股跌停，到题材轮动，模塑科技、云天励飞封板，但九阳股份砸盘跌停，再到避险与主线聚焦，网安强攻，高位热门股大面积杀跌退潮。机构动向方面，大举加码启明星辰、常山北明；大幅清仓视涯科技、东方海洋。主要热点方面，网络安全（启明星辰）、信息技术（常山北明）、高弹性科技。",
+      "narration": "三日趋势方面，市场情绪由大分化转为避险与主线聚焦，东方海洋、九阳股份涨停领涨后出现砸盘跌停，模塑科技、云天励飞封板，高位热门股大面积杀跌退潮。资金结构显示机构动向明显，大举加码启明星辰、常山北明，大幅清仓视涯科技、东方海洋。主要战场集中在网络安全、信息技术及高弹性科技板块，龙头个股表现分化。综合来看，盘面呈现题材轮动加速与高位股出逃并存的格局。",
       "view": "trend",
       "focus": {
         "mode": "trend"
       },
       "audioFile": "seg_05.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_05.mp3",
-      "voiceStart": 31569,
-      "audioFrames": 1094,
-      "durationFrames": 1094,
+      "voiceStart": 22700,
+      "audioFrames": 1150,
+      "durationFrames": 1150,
       "cues": [
         {
-          "text": "三日趋势方面，市场情绪从大分化",
-          "raw": "三日趋势方面，市场情绪从大分化，",
+          "text": "三日趋势方面，市场情绪由大分化转为避险与主线聚焦",
+          "raw": "三日趋势方面，市场情绪由大分化转为避险与主线聚焦，",
           "startFrame": 0,
-          "endFrame": 109
+          "endFrame": 168
         },
         {
-          "text": "东方海洋、九阳股份涨停领涨",
-          "raw": "东方海洋、九阳股份涨停领涨，",
-          "startFrame": 109,
-          "endFrame": 203
+          "text": "东方海洋、九阳股份涨停领涨后出现砸盘跌停",
+          "raw": "东方海洋、九阳股份涨停领涨后出现砸盘跌停，",
+          "startFrame": 168,
+          "endFrame": 308
         },
         {
-          "text": "但部分个股跌停",
-          "raw": "但部分个股跌停，",
-          "startFrame": 203,
-          "endFrame": 257
+          "text": "模塑科技、云天励飞封板",
+          "raw": "模塑科技、云天励飞封板，",
+          "startFrame": 308,
+          "endFrame": 384
         },
         {
-          "text": "到题材轮动，模塑科技",
-          "raw": "到题材轮动，模塑科技、",
-          "startFrame": 257,
-          "endFrame": 329
+          "text": "高位热门股大面积杀跌退潮",
+          "raw": "高位热门股大面积杀跌退潮。",
+          "startFrame": 384,
+          "endFrame": 472
         },
         {
-          "text": "云天励飞封板，但九阳股份砸盘跌停",
-          "raw": "云天励飞封板，但九阳股份砸盘跌停，",
-          "startFrame": 329,
-          "endFrame": 445
+          "text": "资金结构显示机构动向明显",
+          "raw": "资金结构显示机构动向明显，",
+          "startFrame": 472,
+          "endFrame": 560
         },
         {
-          "text": "再到避险与主线聚焦",
-          "raw": "再到避险与主线聚焦，",
-          "startFrame": 445,
-          "endFrame": 515
+          "text": "大举加码启明星辰",
+          "raw": "大举加码启明星辰、",
+          "startFrame": 560,
+          "endFrame": 619
         },
         {
-          "text": "网安强攻，高位热门股大面积杀跌退潮",
-          "raw": "网安强攻，高位热门股大面积杀跌退潮。",
-          "startFrame": 515,
-          "endFrame": 638
+          "text": "常山北明，大幅清仓视涯科技",
+          "raw": "常山北明，大幅清仓视涯科技、",
+          "startFrame": 619,
+          "endFrame": 709
         },
         {
-          "text": "机构动向方面，大举加码启明星辰、常山北明",
-          "raw": "机构动向方面，大举加码启明星辰、常山北明；",
-          "startFrame": 638,
-          "endFrame": 779
+          "text": "东方海洋。主要战场集中在网络安全",
+          "raw": "东方海洋。主要战场集中在网络安全、",
+          "startFrame": 709,
+          "endFrame": 821
         },
         {
-          "text": "大幅清仓视涯科技、东方海洋",
-          "raw": "大幅清仓视涯科技、东方海洋。",
-          "startFrame": 779,
-          "endFrame": 873
+          "text": "信息技术及高弹性科技板块",
+          "raw": "信息技术及高弹性科技板块，",
+          "startFrame": 821,
+          "endFrame": 908
         },
         {
-          "text": "主要热点方面，网络安全（启明星辰）",
-          "raw": "主要热点方面，网络安全（启明星辰）、",
-          "startFrame": 873,
-          "endFrame": 987
+          "text": "龙头个股表现分化",
+          "raw": "龙头个股表现分化。",
+          "startFrame": 908,
+          "endFrame": 968
         },
         {
-          "text": "信息技术（常山北明）",
-          "raw": "信息技术（常山北明）、",
-          "startFrame": 987,
-          "endFrame": 1054
+          "text": "综合来看",
+          "raw": "综合来看，",
+          "startFrame": 968,
+          "endFrame": 998
         },
         {
-          "text": "高弹性科技",
-          "raw": "高弹性科技。",
-          "startFrame": 1054,
-          "endFrame": 1094
+          "text": "盘面呈现题材轮动加速与高位股出逃并存的格局",
+          "raw": "盘面呈现题材轮动加速与高位股出逃并存的格局。",
+          "startFrame": 998,
+          "endFrame": 1150
         }
       ],
       "module": "lhbfp",
       "localIndex": 5
     },
     {
-      "index": 30,
+      "index": 29,
       "kind": "reasons",
       "chapter": "异动原因统计",
       "title": "异动原因统计",
       "part": "",
-      "narration": "异动原因统计方面，当日上榜个股中日跌幅偏离值达7%出现12次，日换手率达20%出现12次，日振幅值达15%出现10次，波动与分歧显著。",
+      "narration": "异动原因统计方面，上榜个股以日跌幅偏离值达7%占比12%居首，日换手率达20%占12%、日振幅值达15%占10%，市场分歧与波动显著。",
       "view": "trend",
       "focus": {
         "mode": "reasons"
       },
       "audioFile": "seg_06.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_06.mp3",
-      "voiceStart": 32711,
-      "audioFrames": 423,
-      "durationFrames": 423,
+      "voiceStart": 23898,
+      "audioFrames": 476,
+      "durationFrames": 476,
       "cues": [
         {
           "text": "异动原因统计方面",
           "raw": "异动原因统计方面，",
           "startFrame": 0,
-          "endFrame": 55
+          "endFrame": 62
         },
         {
-          "text": "当日上榜个股中日跌幅偏离值达7%出现12次",
-          "raw": "当日上榜个股中日跌幅偏离值达7%出现12次，",
-          "startFrame": 55,
-          "endFrame": 197
+          "text": "上榜个股以日跌幅偏离值达7%占比12%居首",
+          "raw": "上榜个股以日跌幅偏离值达7%占比12%居首，",
+          "startFrame": 62,
+          "endFrame": 222
         },
         {
-          "text": "日换手率达20%出现12次",
-          "raw": "日换手率达20%出现12次，",
-          "startFrame": 197,
-          "endFrame": 286
+          "text": "日换手率达20%占12%",
+          "raw": "日换手率达20%占12%、",
+          "startFrame": 222,
+          "endFrame": 314
         },
         {
-          "text": "日振幅值达15%出现10次",
-          "raw": "日振幅值达15%出现10次，",
-          "startFrame": 286,
-          "endFrame": 374
+          "text": "日振幅值达15%占10%",
+          "raw": "日振幅值达15%占10%，",
+          "startFrame": 314,
+          "endFrame": 406
         },
         {
-          "text": "波动与分歧显著",
-          "raw": "波动与分歧显著。",
-          "startFrame": 374,
-          "endFrame": 423
+          "text": "市场分歧与波动显著",
+          "raw": "市场分歧与波动显著。",
+          "startFrame": 406,
+          "endFrame": 476
         }
       ],
       "module": "lhbfp",
       "localIndex": 6
     },
     {
-      "index": 31,
+      "index": 30,
       "kind": "closing",
       "chapter": "收尾",
       "title": "收尾",
       "part": "",
-      "narration": "综合来看，12月25日龙虎榜数据显示，市场情绪处于快速轮动与分化阶段。启明星辰、华宏科技、三川智慧等龙头个股资金流入显著，而东方海洋、九安医疗、海能达、视涯科技等前期强势股出现资金剧烈出逃，高位风险偏好下降。盘前催化方面，招商港口、高股息、大金融及MLF等相关标的当日表现平稳。资金结构上，机构席位在网络安全板块对启明星辰、常山北明、吉大正元维持买入，同时部分标的出现流出；游资在网络安全及高换手题材股中快进快出。主要战场集中在网络安全、自主可控及信息技术领域。",
+      "narration": "综合来看，12月25日龙虎榜数据显示，市场情绪方面，市场整体处于快速轮动与分化阶段。一方面，以启明星辰、华宏科技、三川智慧为代表的龙头个股受到资金追捧，封板或大涨上榜；另一方面，前期强势股如东方海洋、九安医疗、海能达、视涯科技等遭遇资金出逃，个股分歧加剧，市场高位风险偏好下降。资金结构方面，机构席位在科技与网安板块（如启明星辰、常山北明、吉大正元）维持较强的买入意愿，同时在部分深度调整的标的上出现流出；游资席位表现活跃，围绕网络安全、高换手题材股及顺风品种快进快出，协同作战特征显著。主要战场方面，资金主要集中在网络安全、自主可控、信息技术以及部分高换手次新与精选题材股中。资金追捧的龙头包括启明星辰、华宏科技、三川智慧；资金剧烈出逃的包括东方海洋、九安医疗、海能达、视涯科技。盘前催化的稀土永磁与固态电池板块，当日亦在资金流向中体现。",
       "view": "overview",
       "focus": {
         "mode": "cards"
       },
       "audioFile": "seg_07.mp3",
       "audioSrc": "data/20261225/audio/lhbfp_07.mp3",
-      "voiceStart": 33182,
-      "audioFrames": 1511,
-      "durationFrames": 1511,
+      "voiceStart": 24422,
+      "audioFrames": 2389,
+      "durationFrames": 2389,
       "cues": [
         {
           "text": "综合来看，12月25日龙虎榜数据显示",
           "raw": "综合来看，12月25日龙虎榜数据显示，",
           "startFrame": 0,
-          "endFrame": 124
+          "endFrame": 123
         },
         {
-          "text": "市场情绪处于快速轮动与分化阶段",
-          "raw": "市场情绪处于快速轮动与分化阶段。",
-          "startFrame": 124,
-          "endFrame": 231
+          "text": "市场情绪方面，市场整体处于快速轮动与分化阶段",
+          "raw": "市场情绪方面，市场整体处于快速轮动与分化阶段。",
+          "startFrame": 123,
+          "endFrame": 274
         },
         {
-          "text": "启明星辰、华宏科技",
-          "raw": "启明星辰、华宏科技、",
-          "startFrame": 231,
-          "endFrame": 292
+          "text": "一方面，以启明星辰",
+          "raw": "一方面，以启明星辰、",
+          "startFrame": 274,
+          "endFrame": 334
         },
         {
-          "text": "三川智慧等龙头个股资金流入显著",
-          "raw": "三川智慧等龙头个股资金流入显著，",
-          "startFrame": 292,
-          "endFrame": 399
+          "text": "华宏科技、三川智慧为代表的龙头个股受到资金追捧",
+          "raw": "华宏科技、三川智慧为代表的龙头个股受到资金追捧，",
+          "startFrame": 334,
+          "endFrame": 492
         },
         {
-          "text": "而东方海洋、九安医疗",
-          "raw": "而东方海洋、九安医疗、",
-          "startFrame": 399,
-          "endFrame": 467
+          "text": "封板或大涨上榜",
+          "raw": "封板或大涨上榜；",
+          "startFrame": 492,
+          "endFrame": 543
         },
         {
-          "text": "海能达、视涯科技等前期强势股出现资金剧烈出逃",
-          "raw": "海能达、视涯科技等前期强势股出现资金剧烈出逃，",
-          "startFrame": 467,
-          "endFrame": 619
+          "text": "另一方面，前期强势股如东方海洋",
+          "raw": "另一方面，前期强势股如东方海洋、",
+          "startFrame": 543,
+          "endFrame": 645
         },
         {
-          "text": "高位风险偏好下降",
-          "raw": "高位风险偏好下降。",
-          "startFrame": 619,
-          "endFrame": 677
+          "text": "九安医疗、海能达",
+          "raw": "九安医疗、海能达、",
+          "startFrame": 645,
+          "endFrame": 698
         },
         {
-          "text": "盘前催化方面，招商港口",
-          "raw": "盘前催化方面，招商港口、",
-          "startFrame": 677,
-          "endFrame": 752
+          "text": "视涯科技等遭遇资金出逃",
+          "raw": "视涯科技等遭遇资金出逃，",
+          "startFrame": 698,
+          "endFrame": 777
         },
         {
-          "text": "高股息、大金融及MLF等相关标的当日表现平稳",
-          "raw": "高股息、大金融及MLF等相关标的当日表现平稳。",
-          "startFrame": 752,
-          "endFrame": 904
+          "text": "个股分歧加剧，市场高位风险偏好下降",
+          "raw": "个股分歧加剧，市场高位风险偏好下降。",
+          "startFrame": 777,
+          "endFrame": 893
         },
         {
-          "text": "资金结构上，机构席位在网络安全板块对启明星辰",
-          "raw": "资金结构上，机构席位在网络安全板块对启明星辰、",
-          "startFrame": 904,
-          "endFrame": 1056
+          "text": "资金结构方面，机构席位在科技与网安板块（如启明星辰",
+          "raw": "资金结构方面，机构席位在科技与网安板块（如启明星辰、",
+          "startFrame": 893,
+          "endFrame": 1060
         },
         {
-          "text": "常山北明、吉大正元维持买入",
-          "raw": "常山北明、吉大正元维持买入，",
-          "startFrame": 1056,
-          "endFrame": 1145
+          "text": "常山北明、吉大正元）维持较强的买入意愿",
+          "raw": "常山北明、吉大正元）维持较强的买入意愿，",
+          "startFrame": 1060,
+          "endFrame": 1185
         },
         {
-          "text": "同时部分标的出现流出",
-          "raw": "同时部分标的出现流出；",
-          "startFrame": 1145,
-          "endFrame": 1217
+          "text": "同时在部分深度调整的标的上出现流出",
+          "raw": "同时在部分深度调整的标的上出现流出；",
+          "startFrame": 1185,
+          "endFrame": 1306
         },
         {
-          "text": "游资在网络安全及高换手题材股中快进快出",
-          "raw": "游资在网络安全及高换手题材股中快进快出。",
-          "startFrame": 1217,
-          "endFrame": 1352
+          "text": "游资席位表现活跃",
+          "raw": "游资席位表现活跃，",
+          "startFrame": 1306,
+          "endFrame": 1364
         },
         {
-          "text": "主要战场集中在网络安全、自主可控及信息技术领域",
-          "raw": "主要战场集中在网络安全、自主可控及信息技术领域。",
-          "startFrame": 1352,
-          "endFrame": 1511
+          "text": "围绕网络安全、高换手题材股及顺风品种快进快出",
+          "raw": "围绕网络安全、高换手题材股及顺风品种快进快出，",
+          "startFrame": 1364,
+          "endFrame": 1515
+        },
+        {
+          "text": "协同作战特征显著",
+          "raw": "协同作战特征显著。",
+          "startFrame": 1515,
+          "endFrame": 1573
+        },
+        {
+          "text": "主要战场方面，资金主要集中在网络安全",
+          "raw": "主要战场方面，资金主要集中在网络安全、",
+          "startFrame": 1573,
+          "endFrame": 1696
+        },
+        {
+          "text": "自主可控、信息技术以及部分高换手次新与精选题材股中",
+          "raw": "自主可控、信息技术以及部分高换手次新与精选题材股中。",
+          "startFrame": 1696,
+          "endFrame": 1867
+        },
+        {
+          "text": "资金追捧的龙头包括启明星辰、华宏科技、三川智慧",
+          "raw": "资金追捧的龙头包括启明星辰、华宏科技、三川智慧；",
+          "startFrame": 1867,
+          "endFrame": 2020
+        },
+        {
+          "text": "资金剧烈出逃的包括东方海洋",
+          "raw": "资金剧烈出逃的包括东方海洋、",
+          "startFrame": 2020,
+          "endFrame": 2113
+        },
+        {
+          "text": "九安医疗、海能达",
+          "raw": "九安医疗、海能达、",
+          "startFrame": 2113,
+          "endFrame": 2166
+        },
+        {
+          "text": "视涯科技。盘前催化的稀土永磁与固态电池板块",
+          "raw": "视涯科技。盘前催化的稀土永磁与固态电池板块，",
+          "startFrame": 2166,
+          "endFrame": 2310
+        },
+        {
+          "text": "当日亦在资金流向中体现",
+          "raw": "当日亦在资金流向中体现。",
+          "startFrame": 2310,
+          "endFrame": 2389
         }
       ],
       "module": "lhbfp",
       "localIndex": 7
     },
     {
-      "index": 32,
+      "index": 31,
       "kind": "sentiment",
       "chapter": "市场情绪判断",
       "title": "市场情绪判断",
       "part": "",
-      "narration": "今日市场呈现冰点下杀、恐慌情绪放量发泄的特征。上涨家数771家，涨跌比0.16；涨停家数24家，跌停家数66家，炸板率38%；连板家数7家，成交额1.23万亿。今日市场处于极度冰点的分化出清格局。涨跌比由昨日的1.21骤降至0.16，上涨家数大幅缩减2154家，跌停家数激增至66家，炸板率飙升至38%，反映出市场短线情绪急剧恶化，杀跌恐慌盘集中释放。尽管连板高度小幅抬升至4板（广东鸿图一字涨停），但连板总数微降至7家，说明资金避险情绪浓厚，后排跟风严重匮乏，仅少数头部高标维持抱团态势。市场在1.23万亿成交量下出现放量下沉，短期情绪面进入深度调整期。",
+      "narration": "上证指数开3577.83点，高3600.39点，低3555.59点，收3557.74点，跌25.99点，跌幅0.73%。盘前稀土永磁、固态电池概念出现A级催化。竞价阶段涨停3家，跌停10家。收盘涨停24家，跌停66家，炸板率38%，成交1.23万亿。上涨家数771家，涨跌比0.16，较前一日1.21下降，上涨家数缩减2154家。连板家数7家，高度为4板，广东鸿图一字涨停。市场情绪处于冰点，资金结构呈现避险特征，出逃明显，主要战场集中在头部高标，后排跟风匮乏。支撑位在3555、3520-3530，压力位在3585-3600。龙虎榜显示净买席位为启明星辰、华宏科技，净卖席位为东方海洋、华胜天成。综合来看，市场短线情绪恶化，恐慌盘集中释放，进入深度调整期。",
       "view": "sentiment",
       "focus": {
         "mode": "intro"
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_00.mp3",
-      "voiceStart": 34768,
-      "audioFrames": 1802,
-      "durationFrames": 1802,
+      "voiceStart": 26886,
+      "audioFrames": 2338,
+      "durationFrames": 2338,
       "cues": [
         {
-          "text": "今日市场呈现冰点下杀、恐慌情绪放量发泄的特征",
-          "raw": "今日市场呈现冰点下杀、恐慌情绪放量发泄的特征。",
+          "text": "上证指数开3577.83点",
+          "raw": "上证指数开3577.83点，",
           "startFrame": 0,
-          "endFrame": 151
+          "endFrame": 99
         },
         {
-          "text": "上涨家数771家，涨跌比0.16",
-          "raw": "上涨家数771家，涨跌比0.16；",
-          "startFrame": 151,
-          "endFrame": 256
+          "text": "高3600.39点",
+          "raw": "高3600.39点，",
+          "startFrame": 99,
+          "endFrame": 167
         },
         {
-          "text": "涨停家数24家，跌停家数66家，炸板率38%",
-          "raw": "涨停家数24家，跌停家数66家，炸板率38%；",
-          "startFrame": 256,
-          "endFrame": 403
+          "text": "低3555.59点",
+          "raw": "低3555.59点，",
+          "startFrame": 167,
+          "endFrame": 235
         },
         {
-          "text": "连板家数7家，成交额1.23万亿",
-          "raw": "连板家数7家，成交额1.23万亿。",
-          "startFrame": 403,
-          "endFrame": 508
+          "text": "收3557.74点",
+          "raw": "收3557.74点，",
+          "startFrame": 235,
+          "endFrame": 303
         },
         {
-          "text": "今日市场处于极度冰点的分化出清格局",
-          "raw": "今日市场处于极度冰点的分化出清格局。",
-          "startFrame": 508,
-          "endFrame": 629
+          "text": "跌25.99点",
+          "raw": "跌25.99点，",
+          "startFrame": 303,
+          "endFrame": 356
         },
         {
-          "text": "涨跌比由昨日的1.21骤降至0.16",
-          "raw": "涨跌比由昨日的1.21骤降至0.16，",
-          "startFrame": 629,
-          "endFrame": 748
+          "text": "跌幅0.73%",
+          "raw": "跌幅0.73%。",
+          "startFrame": 356,
+          "endFrame": 408
         },
         {
-          "text": "上涨家数大幅缩减2154家",
-          "raw": "上涨家数大幅缩减2154家，",
-          "startFrame": 748,
-          "endFrame": 841
+          "text": "盘前稀土永磁、固态电池概念出现A级催化",
+          "raw": "盘前稀土永磁、固态电池概念出现A级催化。",
+          "startFrame": 408,
+          "endFrame": 554
         },
         {
-          "text": "跌停家数激增至66家",
-          "raw": "跌停家数激增至66家，",
-          "startFrame": 841,
-          "endFrame": 913
+          "text": "竞价阶段涨停3家，跌停10家",
+          "raw": "竞价阶段涨停3家，跌停10家。",
+          "startFrame": 554,
+          "endFrame": 661
         },
         {
-          "text": "炸板率飙升至38%",
-          "raw": "炸板率飙升至38%，",
-          "startFrame": 913,
-          "endFrame": 978
+          "text": "收盘涨停24家",
+          "raw": "收盘涨停24家，",
+          "startFrame": 661,
+          "endFrame": 719
         },
         {
-          "text": "反映出市场短线情绪急剧恶化",
-          "raw": "反映出市场短线情绪急剧恶化，",
-          "startFrame": 978,
-          "endFrame": 1071
+          "text": "跌停66家，炸板率38%",
+          "raw": "跌停66家，炸板率38%，",
+          "startFrame": 719,
+          "endFrame": 810
         },
         {
-          "text": "杀跌恐慌盘集中释放",
-          "raw": "杀跌恐慌盘集中释放。",
-          "startFrame": 1071,
-          "endFrame": 1136
+          "text": "成交1.23万亿",
+          "raw": "成交1.23万亿。",
+          "startFrame": 810,
+          "endFrame": 870
         },
         {
-          "text": "尽管连板高度小幅抬升至4板（广东鸿图一字涨停）",
-          "raw": "尽管连板高度小幅抬升至4板（广东鸿图一字涨停），",
-          "startFrame": 1136,
-          "endFrame": 1290
+          "text": "上涨家数771家",
+          "raw": "上涨家数771家，",
+          "startFrame": 870,
+          "endFrame": 936
         },
         {
-          "text": "但连板总数微降至7家",
-          "raw": "但连板总数微降至7家，",
-          "startFrame": 1290,
-          "endFrame": 1362
+          "text": "涨跌比0.16",
+          "raw": "涨跌比0.16，",
+          "startFrame": 936,
+          "endFrame": 988
         },
         {
-          "text": "说明资金避险情绪浓厚",
-          "raw": "说明资金避险情绪浓厚，",
-          "startFrame": 1362,
-          "endFrame": 1434
+          "text": "较前一日1.21下降",
+          "raw": "较前一日1.21下降，",
+          "startFrame": 988,
+          "endFrame": 1064
         },
         {
-          "text": "后排跟风严重匮乏",
-          "raw": "后排跟风严重匮乏，",
-          "startFrame": 1434,
-          "endFrame": 1492
+          "text": "上涨家数缩减2154家",
+          "raw": "上涨家数缩减2154家。",
+          "startFrame": 1064,
+          "endFrame": 1153
         },
         {
-          "text": "仅少数头部高标维持抱团态势",
-          "raw": "仅少数头部高标维持抱团态势。",
-          "startFrame": 1492,
-          "endFrame": 1586
+          "text": "连板家数7家，高度为4板，广东鸿图一字涨停",
+          "raw": "连板家数7家，高度为4板，广东鸿图一字涨停。",
+          "startFrame": 1153,
+          "endFrame": 1309
         },
         {
-          "text": "市场在1.23万亿成交量下出现放量下沉",
-          "raw": "市场在1.23万亿成交量下出现放量下沉，",
-          "startFrame": 1586,
-          "endFrame": 1716
+          "text": "市场情绪处于冰点",
+          "raw": "市场情绪处于冰点，",
+          "startFrame": 1309,
+          "endFrame": 1375
         },
         {
-          "text": "短期情绪面进入深度调整期",
-          "raw": "短期情绪面进入深度调整期。",
-          "startFrame": 1716,
-          "endFrame": 1802
+          "text": "资金结构呈现避险特征",
+          "raw": "资金结构呈现避险特征，",
+          "startFrame": 1375,
+          "endFrame": 1455
+        },
+        {
+          "text": "出逃明显，主要战场集中在头部高标",
+          "raw": "出逃明显，主要战场集中在头部高标，",
+          "startFrame": 1455,
+          "endFrame": 1578
+        },
+        {
+          "text": "后排跟风匮乏。支撑位在3555",
+          "raw": "后排跟风匮乏。支撑位在3555、",
+          "startFrame": 1578,
+          "endFrame": 1693
+        },
+        {
+          "text": "3520-3530",
+          "raw": "3520-3530，",
+          "startFrame": 1693,
+          "endFrame": 1766
+        },
+        {
+          "text": "压力位在3585-3600",
+          "raw": "压力位在3585-3600。",
+          "startFrame": 1766,
+          "endFrame": 1871
+        },
+        {
+          "text": "龙虎榜显示净买席位为启明星辰",
+          "raw": "龙虎榜显示净买席位为启明星辰、",
+          "startFrame": 1871,
+          "endFrame": 1983
+        },
+        {
+          "text": "华宏科技，净卖席位为东方海洋",
+          "raw": "华宏科技，净卖席位为东方海洋、",
+          "startFrame": 1983,
+          "endFrame": 2090
+        },
+        {
+          "text": "华胜天成。综合来看",
+          "raw": "华胜天成。综合来看，",
+          "startFrame": 2090,
+          "endFrame": 2158
+        },
+        {
+          "text": "市场短线情绪恶化",
+          "raw": "市场短线情绪恶化，",
+          "startFrame": 2158,
+          "endFrame": 2223
+        },
+        {
+          "text": "恐慌盘集中释放",
+          "raw": "恐慌盘集中释放，",
+          "startFrame": 2223,
+          "endFrame": 2281
+        },
+        {
+          "text": "进入深度调整期",
+          "raw": "进入深度调整期。",
+          "startFrame": 2281,
+          "endFrame": 2338
         }
       ],
       "module": "zjzhw",
       "localIndex": 0
     },
     {
-      "index": 33,
+      "index": 32,
       "kind": "intraday",
       "chapter": "上证指数分时",
       "title": "上证指数分时",
@@ -2938,7 +2426,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_01.mp3",
-      "voiceStart": 36618,
+      "voiceStart": 29272,
       "audioFrames": 874,
       "durationFrames": 874,
       "cues": [
@@ -3007,7 +2495,7 @@
       "localIndex": 1
     },
     {
-      "index": 34,
+      "index": 33,
       "kind": "kline",
       "chapter": "上证指数日K",
       "title": "上证指数日K",
@@ -3019,7 +2507,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_02.mp3",
-      "voiceStart": 37540,
+      "voiceStart": 30194,
       "audioFrames": 820,
       "durationFrames": 820,
       "cues": [
@@ -3082,7 +2570,7 @@
       "localIndex": 2
     },
     {
-      "index": 35,
+      "index": 34,
       "kind": "outlook",
       "chapter": "后市结构与方向",
       "title": "后市结构与方向",
@@ -3094,7 +2582,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_03.mp3",
-      "voiceStart": 38408,
+      "voiceStart": 31062,
       "audioFrames": 1986,
       "durationFrames": 1986,
       "cues": [
@@ -3235,21 +2723,21 @@
       "localIndex": 3
     },
     {
-      "index": 36,
+      "index": 35,
       "kind": "closing",
       "chapter": "收尾",
       "title": "收尾",
       "part": "",
-      "narration": "高位跌停潮持续扩散，当日跌停66家，炸板率38%，高位补跌与退潮风险集中释放；机构筹码派发，视涯科技、东方海洋等高位股遭机构大幅净卖出，筹码派发压力大；量能配合不足，1.23万亿成交额微幅放量杀跌，反弹缺乏量能配合易承压。综合来看，12月25日市场情绪呈现冰点下杀、恐慌情绪放量发泄特征，上证指数收于3557.74点，较前一交易日下跌25.99点（-0.73%），后市结构上，资金聚焦网络安全/自主可控主线，机器人高标抱团；稀土永磁、固态电池低位试盘；高股息/大金融红利避险托底。今天的复盘就到这里。",
+      "narration": "高位跌停潮持续扩散，当日跌停66家，炸板率38%，高位补跌与退潮风险集中释放；机构筹码派发，视涯科技、东方海洋等高位股遭机构大幅净卖出，筹码派发压力大；量能配合不足，1.23万亿成交额微幅放量杀跌，反弹缺乏量能配合易承压。综合来看，12月25日市场情绪呈现冰点下杀、恐慌情绪放量发泄特征，上证指数收于3557.74点，较前一交易日下跌25.99点（-0.73%），后市结构上，资金聚焦网络安全/自主可控主线，机器人高标抱团；稀土永磁、固态电池低位试盘；高股息/大金融红利避险托底。",
       "view": "outlook",
       "focus": {
         "mode": "risks"
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_04.mp3",
-      "voiceStart": 40442,
-      "audioFrames": 1569,
-      "durationFrames": 1569,
+      "voiceStart": 33096,
+      "audioFrames": 1499,
+      "durationFrames": 1499,
       "cues": [
         {
           "text": "高位跌停潮持续扩散",
@@ -3267,91 +2755,85 @@
           "text": "炸板率38%，高位补跌与退潮风险集中释放",
           "raw": "炸板率38%，高位补跌与退潮风险集中释放；",
           "startFrame": 113,
-          "endFrame": 247
+          "endFrame": 246
         },
         {
           "text": "机构筹码派发，视涯科技",
           "raw": "机构筹码派发，视涯科技、",
-          "startFrame": 247,
-          "endFrame": 320
+          "startFrame": 246,
+          "endFrame": 318
         },
         {
           "text": "东方海洋等高位股遭机构大幅净卖出",
           "raw": "东方海洋等高位股遭机构大幅净卖出，",
-          "startFrame": 320,
-          "endFrame": 431
+          "startFrame": 318,
+          "endFrame": 429
         },
         {
           "text": "筹码派发压力大",
           "raw": "筹码派发压力大；",
-          "startFrame": 431,
-          "endFrame": 481
+          "startFrame": 429,
+          "endFrame": 478
         },
         {
           "text": "量能配合不足，1.23万亿成交额微幅放量杀跌",
           "raw": "量能配合不足，1.23万亿成交额微幅放量杀跌，",
-          "startFrame": 481,
-          "endFrame": 623
+          "startFrame": 478,
+          "endFrame": 621
         },
         {
           "text": "反弹缺乏量能配合易承压",
           "raw": "反弹缺乏量能配合易承压。",
-          "startFrame": 623,
-          "endFrame": 701
+          "startFrame": 621,
+          "endFrame": 697
         },
         {
           "text": "综合来看，12月25日市场情绪呈现冰点下杀",
           "raw": "综合来看，12月25日市场情绪呈现冰点下杀、",
-          "startFrame": 701,
-          "endFrame": 841
+          "startFrame": 697,
+          "endFrame": 837
         },
         {
           "text": "恐慌情绪放量发泄特征",
           "raw": "恐慌情绪放量发泄特征，",
-          "startFrame": 841,
-          "endFrame": 911
+          "startFrame": 837,
+          "endFrame": 907
         },
         {
           "text": "上证指数收于3557.74点",
           "raw": "上证指数收于3557.74点，",
-          "startFrame": 911,
-          "endFrame": 1004
+          "startFrame": 907,
+          "endFrame": 1000
         },
         {
           "text": "较前一交易日下跌25.99点（-0.73%）",
           "raw": "较前一交易日下跌25.99点（-0.73%），",
-          "startFrame": 1004,
-          "endFrame": 1138
+          "startFrame": 1000,
+          "endFrame": 1133
         },
         {
           "text": "后市结构上，资金聚焦网络安全/自主可控主线",
           "raw": "后市结构上，资金聚焦网络安全/自主可控主线，",
-          "startFrame": 1138,
-          "endFrame": 1279
+          "startFrame": 1133,
+          "endFrame": 1273
         },
         {
           "text": "机器人高标抱团",
           "raw": "机器人高标抱团；",
-          "startFrame": 1279,
-          "endFrame": 1329
+          "startFrame": 1273,
+          "endFrame": 1323
         },
         {
           "text": "稀土永磁、固态电池低位试盘",
           "raw": "稀土永磁、固态电池低位试盘；",
-          "startFrame": 1329,
-          "endFrame": 1415
+          "startFrame": 1323,
+          "endFrame": 1409
         },
         {
           "text": "高股息/大金融红利避险托底",
           "raw": "高股息/大金融红利避险托底。",
-          "startFrame": 1415,
-          "endFrame": 1506
-        },
-        {
-          "text": "今天的复盘就到这里",
-          "raw": "今天的复盘就到这里。",
-          "startFrame": 1506,
-          "endFrame": 1569
+          "startFrame": 1409,
+          "endFrame": 1499
         }
       ],
       "module": "zjzhw",
@@ -3362,311 +2844,301 @@
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 2540,
-      "scrollStart": 2564,
-      "scrollEnd": 2612,
-      "settleEnd": 2618,
-      "nextStart": 2618,
+      "holdStart": 1822,
+      "scrollStart": 1846,
+      "scrollEnd": 1894,
+      "settleEnd": 1900,
+      "nextStart": 1900,
       "module": "pqjy"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 3006,
-      "scrollStart": 3030,
-      "scrollEnd": 3078,
-      "settleEnd": 3084,
-      "nextStart": 3084,
+      "holdStart": 2403,
+      "scrollStart": 2427,
+      "scrollEnd": 2475,
+      "settleEnd": 2481,
+      "nextStart": 2481,
       "module": "pqjy"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 4257,
-      "scrollStart": 4281,
-      "scrollEnd": 4329,
-      "settleEnd": 4335,
-      "nextStart": 4335,
+      "holdStart": 2957,
+      "scrollStart": 2981,
+      "scrollEnd": 3029,
+      "settleEnd": 3035,
+      "nextStart": 3035,
       "module": "pqjy"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 4911,
-      "scrollStart": 4935,
-      "scrollEnd": 4983,
-      "settleEnd": 4989,
-      "nextStart": 4989,
+      "holdStart": 3453,
+      "scrollStart": 3477,
+      "scrollEnd": 3525,
+      "settleEnd": 3531,
+      "nextStart": 3531,
       "module": "pqjy"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 5956,
-      "scrollStart": 5980,
-      "scrollEnd": 6028,
-      "settleEnd": 6034,
-      "nextStart": 6034,
+      "holdStart": 3935,
+      "scrollStart": 3959,
+      "scrollEnd": 4007,
+      "settleEnd": 4013,
+      "nextStart": 4013,
       "module": "pqjy"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 8441,
-      "scrollStart": 8465,
-      "scrollEnd": 8513,
-      "settleEnd": 8519,
-      "nextStart": 8519,
+      "holdStart": 4965,
+      "scrollStart": 4989,
+      "scrollEnd": 5037,
+      "settleEnd": 5043,
+      "nextStart": 5043,
       "module": "jhjj"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 9184,
-      "scrollStart": 9208,
-      "scrollEnd": 9256,
-      "settleEnd": 9262,
-      "nextStart": 9262,
+      "holdStart": 5473,
+      "scrollStart": 5497,
+      "scrollEnd": 5545,
+      "settleEnd": 5551,
+      "nextStart": 5551,
       "module": "jhjj"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 9952,
-      "scrollStart": 9976,
-      "scrollEnd": 10024,
-      "settleEnd": 10030,
-      "nextStart": 10030,
+      "holdStart": 5953,
+      "scrollStart": 5977,
+      "scrollEnd": 6025,
+      "settleEnd": 6031,
+      "nextStart": 6031,
       "module": "jhjj"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 12463,
-      "scrollStart": 12487,
-      "scrollEnd": 12535,
-      "settleEnd": 12541,
-      "nextStart": 12541,
+      "holdStart": 6647,
+      "scrollStart": 6671,
+      "scrollEnd": 6719,
+      "settleEnd": 6725,
+      "nextStart": 6725,
       "module": "jhjj"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 13145,
-      "scrollStart": 13169,
-      "scrollEnd": 13217,
-      "settleEnd": 13223,
-      "nextStart": 13223,
+      "holdStart": 7286,
+      "scrollStart": 7310,
+      "scrollEnd": 7358,
+      "settleEnd": 7364,
+      "nextStart": 7364,
       "module": "jhjj"
     },
     {
       "fromIndex": 5,
       "toIndex": 6,
-      "holdStart": 14028,
-      "scrollStart": 14052,
-      "scrollEnd": 14100,
-      "settleEnd": 14106,
-      "nextStart": 14106,
+      "holdStart": 7924,
+      "scrollStart": 7948,
+      "scrollEnd": 7996,
+      "settleEnd": 8002,
+      "nextStart": 8002,
       "module": "jhjj"
     },
     {
       "fromIndex": 6,
       "toIndex": 7,
-      "holdStart": 15078,
-      "scrollStart": 15102,
-      "scrollEnd": 15150,
-      "settleEnd": 15156,
-      "nextStart": 15156,
-      "module": "jhjj"
-    },
-    {
-      "fromIndex": 7,
-      "toIndex": 8,
-      "holdStart": 16073,
-      "scrollStart": 16097,
-      "scrollEnd": 16145,
-      "settleEnd": 16151,
-      "nextStart": 16151,
+      "holdStart": 8650,
+      "scrollStart": 8674,
+      "scrollEnd": 8722,
+      "settleEnd": 8728,
+      "nextStart": 8728,
       "module": "jhjj"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 19560,
-      "scrollStart": 19584,
-      "scrollEnd": 19602,
-      "settleEnd": 19608,
-      "nextStart": 19608,
+      "holdStart": 10562,
+      "scrollStart": 10586,
+      "scrollEnd": 10604,
+      "settleEnd": 10610,
+      "nextStart": 10610,
       "module": "pmfp"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 20434,
-      "scrollStart": 20458,
-      "scrollEnd": 20476,
-      "settleEnd": 20482,
-      "nextStart": 20482,
+      "holdStart": 11436,
+      "scrollStart": 11460,
+      "scrollEnd": 11478,
+      "settleEnd": 11484,
+      "nextStart": 11484,
       "module": "pmfp"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 21527,
-      "scrollStart": 21551,
-      "scrollEnd": 21569,
-      "settleEnd": 21575,
-      "nextStart": 21575,
+      "holdStart": 12529,
+      "scrollStart": 12553,
+      "scrollEnd": 12571,
+      "settleEnd": 12577,
+      "nextStart": 12577,
       "module": "pmfp"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 24317,
-      "scrollStart": 24341,
-      "scrollEnd": 24359,
-      "settleEnd": 24365,
-      "nextStart": 24365,
+      "holdStart": 15319,
+      "scrollStart": 15343,
+      "scrollEnd": 15361,
+      "settleEnd": 15367,
+      "nextStart": 15367,
       "module": "pmfp"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 25025,
-      "scrollStart": 25049,
-      "scrollEnd": 25067,
-      "settleEnd": 25073,
-      "nextStart": 25073,
+      "holdStart": 16027,
+      "scrollStart": 16051,
+      "scrollEnd": 16069,
+      "settleEnd": 16075,
+      "nextStart": 16075,
       "module": "pmfp"
     },
     {
       "fromIndex": 5,
       "toIndex": 6,
-      "holdStart": 25964,
-      "scrollStart": 25988,
-      "scrollEnd": 26006,
-      "settleEnd": 26012,
-      "nextStart": 26012,
+      "holdStart": 16966,
+      "scrollStart": 16990,
+      "scrollEnd": 17008,
+      "settleEnd": 17014,
+      "nextStart": 17014,
       "module": "pmfp"
     },
     {
       "fromIndex": 6,
       "toIndex": 7,
-      "holdStart": 26774,
-      "scrollStart": 26798,
-      "scrollEnd": 26816,
-      "settleEnd": 26822,
-      "nextStart": 26822,
+      "holdStart": 17776,
+      "scrollStart": 17800,
+      "scrollEnd": 17818,
+      "settleEnd": 17824,
+      "nextStart": 17824,
       "module": "pmfp"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 28201,
-      "scrollStart": 28225,
-      "scrollEnd": 28243,
-      "settleEnd": 28249,
-      "nextStart": 28249,
+      "holdStart": 19203,
+      "scrollStart": 19227,
+      "scrollEnd": 19245,
+      "settleEnd": 19251,
+      "nextStart": 19251,
       "module": "lhbfp"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 28961,
-      "scrollStart": 28985,
-      "scrollEnd": 29003,
-      "settleEnd": 29009,
-      "nextStart": 29009,
+      "holdStart": 19963,
+      "scrollStart": 19987,
+      "scrollEnd": 20005,
+      "settleEnd": 20011,
+      "nextStart": 20011,
       "module": "lhbfp"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 29758,
-      "scrollStart": 29782,
-      "scrollEnd": 29800,
-      "settleEnd": 29806,
-      "nextStart": 29806,
+      "holdStart": 20760,
+      "scrollStart": 20784,
+      "scrollEnd": 20802,
+      "settleEnd": 20808,
+      "nextStart": 20808,
       "module": "lhbfp"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 30488,
-      "scrollStart": 30512,
-      "scrollEnd": 30530,
-      "settleEnd": 30536,
-      "nextStart": 30536,
+      "holdStart": 21619,
+      "scrollStart": 21643,
+      "scrollEnd": 21661,
+      "settleEnd": 21667,
+      "nextStart": 21667,
       "module": "lhbfp"
     },
     {
       "fromIndex": 4,
       "toIndex": 5,
-      "holdStart": 31521,
-      "scrollStart": 31545,
-      "scrollEnd": 31563,
-      "settleEnd": 31569,
-      "nextStart": 31569,
+      "holdStart": 22652,
+      "scrollStart": 22676,
+      "scrollEnd": 22694,
+      "settleEnd": 22700,
+      "nextStart": 22700,
       "module": "lhbfp"
     },
     {
       "fromIndex": 5,
       "toIndex": 6,
-      "holdStart": 32663,
-      "scrollStart": 32687,
-      "scrollEnd": 32705,
-      "settleEnd": 32711,
-      "nextStart": 32711,
+      "holdStart": 23850,
+      "scrollStart": 23874,
+      "scrollEnd": 23892,
+      "settleEnd": 23898,
+      "nextStart": 23898,
       "module": "lhbfp"
     },
     {
       "fromIndex": 6,
       "toIndex": 7,
-      "holdStart": 33134,
-      "scrollStart": 33158,
-      "scrollEnd": 33176,
-      "settleEnd": 33182,
-      "nextStart": 33182,
+      "holdStart": 24374,
+      "scrollStart": 24398,
+      "scrollEnd": 24416,
+      "settleEnd": 24422,
+      "nextStart": 24422,
       "module": "lhbfp"
     },
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 36570,
-      "scrollStart": 36594,
-      "scrollEnd": 36612,
-      "settleEnd": 36618,
-      "nextStart": 36618,
+      "holdStart": 29224,
+      "scrollStart": 29248,
+      "scrollEnd": 29266,
+      "settleEnd": 29272,
+      "nextStart": 29272,
       "module": "zjzhw"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 37492,
-      "scrollStart": 37516,
-      "scrollEnd": 37534,
-      "settleEnd": 37540,
-      "nextStart": 37540,
+      "holdStart": 30146,
+      "scrollStart": 30170,
+      "scrollEnd": 30188,
+      "settleEnd": 30194,
+      "nextStart": 30194,
       "module": "zjzhw"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 38360,
-      "scrollStart": 38384,
-      "scrollEnd": 38402,
-      "settleEnd": 38408,
-      "nextStart": 38408,
+      "holdStart": 31014,
+      "scrollStart": 31038,
+      "scrollEnd": 31056,
+      "settleEnd": 31062,
+      "nextStart": 31062,
       "module": "zjzhw"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 40394,
-      "scrollStart": 40418,
-      "scrollEnd": 40436,
-      "settleEnd": 40442,
-      "nextStart": 40442,
+      "holdStart": 33048,
+      "scrollStart": 33072,
+      "scrollEnd": 33090,
+      "settleEnd": 33096,
+      "nextStart": 33096,
       "module": "zjzhw"
     }
   ],
@@ -3674,32 +3146,32 @@
     "pqjy": {
       "docHtml": "<div class='panqian-content'>\n<br data-line=\"1\">\n<br data-line=\"2\">\n<p data-line=\"3\" style='margin: 4px 0;'>12月25日 A股盘前纪要</p>\n<br data-line=\"4\">\n<p data-line=\"5\" style='margin: 4px 0;'>## 一、大势与宏观</p>\n<br data-line=\"6\">\n<p data-line=\"7\" style='margin: 4px 0;'>上一交易日（12月24日），上证指数收报3583.72点，涨0.14%；深证成指收报10478.06点，涨0.39%；创业板指收报2238.04点，涨0.48%。沪深两市合计成交约1.20万亿元，较前日缩量约1100亿元。盘面涨停62家、跌停14家，涨跌比1.21，炸板率26%，市场处于冰点后的缩量修复阶段，连板高度压缩至3板。</p>\n<br data-line=\"8\">\n<p data-line=\"9\" style='margin: 4px 0;'>央行于12月25日以固定数量、利率招标方式开展2000亿元1年期MLF操作，为银行体系提供流动性支撑；央行行长潘功胜与证监会主席吴清同日会谈，就支持资本市场两项工具、优化中央汇金类\"平准基金\"功能、完善稳市机制等深入交流。</p>\n<br data-line=\"10\">\n<p data-line=\"11\" style='margin: 4px 0;'>**宏观判断：** 指数在3568—3600区间缩量筑底，MLF操作与监管层稳市表态构成短期流动性与情绪底支撑。主线方向仍集中在芯片/算力与<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"300024\" data-stock-name=\"机器人\">机器人</span><span class=\"stock-csv-triangle\" data-stock-name=\"机器人\">▼</span></span>两大科技赛道，大消费与医药为轮动辅线。</p>\n<br data-line=\"12\">\n<p data-line=\"13\" style='margin: 4px 0;'>**思路：** 观察3600点整数关口的量能配合情况；若成交回升至1.3万亿以上，关注芯片/算力方向能否接力突破；若缩量延续，留意大消费、医药等低位轮动品种的修复节奏。</p>\n<br data-line=\"14\">\n<p data-line=\"15\" style='margin: 4px 0;'>## 二、重大产业与政策</p>\n<br data-line=\"16\">\n<p data-line=\"17\" style='margin: 4px 0;'>**1. 芯片/算力——特朗普称台积电在美投资额将达4500亿美元**</p>\n<br data-line=\"18\">\n<p data-line=\"19\" style='margin: 4px 0;'>特朗普公开表示台积电在美国得州的投资将攀升至4000亿至4500亿美元，远超台积电此前官宣的226亿美元规划，并警告18个月内无法建完工厂的厂商将面临高额关税。该表态大幅推升全球半导体制造产能预期，对设备、材料、封装测试等上游环节形成增量需求。</p>\n<br data-line=\"20\">\n<p data-line=\"21\" style='margin: 4px 0;'>**影响指数：重大利好 | 影响范围：特定板块（芯片/算力/半导体设备）**</p>\n<br data-line=\"22\">\n<p data-line=\"23\" style='margin: 4px 0;'>| 股票名称 | 近期表现 | 关注逻辑 |</p>\n<p data-line=\"24\" style='margin: 4px 0;'>|---|---|---|</p>\n<p data-line=\"25\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"603221\" data-stock-name=\"爱丽家居\">爱丽家居</span><span class=\"stock-csv-triangle\" data-stock-name=\"爱丽家居\">▼</span></span># | 2天2板（12/24） | 芯片收购欧康诺（存储芯片测试） |</p>\n<p data-line=\"26\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"000628\" data-stock-name=\"高新发展\">高新发展</span><span class=\"stock-csv-triangle\" data-stock-name=\"高新发展\">▼</span></span> | 1天1板（12/24） | 芯片功率半导体算力，此前华鲲振宇收购、华为 |</p>\n<p data-line=\"27\" style='margin: 4px 0;'>| 百傲化学 | 2天2板（12/21） | 芯片增资芯慧联光刻机（键合设备） |</p>\n<p data-line=\"28\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"003043\" data-stock-name=\"华亚智能\">华亚智能</span><span class=\"stock-csv-triangle\" data-stock-name=\"华亚智能\">▼</span></span> | 1天1板（12/23） | 芯片半导体设备精密结构件、光刻机 |</p>\n<p data-line=\"29\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002584\" data-stock-name=\"西陇科学\">西陇科学</span><span class=\"stock-csv-triangle\" data-stock-name=\"西陇科学\">▼</span></span> | 1天1板（12/23） | 芯片光刻胶配套试剂+英特尔合作 |</p>\n<br data-line=\"30\">\n<p data-line=\"31\" style='margin: 4px 0;'>⚠️ 风险提示：注意板块内分化，高标个股短线拥挤度偏高。</p>\n<br data-line=\"32\">\n<p data-line=\"33\" style='margin: 4px 0;'>**2. 宏观流动性——央行开展2000亿元MLF操作**</p>\n<br data-line=\"34\">\n<p data-line=\"35\" style='margin: 4px 0;'>中国人民银行12月25日以固定数量、利率招标、多重价位中标方式开展2000亿元1年期MLF操作，旨在保持银行体系流动性充裕。叠加潘功胜与吴清会谈中提及\"提供充足流动性保障、完善稳市机制\"，短期资金面边际宽松信号明确。</p>\n<br data-line=\"36\">\n<p data-line=\"37\" style='margin: 4px 0;'>**影响指数：一般利好 | 影响范围：大盘整体**</p>\n<br data-line=\"38\">\n<p data-line=\"39\" style='margin: 4px 0;'>板块影响：利好大盘整体情绪修复，尤其对大金融（银行、保险、券商）及高股息板块形成资金面支撑；同时降低市场利率中枢，利好成长股估值。</p>\n<br data-line=\"40\">\n<p data-line=\"41\" style='margin: 4px 0;'>**3. 能源/交通——国内汽柴油价格每吨下调超270元**</p>\n<br data-line=\"42\">\n<p data-line=\"43\" style='margin: 4px 0;'>国家发改委通知，自12月24日24时起，国内汽、柴油价格每吨分别下调275元和270元，全国平均92号汽油每升下调0.22元，加满50升油箱少花约11元。</p>\n<br data-line=\"44\">\n<p data-line=\"45\" style='margin: 4px 0;'>**影响指数：一般利好 | 影响范围：特定板块（交通运输/大消费）**</p>\n<br data-line=\"46\">\n<p data-line=\"47\" style='margin: 4px 0;'>板块影响：降低物流、航空、公路运输等行业的用油成本，利好交通运输板块；同时降低居民出行与消费成本，边际提振汽车、出行、旅游等大消费方向。</p>\n<br data-line=\"48\">\n<p data-line=\"49\" style='margin: 4px 0;'>**4. 大消费——商务部谈消费品以旧换新政策成果**</p>\n<br data-line=\"50\">\n<p data-line=\"51\" style='margin: 4px 0;'>商务部表示今年消费品以旧换新政策带动相关商品销售超2.4万亿元，惠及3亿人次，明年将会同相关部门进一步优化实施机制，更好发挥政策效能。</p>\n<br data-line=\"52\">\n<p data-line=\"53\" style='margin: 4px 0;'>**影响指数：一般利好 | 影响范围：特定板块（大消费/家电/汽车）**</p>\n<br data-line=\"54\">\n<p data-line=\"55\" style='margin: 4px 0;'>| 股票名称 | 近期表现 | 关注逻辑 |</p>\n<p data-line=\"56\" style='margin: 4px 0;'>|---|---|---|</p>\n<p data-line=\"57\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002005\" data-stock-name=\"德豪润达\">德豪润达</span><span class=\"stock-csv-triangle\" data-stock-name=\"德豪润达\">▼</span></span> | 2天2板（12/24） | 公告+大消费小家电+房地产家居 |</p>\n<br data-line=\"58\">\n<p data-line=\"59\" style='margin: 4px 0;'>板块影响：以旧换新政策延续并优化，家电、汽车、3C消费电子为主要受益环节；明年政策加码预期强化板块中期催化。</p>\n<br data-line=\"60\">\n<p data-line=\"61\" style='margin: 4px 0;'>**5. 芯片/半导体——特朗普称将签署芯片出口管制法案，中方坚决反对**</p>\n<br data-line=\"62\">\n<p data-line=\"63\" style='margin: 4px 0;'>特朗普表示将签署大范围芯片出口管制法案。外交部回应敦促美方不得推动法案落地，否则\"必将坚决反制\"；中国贸促会亦表示坚决反对。美财长同日称美中同意将釜山协议延长六个月。该事件属行业共性层面的监管收紧，对全球半导体供应链形成压制。</p>\n<br data-line=\"64\">\n<p data-line=\"65\" style='margin: 4px 0;'>**影响指数：一般利空 | 影响范围：特定板块（芯片/算力）**</p>\n<br data-line=\"66\">\n<p data-line=\"67\" style='margin: 4px 0;'>行业性压力，同业普跌。</p>\n<br data-line=\"68\">\n<p data-line=\"69\" style='margin: 4px 0;'>**承压方（风险敞口）：**</p>\n<br data-line=\"70\">\n<p data-line=\"71\" style='margin: 4px 0;'>| 股票名称 | 近期表现 | 风险敞口 |</p>\n<p data-line=\"72\" style='margin: 4px 0;'>|---|---|---|</p>\n<p data-line=\"73\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002156\" data-stock-name=\"通富微电\">通富微电</span><span class=\"stock-csv-triangle\" data-stock-name=\"通富微电\">▼</span></span> | — | 芯片封测龙头，AMD核心供应商，订单占比对美营收敞口较高 |</p>\n<p data-line=\"74\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"300308\" data-stock-name=\"中际旭创\">中际旭创</span><span class=\"stock-csv-triangle\" data-stock-name=\"中际旭创\">▼</span></span> | — | 光模块/算力核心环节，对海外AI客户集中度较高，替代风险需跟踪 |</p>\n<br data-line=\"75\">\n<p data-line=\"76\" style='margin: 4px 0;'>（承压方与受益方说明：本事件为行业共性监管收紧，同业整体承压，不单独列出受益方表。）</p>\n<br data-line=\"77\">\n<p data-line=\"78\" style='margin: 4px 0;'>**6. 资本市场/监管——潘功胜与吴清举行会谈**</p>\n<br data-line=\"79\">\n<p data-line=\"80\" style='margin: 4px 0;'>央行行长潘功胜与证监会主席吴清就以下事项深入交流：用好支持资本市场两项工具、优化中央汇金公司类\"平准基金\"功能、提供充足流动性保障、完善稳市机制、推动债券市场互联互通。</p>\n<br data-line=\"81\">\n<p data-line=\"82\" style='margin: 4px 0;'>**影响指数：一般利好 | 影响范围：大盘整体**</p>\n<br data-line=\"83\">\n<p data-line=\"84\" style='margin: 4px 0;'>板块影响：释放监管层呵护市场信号，利好券商、保险等金融板块及高股息防御方向；稳市机制完善有助于降低系统性波动。</p>\n<br data-line=\"85\">\n<p data-line=\"86\" style='margin: 4px 0;'>**7. 芯片/半导体（公司事件）——<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"301611\" data-stock-name=\"珂玛科技\">珂玛科技</span><span class=\"stock-csv-triangle\" data-stock-name=\"珂玛科技\">▼</span></span>拟收购沈阳晶润66.69%股权**</p>\n<br data-line=\"87\">\n<p data-line=\"88\" style='margin: 4px 0;'><span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"301611\" data-stock-name=\"珂玛科技\">珂玛科技</span><span class=\"stock-csv-triangle\" data-stock-name=\"珂玛科技\">▼</span></span>拟通过发行股份、可转债及支付现金方式购买沈阳晶润半导体66.69%股权并募集配套资金，股票及可转债于12月25日复牌。标的公司从事半导体材料（先进封装用陶瓷/金属部件）业务，收购完成后公司将拓展至先进封装材料环节。</p>\n<br data-line=\"89\">\n<p data-line=\"90\" style='margin: 4px 0;'>**影响指数：一般利好 | 影响范围：单一个股**</p>\n<br data-line=\"91\">\n<p data-line=\"92\" style='margin: 4px 0;'>板块影响：先进封装材料国产替代逻辑强化，关注封装材料、半导体零部件相关标的的情绪联动。</p>\n<br data-line=\"93\">\n<p data-line=\"94\" style='margin: 4px 0;'>## 三、公司与个股</p>\n<br data-line=\"95\">\n<p data-line=\"96\" style='margin: 4px 0;'>**正面信息**</p>\n<br data-line=\"97\">\n<p data-line=\"98\" style='margin: 4px 0;'>| 公司 | 事件 | 影响 |</p>\n<p data-line=\"99\" style='margin: 4px 0;'>|---|---|---|</p>\n<p data-line=\"100\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002382\" data-stock-name=\"蓝帆医疗\">蓝帆医疗</span><span class=\"stock-csv-triangle\" data-stock-name=\"蓝帆医疗\">▼</span></span> | 青囊启元拟以6亿元受让间接控股股东蓝帆投资52.76%股权，实控人拟变更为王国梁，25日复牌 | 利好 |</p>\n<p data-line=\"101\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"603986\" data-stock-name=\"兆易创新\">兆易创新</span><span class=\"stock-csv-triangle\" data-stock-name=\"兆易创新\">▼</span></span> | 实控人朱一明12月14日至24日累计增持456.48万股，金额约10.11亿元，增持计划实施完毕 | 利好 |</p>\n<p data-line=\"102\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"600606\" data-stock-name=\"绿地控股\">绿地控股</span><span class=\"stock-csv-triangle\" data-stock-name=\"绿地控股\">▼</span></span> | 第一大股东格林兰12月24日增持2500万股（占总股本0.18%），持股比例升至26.06% | 利好 |</p>\n<p data-line=\"103\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002281\" data-stock-name=\"光迅科技\">光迅科技</span><span class=\"stock-csv-triangle\" data-stock-name=\"光迅科技\">▼</span></span> | 国有股份无偿划转完成过户登记，控股股东变更 | 利好 |</p>\n<p data-line=\"104\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"603799\" data-stock-name=\"华友钴业\">华友钴业</span><span class=\"stock-csv-triangle\" data-stock-name=\"华友钴业\">▼</span></span> | 全资子公司拟约3.22亿美元收购Andrada Mining，布局海外锡、锂、钨矿产资源 | 利好 |</p>\n<p data-line=\"105\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"688505\" data-stock-name=\"复旦张江\">复旦张江</span><span class=\"stock-csv-triangle\" data-stock-name=\"复旦张江\">▼</span></span> | 授权BB05抗DLL3抗体偶联项目，获1.2亿元首期款及最高4.1亿元里程碑款 | 利好 |</p>\n<br data-line=\"106\">\n<p data-line=\"107\" style='margin: 4px 0;'>**负面/需关注信息**</p>\n<br data-line=\"108\">\n<p data-line=\"109\" style='margin: 4px 0;'>| 公司 | 事件 | 影响 |</p>\n<p data-line=\"110\" style='margin: 4px 0;'>|---|---|---|</p>\n<p data-line=\"111\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"300972\" data-stock-name=\"万辰集团\">万辰集团</span><span class=\"stock-csv-triangle\" data-stock-name=\"万辰集团\">▼</span></span> | 因信披违规收到行政处罚事先告知书，拟被警告并罚款230万元，同日变更董事长 | 一般利空 |</p>\n<p data-line=\"112\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"688793\" data-stock-name=\"倍轻松\">倍轻松</span><span class=\"stock-csv-triangle\" data-stock-name=\"倍轻松\">▼</span></span> | 部分债务逾期暨股东部分股份被冻结 | 一般利空 |</p>\n<p data-line=\"113\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"600325\" data-stock-name=\"华发股份\">华发股份</span><span class=\"stock-csv-triangle\" data-stock-name=\"华发股份\">▼</span></span> | 控股股东所持部分股份被司法冻结；另将110亿元存量借款转为永续债权 | 一般利空 |</p>\n<p data-line=\"114\" style='margin: 4px 0;'>| <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"600584\" data-stock-name=\"长电科技\">长电科技</span><span class=\"stock-csv-triangle\" data-stock-name=\"长电科技\">▼</span></span> | 子公司长电先进封装一厂房屋顶12月24日傍晚发生火情，已扑灭，无人员伤亡，未波及主要生产区域 | 中性偏空 |</p>\n<br data-line=\"115\">\n<p data-line=\"116\" style='margin: 4px 0;'>## 四、国际市场与商品</p>\n<br data-line=\"117\">\n<p data-line=\"118\" style='margin: 4px 0;'>**1. 原油**</p>\n<br data-line=\"119\">\n<p data-line=\"120\" style='margin: 4px 0;'>WTI原油收跌0.81%，报80.63美元/桶。</p>\n<p data-line=\"121\" style='margin: 4px 0;'>核心驱动：国内汽柴油零售价下调275/270元/吨，叠加OPEC+产量预期偏稳，短期需求端走弱压制油价。</p>\n<p data-line=\"122\" style='margin: 4px 0;'>影响：利好A股交通运输、物流板块成本端；对石油开采、油服板块形成短期压制。</p>\n<br data-line=\"123\">\n<p data-line=\"124\" style='margin: 4px 0;'>**2. 黄金**</p>\n<br data-line=\"125\">\n<p data-line=\"126\" style='margin: 4px 0;'>COMEX黄金收涨0.91%，报3651.5美元/盎司；现货黄金盘中突破3660美元/盎司。</p>\n<p data-line=\"127\" style='margin: 4px 0;'>影响：地缘风险（古巴、伊朗方向）叠加美元走弱支撑金价，A股黄金板块（有色/贵金属）短线情绪偏暖。</p>\n<br data-line=\"128\">\n<p data-line=\"129\" style='margin: 4px 0;'>**3. 美股**</p>\n<br data-line=\"130\">\n<p data-line=\"131\" style='margin: 4px 0;'>道指收涨0.86%，纳指收涨0.63%，标普500收涨0.71%；纳斯达克中国金龙指数涨2.03%。美股因平安夜提前收盘。</p>\n<p data-line=\"132\" style='margin: 4px 0;'>影响：三大指数集体收涨提振全球风险偏好；中国金龙指数大涨利好A股中概映射及港股科技板块情绪。</p>\n<br data-line=\"133\">\n<p data-line=\"134\" style='margin: 4px 0;'>**4. 日韩股市**</p>\n<br data-line=\"135\">\n<p data-line=\"136\" style='margin: 4px 0;'>日经225现价60691.96，涨0.13%（今开60493.36，昨收60615.39）；韩国KOSPI现价5246.43，涨0.44%（今开5293.32，昨收5223.44）。日韩股市小幅高开，风险偏好平稳。</p>\n<br data-line=\"137\">\n<p data-line=\"138\" style='margin: 4px 0;'>## 五、地缘政治风险</p>\n<br data-line=\"139\">\n<p data-line=\"140\" style='margin: 4px 0;'>- 特朗普表示美方正评估是否对古巴采取军事行动，将在未来几周内作出决定；美军此前已在加勒比海举行演习。</p>\n<p data-line=\"141\" style='margin: 4px 0;'>- 以色列召开安全内阁会议，据称正筹划配合美国对伊朗封锁的军事行动；以防长利伯曼拟就前总理内塔尼亚胡离任前下令打击伊朗行为提起刑事诉讼。</p>\n<p data-line=\"142\" style='margin: 4px 0;'>- 俄乌圣诞节临时停火于24日零时生效，俄方记录乌军违规346次，乌方称前线大体平静。</p>\n<br data-line=\"143\">\n<p data-line=\"144\" style='margin: 4px 0;'>**对A股影响：** 古巴与伊朗方向地缘紧张推升油价与黄金避险需求，利好有色/贵金属及油服板块；军工方向（航天、导弹、雷达）受事件催化短线情绪活跃，关注歼-10出口孟加拉国（事件8）对军工外贸链的边际提振。</p>\n<br data-line=\"145\">\n<p data-line=\"146\" style='margin: 4px 0;'>## 六、昨日调整明显方向</p>\n<br data-line=\"147\">\n<p data-line=\"148\" style='margin: 4px 0;'>- **芯片/算力：** <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"605255\" data-stock-name=\"天普股份\">天普股份</span><span class=\"stock-csv-triangle\" data-stock-name=\"天普股份\">▼</span></span>（中昊芯英概念）封跌停；<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"000620\" data-stock-name=\"盈新发展\">盈新发展</span><span class=\"stock-csv-triangle\" data-stock-name=\"盈新发展\">▼</span></span>（存储芯片NAND/DRAM及封测）封跌停；<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"300056\" data-stock-name=\"中创环保\">中创环保</span><span class=\"stock-csv-triangle\" data-stock-name=\"中创环保\">▼</span></span>（算力租赁）封跌停。</p>\n<p data-line=\"149\" style='margin: 4px 0;'>- **房地产：** <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"000926\" data-stock-name=\"福星股份\">福星股份</span><span class=\"stock-csv-triangle\" data-stock-name=\"福星股份\">▼</span></span>（房地产+算力拟拓展新赛道）封跌停；<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"600533\" data-stock-name=\"栖霞建设\">栖霞建设</span><span class=\"stock-csv-triangle\" data-stock-name=\"栖霞建设\">▼</span></span>封跌停；<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002146\" data-stock-name=\"荣盛发展\">荣盛发展</span><span class=\"stock-csv-triangle\" data-stock-name=\"荣盛发展\">▼</span></span>（房地产+商业航天）封跌停。</p>\n<p data-line=\"150\" style='margin: 4px 0;'>- **化工/光伏：** <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002221\" data-stock-name=\"东华能源\">东华能源</span><span class=\"stock-csv-triangle\" data-stock-name=\"东华能源\">▼</span></span>（化工碳纤维）封跌停；<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"603578\" data-stock-name=\"三星新材\">三星新材</span><span class=\"stock-csv-triangle\" data-stock-name=\"三星新材\">▼</span></span>（光伏玻璃、石英砂+商业航天）封跌停。</p>\n<p data-line=\"151\" style='margin: 4px 0;'>- **大消费/造纸/汽车/<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"300024\" data-stock-name=\"机器人\">机器人</span><span class=\"stock-csv-triangle\" data-stock-name=\"机器人\">▼</span></span>：** <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002269\" data-stock-name=\"美邦服饰\">美邦服饰</span><span class=\"stock-csv-triangle\" data-stock-name=\"美邦服饰\">▼</span></span>（大消费IP经济服装）封跌停；<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"600567\" data-stock-name=\"山鹰国际\">山鹰国际</span><span class=\"stock-csv-triangle\" data-stock-name=\"山鹰国际\">▼</span></span>（造纸+资产重组）封跌停；<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"000980\" data-stock-name=\"众泰汽车\">众泰汽车</span><span class=\"stock-csv-triangle\" data-stock-name=\"众泰汽车\">▼</span></span>封跌停；<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002242\" data-stock-name=\"九阳股份\">九阳股份</span><span class=\"stock-csv-triangle\" data-stock-name=\"九阳股份\">▼</span></span>（<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"300024\" data-stock-name=\"机器人\">机器人</span><span class=\"stock-csv-triangle\" data-stock-name=\"机器人\">▼</span></span>+大消费家电）封跌停。</p>\n<p data-line=\"152\" style='margin: 4px 0;'>- **AI教育：** <span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002607\" data-stock-name=\"中公教育\">中公教育</span><span class=\"stock-csv-triangle\" data-stock-name=\"中公教育\">▼</span></span>（人工智能AI教育+教育培训）封跌停。</p>\n<br data-line=\"153\">\n<p data-line=\"154\" style='margin: 4px 0;'>## 七、盘前总结与策略见解</p>\n<br data-line=\"155\">\n<p data-line=\"156\" style='margin: 4px 0;'>| 方向 | 判断 | 核心逻辑 | 风险提示 |</p>\n<p data-line=\"157\" style='margin: 4px 0;'>|---|---|---|---|</p>\n<p data-line=\"158\" style='margin: 4px 0;'>| 芯片/算力 | 偏暖 | 台积电在美投资升至4500亿美元推升设备与材料需求；MLF流动性宽松支撑估值 | 芯片出口管制法案落地风险，同业承压；昨日天普、盈新等芯片股跌停，板块内分化加剧 |</p>\n<p data-line=\"159\" style='margin: 4px 0;'>| 大消费 | 偏暖 | 以旧换新政策明年加码+汽柴油降价降低出行成本；<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"002005\" data-stock-name=\"德豪润达\">德豪润达</span><span class=\"stock-csv-triangle\" data-stock-name=\"德豪润达\">▼</span></span>2板确认板块活跃 | 缩量环境下持续性待验证，关注家电/汽车龙头能否接力 |</p>\n<p data-line=\"160\" style='margin: 4px 0;'>| 医药 | 中性偏暖 | 2026版医保目录新增107种药品（含51个一类创新药），CAR-T纳入目录降低患者负担 | 创新药板块前期涨幅较大，关注估值消化节奏 |</p>\n<p data-line=\"161\" style='margin: 4px 0;'>| 军工 | 中性 | 歼-10CE出口孟加拉国20架（总预算约23亿美元）+明年8次载人航天任务 | 订单交付周期长，短期业绩兑现有限 |</p>\n<p data-line=\"162\" style='margin: 4px 0;'>| 有色/贵金属 | 偏暖 | 金价突破3660美元+地缘避险需求；<span class=\"stock-link-wrapper\"><span class=\"stock-link\" data-code=\"603799\" data-stock-name=\"华友钴业\">华友钴业</span><span class=\"stock-csv-triangle\" data-stock-name=\"华友钴业\">▼</span></span>3.22亿美元海外矿收 | 若地缘缓和金价回落风险 |</p>\n<p data-line=\"163\" style='margin: 4px 0;'>| 房地产 | 偏空 | 昨日福星、栖霞、荣盛等多股跌停；万科中期票据展期未过仅获30日宽限期 | 行业流动性压力持续，关注政策托底信号 |</p>\n<br data-line=\"164\">\n<p data-line=\"165\" style='margin: 4px 0;'>策略见解：当日主线矛盾集中在\"芯片/算力\"方向——台积电投资扩容构成中长期产业利好，但芯片出口管制法案短期压制板块情绪，两者对冲下板块大概率宽幅震荡、内部分化加剧。操作节奏上，芯片/算力方向关注设备与材料环节（受益于产能扩张的确定性需求），回避对美营收敞口过高的封测/光模块标的；大消费（以旧换新+油价下行）与医药（医保目录扩容）作为轮动辅线，宜在缩量企稳确认后逢低观察。仓位上，指数缩量筑底阶段不宜追高，以半仓以内观察为主，待3600点放量突破或MLF落地后资金面确认再行加仓。</p>\n<br data-line=\"166\">\n<p data-line=\"167\" style='margin: 4px 0;'>本纪要由人工智能自动生成，内容基于公开新闻与行情数据整理，可能存在滞后或误差，仅供信息参考，不构成任何投资依据。市场有风险，投资需谨慎。</p>\n<br data-line=\"168\">\n</div>",
       "layout": {
-        "clientHeight": 527,
+        "clientHeight": 524,
         "scrollHeight": 5083,
-        "maxScroll": 4556.0,
+        "maxScroll": 4559.0,
         "anchorTops": {
-          "1": 39.0,
-          "2": 64.19,
+          "1": 40.0,
+          "2": 65.19,
           "3": 90.38,
-          "4": 122.56,
+          "4": 123.56,
           "5": 148.75,
-          "6": 180.94,
+          "6": 181.94,
           "7": 207.13,
-          "8": 264.5,
+          "8": 265.5,
           "9": 290.69,
-          "10": 322.88,
+          "10": 323.88,
           "11": 349.06,
-          "12": 381.25,
+          "12": 382.25,
           "13": 407.44,
-          "14": 439.63,
+          "14": 440.63,
           "15": 465.81,
-          "16": 498.0,
+          "16": 499.0,
           "17": 524.19,
-          "18": 556.38,
+          "18": 557.38,
           "19": 582.56,
-          "20": 639.94,
+          "20": 640.94,
           "21": 666.13,
-          "22": 698.31,
+          "22": 699.31,
           "23": 724.5,
           "24": 753.69,
           "25": 782.88,
@@ -3707,74 +3179,74 @@
           "27": 841.25,
           "28": 870.44,
           "29": 899.63,
-          "30": 931.81,
+          "30": 932.81,
           "31": 958.0,
-          "32": 990.19,
+          "32": 991.19,
           "33": 1016.38,
-          "34": 1048.56,
+          "34": 1049.56,
           "35": 1074.75,
-          "36": 1106.94,
+          "36": 1107.94,
           "37": 1133.13,
-          "38": 1165.31,
+          "38": 1166.31,
           "39": 1191.5,
-          "40": 1223.69,
+          "40": 1224.69,
           "41": 1249.88,
-          "42": 1282.06,
+          "42": 1283.06,
           "43": 1308.25,
-          "44": 1340.44,
+          "44": 1341.44,
           "45": 1366.63,
-          "46": 1398.81,
+          "46": 1399.81,
           "47": 1425.0,
-          "48": 1457.19,
+          "48": 1458.19,
           "49": 1483.38,
-          "50": 1515.56,
+          "50": 1516.56,
           "51": 1541.75,
-          "52": 1573.94,
+          "52": 1574.94,
           "53": 1600.13,
-          "54": 1632.31,
+          "54": 1633.31,
           "55": 1658.5,
           "56": 1687.69,
           "57": 1716.88,
-          "58": 1749.06,
+          "58": 1750.06,
           "59": 1775.25,
-          "60": 1807.44,
+          "60": 1808.44,
           "61": 1833.63,
-          "62": 1865.81,
+          "62": 1866.81,
           "63": 1892.0,
-          "64": 1949.38,
+          "64": 1950.38,
           "65": 1975.56,
-          "66": 2007.75,
+          "66": 2008.75,
           "67": 2033.94,
-          "68": 2066.13,
+          "68": 2067.13,
           "69": 2092.31,
-          "70": 2124.5,
+          "70": 2125.5,
           "71": 2150.69,
           "72": 2179.88,
           "73": 2209.06,
           "74": 2238.25,
-          "75": 2270.44,
+          "75": 2271.44,
           "76": 2296.63,
-          "77": 2328.81,
+          "77": 2329.81,
           "78": 2355.0,
-          "79": 2387.19,
+          "79": 2388.19,
           "80": 2413.38,
-          "81": 2445.56,
+          "81": 2446.56,
           "82": 2471.75,
-          "83": 2503.94,
+          "83": 2504.94,
           "84": 2530.13,
-          "85": 2562.31,
+          "85": 2563.31,
           "86": 2588.5,
-          "87": 2620.69,
+          "87": 2621.69,
           "88": 2646.88,
-          "89": 2704.25,
+          "89": 2705.25,
           "90": 2730.44,
-          "91": 2762.63,
+          "91": 2763.63,
           "92": 2788.81,
-          "93": 2821.0,
+          "93": 2822.0,
           "94": 2847.19,
-          "95": 2879.38,
+          "95": 2880.38,
           "96": 2905.56,
-          "97": 2937.75,
+          "97": 2938.75,
           "98": 2963.94,
           "99": 2993.13,
           "100": 3022.31,
@@ -3783,56 +3255,56 @@
           "103": 3109.88,
           "104": 3139.06,
           "105": 3168.25,
-          "106": 3200.44,
+          "106": 3201.44,
           "107": 3226.63,
-          "108": 3258.81,
+          "108": 3259.81,
           "109": 3285.0,
           "110": 3314.19,
           "111": 3343.38,
           "112": 3372.56,
           "113": 3401.75,
           "114": 3430.94,
-          "115": 3463.13,
+          "115": 3464.13,
           "116": 3489.31,
-          "117": 3521.5,
+          "117": 3522.5,
           "118": 3547.69,
-          "119": 3579.88,
+          "119": 3580.88,
           "120": 3606.06,
           "121": 3635.25,
           "122": 3664.44,
-          "123": 3696.63,
+          "123": 3697.63,
           "124": 3722.81,
-          "125": 3755.0,
+          "125": 3756.0,
           "126": 3781.19,
           "127": 3810.38,
-          "128": 3842.56,
+          "128": 3843.56,
           "129": 3868.75,
-          "130": 3900.94,
+          "130": 3901.94,
           "131": 3927.13,
           "132": 3956.31,
-          "133": 3988.5,
+          "133": 3989.5,
           "134": 4014.69,
-          "135": 4046.88,
+          "135": 4047.88,
           "136": 4073.06,
-          "137": 4105.25,
+          "137": 4106.25,
           "138": 4131.44,
-          "139": 4163.63,
+          "139": 4164.63,
           "140": 4189.81,
           "141": 4219.0,
           "142": 4248.19,
-          "143": 4280.38,
+          "143": 4281.38,
           "144": 4306.56,
-          "145": 4338.75,
+          "145": 4339.75,
           "146": 4364.94,
-          "147": 4397.13,
+          "147": 4398.13,
           "148": 4423.31,
           "149": 4452.5,
           "150": 4481.69,
           "151": 4510.88,
           "152": 4540.06,
-          "153": 4572.25,
+          "153": 4573.25,
           "154": 4598.44,
-          "155": 4630.63,
+          "155": 4631.63,
           "156": 4656.81,
           "157": 4686.0,
           "158": 4715.19,
@@ -3841,19 +3313,19 @@
           "161": 4802.75,
           "162": 4831.94,
           "163": 4861.13,
-          "164": 4893.31,
+          "164": 4894.31,
           "165": 4919.5,
-          "166": 5002.06,
+          "166": 5003.06,
           "167": 5028.25,
-          "168": 5060.44
+          "168": 5061.44
         },
         "targets": [
           0,
-          200.69,
           492.56,
+          3516.06,
           3837.13,
           3983.06,
-          3983.06
+          4099.81
         ]
       }
     },
@@ -4017,91 +3489,90 @@
       },
       "layout": {
         "targets": [
-          66.75,
-          190.0,
-          260.0,
-          533.75,
-          708.88,
-          796.44,
-          1234.25,
-          1653.0,
-          1653.0
+          0.0,
+          438.38,
+          596.0,
+          1037.81,
+          1464.94,
+          2168.02,
+          2603.14,
+          3666.95
         ],
         "jingjia": {
-          "clientHeight": 527,
-          "scrollHeight": 2180,
-          "maxScroll": 1653.0,
+          "clientHeight": 524,
+          "scrollHeight": 4599,
+          "maxScroll": 4075.0,
           "anchorTops": {
             "1": 40.0,
-            "2": 72.19,
-            "3": 98.38,
-            "4": 130.56,
-            "5": 156.75,
-            "6": 185.94,
-            "7": 215.13,
-            "8": 244.31,
-            "9": 273.5,
-            "10": 302.69,
-            "11": 331.88,
-            "12": 361.06,
-            "13": 390.25,
-            "14": 419.44,
-            "15": 448.63,
-            "16": 477.81,
-            "17": 507.0,
-            "18": 539.19,
-            "19": 565.38,
-            "20": 597.56,
-            "21": 623.75,
-            "22": 652.94,
-            "23": 685.13,
-            "24": 711.31,
-            "25": 743.5,
-            "26": 769.69,
-            "27": 798.88,
-            "28": 828.06,
-            "29": 860.25,
-            "30": 886.44,
-            "31": 915.63,
-            "32": 944.81,
-            "33": 977.0,
-            "34": 1003.19,
-            "35": 1032.38,
-            "36": 1061.56,
-            "37": 1093.75,
-            "38": 1119.94,
-            "39": 1149.13,
-            "40": 1181.31,
-            "41": 1207.5,
-            "42": 1236.69,
-            "43": 1265.88,
-            "44": 1298.06,
-            "45": 1324.25,
-            "46": 1356.44,
-            "47": 1382.63,
-            "48": 1411.81,
-            "49": 1441.0,
-            "50": 1473.19,
-            "51": 1499.38,
-            "52": 1528.56,
-            "53": 1582.94,
-            "54": 1615.13,
-            "55": 1641.31,
-            "56": 1670.5,
-            "57": 1724.88,
-            "58": 1757.06,
-            "59": 1783.25,
-            "60": 1815.44,
-            "61": 1841.63,
-            "62": 1870.81,
-            "63": 1903.0,
-            "64": 1929.19,
-            "65": 1961.38,
-            "66": 1987.56,
-            "67": 2044.94,
-            "68": 2071.13,
-            "69": 2100.31,
-            "70": 2157.69
+            "2": 103.39,
+            "3": 148.78,
+            "4": 212.17,
+            "5": 257.56,
+            "6": 311.95,
+            "7": 366.34,
+            "8": 420.73,
+            "9": 475.13,
+            "10": 529.52,
+            "11": 583.91,
+            "12": 638.3,
+            "13": 692.69,
+            "14": 747.08,
+            "15": 801.47,
+            "16": 855.86,
+            "17": 910.25,
+            "18": 973.64,
+            "19": 1019.03,
+            "20": 1082.42,
+            "21": 1127.81,
+            "22": 1232.59,
+            "23": 1346.38,
+            "24": 1391.77,
+            "25": 1455.16,
+            "26": 1500.55,
+            "27": 1554.94,
+            "28": 1609.33,
+            "29": 1723.11,
+            "30": 1768.5,
+            "31": 1822.89,
+            "32": 1877.28,
+            "33": 1940.67,
+            "34": 1986.06,
+            "35": 2040.45,
+            "36": 2094.84,
+            "37": 2158.23,
+            "38": 2203.63,
+            "39": 2258.02,
+            "40": 2321.41,
+            "41": 2366.8,
+            "42": 2421.19,
+            "43": 2475.58,
+            "44": 2538.97,
+            "45": 2584.36,
+            "46": 2647.75,
+            "47": 2693.14,
+            "48": 2747.53,
+            "49": 2852.31,
+            "50": 2966.09,
+            "51": 3011.48,
+            "52": 3065.88,
+            "53": 3221.05,
+            "54": 3284.44,
+            "55": 3329.83,
+            "56": 3384.22,
+            "57": 3539.39,
+            "58": 3602.78,
+            "59": 3648.17,
+            "60": 3711.56,
+            "61": 3756.95,
+            "62": 3861.73,
+            "63": 3975.52,
+            "64": 4020.91,
+            "65": 4084.3,
+            "66": 4129.69,
+            "67": 4293.86,
+            "68": 4339.25,
+            "69": 4393.64,
+            "70": 4557.81
           },
           "tables": {}
         },
@@ -4112,39 +3583,39 @@
           "anchorTops": {},
           "tables": {
             "panel": {
-              "clientHeight": 496,
-              "scrollHeight": 496,
+              "clientHeight": 494,
+              "scrollHeight": 494,
               "maxScroll": 0.0,
               "rowTops": {}
             },
             "day2": {
-              "clientHeight": 501,
-              "scrollHeight": 501,
+              "clientHeight": 496,
+              "scrollHeight": 496,
               "maxScroll": 0.0,
               "rowTops": {
                 "002101": 5.0,
-                "002104": 42.0,
-                "002889": 79.0
+                "002104": 43.0,
+                "002889": 81.0
               }
             },
             "daban": {
               "clientHeight": 597,
-              "scrollHeight": 857,
-              "maxScroll": 260.0,
+              "scrollHeight": 1193,
+              "maxScroll": 596.0,
               "rowTops": {
-                "600567": 815.0,
-                "603261": 663.0,
-                "605255": 549.0,
-                "002101": 280.0,
-                "002104": 318.0,
-                "002889": 356.0,
-                "000620": 473.0,
-                "000926": 511.0,
-                "002146": 587.0,
-                "001278": 625.0,
-                "002269": 701.0,
-                "002221": 739.0,
-                "002607": 777.0
+                "600567": 1144.75,
+                "603261": 968.75,
+                "605255": 836.75,
+                "002101": 528.38,
+                "002104": 572.38,
+                "002889": 616.38,
+                "000620": 748.75,
+                "000926": 792.75,
+                "002146": 880.75,
+                "001278": 924.75,
+                "002269": 1012.75,
+                "002221": 1056.75,
+                "002607": 1100.75
               }
             }
           }
@@ -11219,13 +10690,13 @@
             "视涯科技"
           ],
           "reveals": [
-            0.0821,
-            0.5983,
-            0.8948,
-            0.8948,
-            0.8948
+            0.0515,
+            0.3738,
+            0.6584,
+            0.7815,
+            0.8455
           ],
-          "reveal": 0.0821
+          "reveal": 0.0515
         },
         "netBuy": [
           {
@@ -11536,102 +11007,102 @@
         "orgSell": [
           {
             "rank": 1,
-            "name": "视涯科技",
-            "net": "2.78亿元",
-            "netYi": 2.78,
-            "change": "-16.92%",
-            "changePct": -16.92,
-            "reason": "机构砸盘出逃",
-            "reveal": 0.0762
+            "name": "东方海洋",
+            "net": "2.49亿元",
+            "netYi": 2.49,
+            "change": "-7.23%",
+            "changePct": -7.23,
+            "reason": "异动偏离/高换手",
+            "reveal": 0.0641
           },
           {
             "rank": 2,
-            "name": "东方海洋",
-            "net": "1.41亿元",
-            "netYi": 1.41,
-            "change": "-7.23%",
-            "changePct": -7.23,
-            "reason": "机构由买转卖集中清仓",
-            "reveal": 0.1848
+            "name": "华胜天成",
+            "net": "2.42亿元",
+            "netYi": 2.42,
+            "change": "-0.91%",
+            "changePct": -0.91,
+            "reason": "日换手/偏离异动",
+            "reveal": 0.1541
           },
           {
             "rank": 3,
-            "name": "粤宏远A",
-            "net": "1.07亿元",
-            "netYi": 1.07,
-            "change": "-2.17%",
-            "changePct": -2.17,
-            "reason": "机构净卖出",
-            "reveal": 0.2918
+            "name": "九安医疗",
+            "net": "2.02亿元",
+            "netYi": 2.02,
+            "change": "-10.00%",
+            "changePct": -10.0,
+            "reason": "日跌幅偏离值达7%",
+            "reveal": 0.2454
           },
           {
             "rank": 4,
-            "name": "荣联科技",
-            "net": "9751.28万元",
-            "netYi": 0.975128,
-            "change": "-9.98%",
-            "changePct": -9.98,
-            "reason": "机构大幅砸盘跌停",
-            "reveal": 0.4003
+            "name": "海能达",
+            "net": "1.83亿元",
+            "netYi": 1.83,
+            "change": "-9.96%",
+            "changePct": -9.96,
+            "reason": "日跌幅偏离值达7%",
+            "reveal": 0.3354
           },
           {
             "rank": 5,
-            "name": "天圣制药",
-            "net": "8100.84万元",
-            "netYi": 0.810084,
-            "change": "+4.60%",
-            "changePct": 4.6,
-            "reason": "机构趁涨拉高离场",
-            "reveal": 0.5396
+            "name": "视涯科技",
+            "net": "1.66亿元",
+            "netYi": 1.66,
+            "change": "-16.92%",
+            "changePct": -16.92,
+            "reason": "日收盘价格跌幅达到-15%",
+            "reveal": 0.418
           },
           {
             "rank": 6,
-            "name": "珂玛科技",
-            "net": "5884.13万元",
-            "netYi": 0.588413,
-            "change": "-18.16%",
-            "changePct": -18.16,
-            "reason": "机构避险出逃",
-            "reveal": 0.5396
+            "name": "百花医药",
+            "net": "1.12亿元",
+            "netYi": 1.12,
+            "change": "-1.22%",
+            "changePct": -1.22,
+            "reason": "日换手/偏离异动",
+            "reveal": 0.49
           },
           {
             "rank": 7,
-            "name": "二六三",
-            "net": "5638.82万元",
-            "netYi": 0.563882,
-            "change": "-3.91%",
-            "changePct": -3.91,
-            "reason": "机构持续出货",
+            "name": "荣联科技",
+            "net": "9180.08万元",
+            "netYi": 0.918008,
+            "change": "-9.98%",
+            "changePct": -9.98,
+            "reason": "日跌幅偏离值达7%",
             "reveal": 0.576
           },
           {
             "rank": 8,
-            "name": "恒宝股份",
-            "net": "5402.29万元",
-            "netYi": 0.540229,
-            "change": "+9.99%",
-            "changePct": 9.99,
-            "reason": "机构趁涨停大额派发",
+            "name": "合富中国",
+            "net": "8340.77万元",
+            "netYi": 0.834077,
+            "change": "-0.50%",
+            "changePct": -0.5,
+            "reason": "日换手/偏离异动",
             "reveal": 0.662
           },
           {
             "rank": 9,
-            "name": "科森科技",
-            "net": "4494.50万元",
-            "netYi": 0.44945,
-            "change": "-5.46%",
-            "changePct": -5.46,
-            "reason": "机构减仓逃跑",
+            "name": "二六三",
+            "net": "7230.41万元",
+            "netYi": 0.723041,
+            "change": "-3.91%",
+            "changePct": -3.91,
+            "reason": "日换手/偏离异动",
             "reveal": 0.748
           },
           {
             "rank": 10,
-            "name": "九安医疗",
-            "net": "4234.17万元",
-            "netYi": 0.423417,
-            "change": "-10.00%",
-            "changePct": -10.0,
-            "reason": "机构大额离场",
+            "name": "ST太重",
+            "net": "6571.90万元",
+            "netYi": 0.65719,
+            "change": "-10.04%",
+            "changePct": -10.04,
+            "reason": "日跌幅偏离值达7%",
             "reveal": 0.834
           }
         ],
@@ -11735,21 +11206,21 @@
             "d1": "净买入集中于锋龙股份、东方海洋，对部分跌停股（如国光电器）低吸",
             "d2": "买入斯菱智驱、二六三，大幅抛售双环传动、恒工精密",
             "d3": "大举加仓启明星辰、常山北明；大幅清仓视涯科技、东方海洋",
-            "reveal": 0.5832
+            "reveal": 0.4104
           },
           {
             "dim": "游资动向",
             "d1": "极其活跃，围绕东方海洋、证通电子、九阳股份进行封板",
             "d2": "活跃度维持，但在九阳股份、斯菱智驱上激进出货兑现",
             "d3": "聚焦网络安全与龙头涨停，开源西安西大街等席位强力做多",
-            "reveal": 0.5832
+            "reveal": 0.49
           },
           {
             "dim": "主要热点",
             "d1": "跨境消费/医疗（东方海洋）、家电（九阳股份）、软件",
             "d2": "工业母机/机器人（斯菱智驱）、AI应用（云天励飞）",
             "d3": "网络安全（启明星辰）、信息技术（常山北明）、高弹性科技",
-            "reveal": 0.798
+            "reveal": 0.705
           }
         ],
         "reasons": [
@@ -11757,43 +11228,43 @@
             "name": "日跌幅偏离值达7%",
             "count": 12,
             "note": "反映市场高位股及退潮股杀跌卖压集中释放",
-            "reveal": 0.13
+            "reveal": 0.1303
           },
           {
             "name": "日换手率达20%",
             "count": 12,
             "note": "显示中小盘与活跃题材股换手博弈极其剧烈",
-            "reveal": 0.4657
+            "reveal": 0.4664
           },
           {
             "name": "日振幅值达15%",
             "count": 10,
             "note": "个股日内多空分歧巨大，波动加剧",
-            "reveal": 0.6761
+            "reveal": 0.6597
           },
           {
             "name": "日涨幅偏离值达7%",
             "count": 9,
             "note": "主要集中在启明星辰、华宏科技等涨停龙头",
-            "reveal": 0.6761
+            "reveal": 0.6597
           },
           {
             "name": "累计涨幅偏离达20%",
             "count": 7,
             "note": "连续三个交易日累计偏离达20%",
-            "reveal": 0.6761
+            "reveal": 0.6597
           },
           {
             "name": "累计跌幅偏离达20%",
             "count": 7,
             "note": "连续三个交易日累计偏离达20%",
-            "reveal": 0.6761
+            "reveal": 0.6597
           },
           {
             "name": "日收盘价格跌幅达到-15%",
             "count": 5,
             "note": "有价格涨跌幅限制的日收盘价格跌幅达到-15%的证券",
-            "reveal": 0.6761
+            "reveal": 0.6597
           },
           {
             "name": "日收盘价格涨幅达到15%",
@@ -11826,7 +11297,7 @@
               "delta": "-2154",
               "eval": "普跌格局，多头溃退",
               "tone": "bad",
-              "reveal": 0.0838
+              "reveal": 0.3721
             },
             {
               "key": "涨跌比",
@@ -11836,7 +11307,7 @@
               "delta": "-1.05",
               "eval": "赚钱效应出现断崖式下跌",
               "tone": "bad",
-              "reveal": 0.1146
+              "reveal": 0.4003
             },
             {
               "key": "涨停家数",
@@ -11846,7 +11317,7 @@
               "delta": "-38",
               "eval": "短线做多意愿剧降",
               "tone": "bad",
-              "reveal": 0.1421
+              "reveal": 0.275
             },
             {
               "key": "跌停家数",
@@ -11856,7 +11327,7 @@
               "delta": "+52",
               "eval": "恐慌盘集中涌出",
               "tone": "bad",
-              "reveal": 0.1704
+              "reveal": 0.3825
             },
             {
               "key": "炸板率",
@@ -11866,7 +11337,7 @@
               "delta": "+12.5pct",
               "eval": "打板封板风险剧增",
               "tone": "bad",
-              "reveal": 0.1988
+              "reveal": 0.3255
             },
             {
               "key": "连板家数",
@@ -11876,7 +11347,7 @@
               "delta": "-1",
               "eval": "高位资金转向抱团",
               "tone": "bad",
-              "reveal": 0.2236
+              "reveal": 0.4932
             },
             {
               "key": "成交额",
@@ -11886,21 +11357,21 @@
               "delta": "+0.03万亿",
               "eval": "微幅放量杀跌",
               "tone": "warn",
-              "reveal": 0.2476
+              "reveal": 0.705
             }
           ],
           "summary": "今日市场处于极度冰点的分化出清格局。涨跌比由昨日的1.21骤降至0.16，上涨家数大幅缩减2154家，跌停家数激增至66家，炸板率飙升至38%，反映出市场短线情绪急剧恶化，杀跌恐慌盘集中释放。尽管连板高度小幅抬升至4板（广东鸿图一字涨停），但连板总数微降至7家，说明资金避险情绪浓厚，后排跟风严重匮乏，仅少数头部高标维持抱团态势。市场在1.23万亿成交量下出现放量下沉，短期情绪面进入深度调整期。",
-          "summaryReveal": 0.2819,
-          "reveal": 0.0838
+          "summaryReveal": 0.8125,
+          "reveal": 0.3721
         },
         "index": {
           "name": "上证指数",
           "code": "sh000001",
-          "open": 3577.831,
-          "high": 3600.393,
-          "low": 3555.592,
-          "close": 3557.737,
-          "prevClose": 3583.724,
+          "open": 3577.83,
+          "high": 3600.39,
+          "low": 3555.59,
+          "close": 3557.74,
+          "prevClose": 3583.72,
           "change": -25.99,
           "changePct": -0.73,
           "bodyLen": 20.09,
@@ -12013,22 +11484,22 @@
               "title": "机构筹码派发",
               "desc": "视涯科技、东方海洋等高位股遭机构大幅净卖出，筹码派发压力大",
               "level": "mid",
-              "reveal": 0.1574
+              "reveal": 0.1641
             },
             {
               "title": "量能配合不足",
               "desc": "1.23万亿成交额微幅放量杀跌，反弹缺乏量能配合易承压",
               "level": "mid",
-              "reveal": 0.3066
+              "reveal": 0.3189
             }
           ],
-          "support": "3530-3550",
-          "resistance": "3580",
+          "support": "3555 / 3520-3530",
+          "resistance": "3585-3600",
           "source": "curated",
           "structureReveal": 0.0,
           "shortReveal": 0.1939,
           "midReveal": 0.6677,
-          "riskSummaryReveal": 0.4468
+          "riskSummaryReveal": 0.465
         }
       }
     }
@@ -12038,47 +11509,47 @@
       "unit": 0,
       "frames": [
         0,
-        1292
+        1211
       ],
       "content": "开场卡+lead"
     },
     {
       "unit": 1,
       "frames": [
-        1292,
-        7557
+        1211,
+        4580
       ],
       "content": "pqjy"
     },
     {
       "unit": 2,
       "frames": [
-        7557,
-        18441
+        4580,
+        9443
       ],
       "content": "jhjj"
     },
     {
       "unit": 3,
       "frames": [
-        18441,
-        27401
+        9443,
+        18403
       ],
       "content": "pmfp"
     },
     {
       "unit": 4,
       "frames": [
-        27401,
-        34768
+        18403,
+        26886
       ],
       "content": "lhbfp"
     },
     {
       "unit": 5,
       "frames": [
-        34768,
-        42056
+        26886,
+        34640
       ],
       "content": "zjzhw"
     }
@@ -12086,80 +11557,47 @@
   "stages": [
     {
       "module": "pqjy",
-      "startFrame": 1262,
-      "endFrame": 7527,
+      "startFrame": 1181,
+      "endFrame": 4550,
       "lead": 30,
-      "len": 6265
+      "len": 3369
     },
     {
       "module": "jhjj",
-      "startFrame": 7527,
-      "endFrame": 18411,
+      "startFrame": 4550,
+      "endFrame": 9413,
       "lead": 30,
-      "len": 10884
+      "len": 4863
     },
     {
       "module": "pmfp",
-      "startFrame": 18411,
-      "endFrame": 27371,
+      "startFrame": 9413,
+      "endFrame": 18373,
       "lead": 30,
       "len": 8960
     },
     {
       "module": "lhbfp",
-      "startFrame": 27371,
-      "endFrame": 34738,
+      "startFrame": 18373,
+      "endFrame": 26856,
       "lead": 30,
-      "len": 7367
+      "len": 8483
     },
     {
       "module": "zjzhw",
-      "startFrame": 34738,
-      "endFrame": 42056,
+      "startFrame": 26856,
+      "endFrame": 34640,
       "lead": 30,
-      "len": 7318
+      "len": 7784
     }
   ],
   "cards": [
     {
       "cardKey": "card_00",
       "startFrame": 0,
-      "endFrame": 1262,
+      "endFrame": 1181,
       "voiceStart": 30,
-      "len": 1262,
-      "metrics": {
-        "index": {
-          "close": 3557.74,
-          "change": -25.99,
-          "changePct": -0.73,
-          "high": 3600.39,
-          "low": 3555.59,
-          "shape": "冲高回落中阴线，反包昨日阳线（阴包阳破位），砸穿短期均线支撑"
-        },
-        "amount": {
-          "text": "1.23万亿",
-          "deltaText": "+0.03万亿",
-          "yi": 12300.0
-        },
-        "breadth": {
-          "up": 771,
-          "upDelta": -2154,
-          "ratio": "0.16",
-          "limitUp": 24,
-          "limitDown": 66,
-          "brokenRate": 38,
-          "lianban": 7
-        },
-        "sentiment": {
-          "text": "冰点下杀、恐慌情绪放量发泄",
-          "strength": 14
-        },
-        "auction": {
-          "limitUpCount": 3,
-          "limitDownCount": 10,
-          "upCount": 1885
-        }
-      }
+      "len": 1181
     }
   ],
   "lead": 30,
@@ -12167,5 +11605,5 @@
   "cardLead": 24,
   "cardTail": 24,
   "cardFade": 12,
-  "generatedAt": "2027-01-01T11:16:11+08:00"
+  "generatedAt": "2027-01-01T14:01:36+08:00"
 }
