@@ -49,12 +49,9 @@ def build_sections(views: dict) -> dict:
     def rank_text(rows: list[dict], kind: str) -> str:
         if not rows:
             return f"{kind}方面暂无数据。"
-        top = rows[0]
         head = "、".join(f"{r['name']}（{fmt_money(r['net'])}）" for r in rows[:5])
-        return (
-            f"{kind}方面，{head}占据前列。"
-            f"{top['name']}以{fmt_money(top['net'])}居首。"
-        )
+        # 前五名已含金额，不再重复播报“XX 以 XX 居首”
+        return f"{kind}方面，{head}占据前列。"
 
     # 段5 先行提取（供 1-4 段与 5 段共用）
     seat_parts = []
