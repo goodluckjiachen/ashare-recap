@@ -125,6 +125,8 @@ export type Strategy = {
 
 export type OutlookData = {
   structure: string;
+  /** 收尾「综合总结」横幅文案（按当日结构判断动态生成） */
+  summary?: string;
   directions: Direction[];
   strategies?: Strategy[];
   risks: Risk[];

@@ -384,6 +384,8 @@ def main() -> int:
 
     sentiment = parse_shpan_section(shpan)
     outlook = parse_docx_outlook(docx, date)
+    # 收尾「综合总结」横幅文案：取当日结构判断（通用任意交易日）
+    outlook["summary"] = str(outlook.get("structure") or sentiment.get("summary") or "").strip()
     meta = read_json(d / "market" / "market_meta.json") if (d / "market" / "market_meta.json").exists() else {}
 
     # 指数形态（来源 docx 四 + 行情数据），实体/上影/下影由行情 OHLC 计算

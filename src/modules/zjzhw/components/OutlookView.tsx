@@ -148,8 +148,7 @@ function RisksMode({ data, progress }: { data: ZjData; progress: number }) {
       >
         <span className="zj-banner-tag">综合总结</span>
         <span className="zj-banner-text">
-          当日市场处于冰点分化出清格局，上证指数冲高回落收阴，资金聚焦确定性主线，
-          高位退潮与量能不足风险仍在释放中。
+          {data.outlook.summary || data.outlook.structure || ''}
         </span>
       </div>
     </div>

@@ -111,6 +111,7 @@ def build_cards(date: str, facts: dict, links: dict) -> list[dict]:
 
     chg = sh.get("change") or 0
     chgword = "上涨" if chg >= 0 else "下跌"
+    pctword = "涨幅" if chg >= 0 else "跌幅"
     pct = sh.get("changePct") or 0
 
     def chips(*items):
@@ -120,13 +121,12 @@ def build_cards(date: str, facts: dict, links: dict) -> list[dict]:
     card_00 = {
         "cardKey": "card_00", "kind": "opening", "chapter": "开场", "title": "今日总览",
         "narration": scrub(
-            f"这里是{date_cn(date)}的A股复盘。今天市场弱势整理，上证指数收于{_fmt(sh.get('close'))}点，"
-            f"{chgword}{_fmt(abs(chg))}点，跌幅{abs(pct)}%，盘中最高{_fmt(sh.get('high'))}点、最低{_fmt(sh.get('low'))}点。"
+            f"这里是{date_cn(date)}的A股复盘。今天市场{close.get('sentiment') or '震荡整理'}，上证指数收于{_fmt(sh.get('close'))}点，"
+            f"{chgword}{_fmt(abs(chg))}点，{pctword}{abs(pct)}%，盘中最高{_fmt(sh.get('high'))}点、最低{_fmt(sh.get('low'))}点。"
             f"全市场上涨{close.get('up')}家，涨停{close.get('limitUp')}家、跌停{close.get('limitDown')}家，"
             f"炸板率{close.get('brokenRate')}%，两市成交额{close.get('amountText')}。"
-            f"{close.get('sentiment') or '市场情绪偏弱'}。"
         ),
-        "chips": chips((f"上证 {abs(pct)}%", "bad"), (f"涨停{close.get('limitUp')} / 跌停{close.get('limitDown')}", "bad"),
+        "chips": chips((f"上证 {abs(pct)}%", "good" if chg >= 0 else "bad"), (f"涨停{close.get('limitUp')} / 跌停{close.get('limitDown')}", "bad"),
                        (f"成交{close.get('amountText')}", "warn")),
         "metrics": opening_metrics(facts),
     }
@@ -140,7 +140,7 @@ def _llm_polish(cards: list[dict], facts: dict) -> list[dict]:
     sys_msg = (
         "你是A股复盘文字编辑。把开场卡解说润色为收盘后客观复盘口径，"
         "保留所有数字/股票名/板块名；删除口语词和所有语气词；禁止词：" + "、".join(FORBIDDEN) + "。"
-        "不要添加章节结构说明句（如“复盘涵盖…五个部分”）。"
+        "不要添加章节结构说明句（如“复盘涵盖…五个部分”）；保留涨跌方向（上涨/下跌、涨幅/跌幅）不得改错。"
         "只输出严格JSON {\"cards\":[{\"cardKey\":\"...\",\"narration\":\"...\"}]}。"
     )
     try:
