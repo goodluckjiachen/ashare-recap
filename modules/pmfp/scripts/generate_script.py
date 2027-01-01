@@ -200,14 +200,14 @@ def dynamic_sections(date: str) -> list[dict]:
     res_tr = rt.resonance_triggers(views)
     if res_tr:
         res = ((views.get("monitor") or {}).get("resonance") or {})
-        strong = [rt.resonance_trigger(x.get("name", "")) for x in (res.get("strong") or []) if x.get("name")]
-        weak = [rt.resonance_trigger(x.get("name", "")) for x in (res.get("weak") or []) if x.get("name")]
+        strong = [rt.trigger_display(rt.resonance_spec(x.get("name", ""))) for x in (res.get("strong") or []) if x.get("name")]
+        weak = [rt.trigger_display(rt.resonance_spec(x.get("name", ""))) for x in (res.get("weak") or []) if x.get("name")]
         by_kind["resonance"]["must"] = res_tr
         by_kind["resonance"]["hint"] = (
             "第二部分·共振复盘。素材为 panzh.txt「二、板块轮动与指数联动分析」。"
             f"只讲强势板块（{'、'.join(strong)}）与弱势板块（{'、'.join(weak)}）和指数的联动对比。"
             "必须提炼精简：不要照念素材原文，不要罗列素材里的个股名单，每个板块一句话说清联动方向和原因即可。"
-            f"必须依次出现这些触发词：{'、'.join(res_tr)}。不要讲日内波段时间点。"
+            f"必须依次出现这些触发词：{'、'.join(rt.trigger_display(t) for t in res_tr)}。不要讲日内波段时间点。"
         )
 
     # 消息逻辑复盘：当日新闻主体 + 核心逻辑链 + 各链路节点标题
@@ -391,11 +391,11 @@ def check_triggers(text: str, must: list[str]) -> list[str]:
     cur = 0
     miss: list[str] = []
     for t in must:
-        pos = text.find(t, cur)
-        if pos < 0:
-            miss.append(t)
+        hit = rt.find_trigger(text, t, cur)
+        if hit is None:
+            miss.append(rt.trigger_display(t))
         else:
-            cur = pos + len(t)
+            cur = hit[0] + hit[1]
     return miss
 
 

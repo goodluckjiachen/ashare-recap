@@ -33,12 +33,52 @@ def stage_board_label(stage: str) -> str:
     return s
 
 
-def resonance_trigger(name: str) -> str:
-    base = (name or "").split("/")[0].strip()
+def _clean_alias(s: str) -> str:
+    base = (s or "").strip()
     for suf in ("概念", "板块", "行业"):
         if base.endswith(suf) and len(base) > len(suf) + 1:
             base = base[:-len(suf)]
     return base
+
+
+def resonance_aliases(name: str) -> list[str]:
+    """板块名「金属铜/有色金属」→ 别名列表 [金属铜, 有色金属]（去重保序）。"""
+    out: list[str] = []
+    for part in str(name or "").split("/"):
+        a = _clean_alias(part)
+        if a and a not in out:
+            out.append(a)
+    return out
+
+
+def resonance_trigger(name: str) -> str:
+    al = resonance_aliases(name)
+    return al[0] if al else ""
+
+
+def resonance_spec(name: str) -> str:
+    """板块触发词规格：多个别名用 '|' 连接（解说命中任一别名即算命中）。"""
+    return "|".join(resonance_aliases(name))
+
+
+def trigger_alternatives(t: str) -> list[str]:
+    """触发词规格 → 可接受写法列表（'A|B' 表示 A 或 B 均可）。"""
+    return [x for x in str(t).split("|") if x]
+
+
+def trigger_display(t: str) -> str:
+    """提示词中的触发词展示形式（'A|B' → 'A或B'）。"""
+    return str(t).replace("|", "或")
+
+
+def find_trigger(text: str, t: str, start: int = 0) -> tuple[int, int] | None:
+    """在 text[start:] 中查找触发词（支持 '|' 别名），返回最先出现的 (位置, 长度)；未命中 None。"""
+    best: tuple[int, int] | None = None
+    for a in trigger_alternatives(t):
+        i = text.find(a, start)
+        if i >= 0 and (best is None or i < best[0] or (i == best[0] and len(a) > best[1])):
+            best = (i, len(a))
+    return best
 
 
 def resonance_triggers(views: dict) -> list[str]:
@@ -46,7 +86,7 @@ def resonance_triggers(views: dict) -> list[str]:
     out: list[str] = []
     for side in ("strong", "weak"):
         for item in res.get(side) or []:
-            t = resonance_trigger(str(item.get("name", "")))
+            t = resonance_spec(str(item.get("name", "")))
             if t:
                 out.append(t)
     return out

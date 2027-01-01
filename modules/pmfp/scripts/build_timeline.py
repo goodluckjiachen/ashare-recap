@@ -47,15 +47,16 @@ def make_cue_finder(cues: list[dict], audio_frames: int, *, last_at_start: bool 
         pos = state["pos"]
         while j < len(cues):
             text = cues[j].get("text", "")
-            idx = text.find(trigger, pos if j == state["j"] else 0)
-            if idx >= 0:
+            hit = rt.find_trigger(text, trigger, pos if j == state["j"] else 0)
+            if hit is not None:
+                idx, hit_len = hit
                 start = int(cues[j].get("startFrame", 0))
                 end = int(cues[j].get("endFrame", start))
                 if end <= start:
                     end = int(cues[j + 1].get("startFrame", af)) if j + 1 < len(cues) else af
                 frac = 0.0 if (j == len(cues) - 1 and last_at_start) else idx / max(1, len(text))
                 state["j"] = j
-                state["pos"] = idx + len(trigger)
+                state["pos"] = idx + hit_len
                 # 上限 0.93：留足 0.05 淡入时间（画面 reveal 过渡），避免最后一句刚出现就结束
                 return min(0.93, (start + max(1, end - start) * frac) / af)
             j += 1
@@ -115,12 +116,9 @@ def assign_index_reveals(cues: list[dict], audio_frames: int,
 # 揭示时机 = 第一个含触发词的 cue 的 start_frame / audio_frames（与 segProgress 对齐）。
 # 顺序**数据驱动**（views.monitor.resonance.strong/weak 的板块名）：("strong"/"weak", 板块下标, 触发词)。
 def resonance_trigger(name: str) -> str:
-    """板块名 → 解说触发词：取 '/' 前主名，去掉「概念/板块/行业」后缀（如 机器人概念→机器人）。"""
-    base = (name or "").split("/")[0].strip()
-    for suf in ("概念", "板块", "行业"):
-        if base.endswith(suf) and len(base) > len(suf) + 1:
-            base = base[:-len(suf)]
-    return base
+    """板块名 → 解说触发词规格：'/' 分隔的各别名去掉「概念/板块/行业」后缀后用 '|' 连接
+    （如「金属铜/有色金属」→ 金属铜|有色金属，解说命中任一别名即可）。"""
+    return rt.resonance_spec(name)
 
 
 def build_resonance_order(views: dict) -> list[tuple]:

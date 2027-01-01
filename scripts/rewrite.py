@@ -320,7 +320,7 @@ def llm_rewrite(module: str, seg_meta: dict, text: str, facts: dict, links: dict
             if hit_forbidden(nar):
                 last = f"命中禁用词 {hit_forbidden(nar)}"
                 continue
-            miss = [t for t in required if t not in nar]
+            miss = [rt.trigger_display(t) for t in required if rt.find_trigger(nar, t) is None]
             if miss:
                 last = f"缺失揭示触发词 {miss}"
                 continue
@@ -401,7 +401,7 @@ def rewrite_module(module: str, date: str, facts: dict, links: dict, *, use_llm:
                 # LLM 模式下不复用 deterministic 缓存（重新生成后覆盖）
                 if not use_llm or cached.get("source") == "llm":
                     ct = cached.get("text")
-                    if not req or all(t in (ct or "") for t in req):
+                    if not req or all(rt.find_trigger(ct or "", t) is not None for t in req):
                         new_text = ct
         if new_text is None:
             base = scrub(deterministic_fix(text, module, meta["kind"]))
@@ -422,7 +422,7 @@ def rewrite_module(module: str, date: str, facts: dict, links: dict, *, use_llm:
             if not final or len(final) < 20:
                 final = base
             # 揭示触发词保护：LLM 重写可能删掉触发词 → 回退确定性 base（含触发词）
-            if req and not all(t in final for t in req):
+            if req and not all(rt.find_trigger(final, t) is not None for t in req):
                 final = base
             # 全片最后一句固定收束语：zjzhw 收尾段必须以「今天的复盘就到这里。」结尾
             if module == "zjzhw" and meta["kind"] == "closing" and FINAL_LINE not in final:
