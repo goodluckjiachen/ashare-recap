@@ -1,11 +1,11 @@
 {
   "date": "20261225",
-  "generatedAt": "2027-01-01T17:42:04+08:00",
+  "generatedAt": "2027-01-01T17:49:01+08:00",
   "fps": 30,
   "voice": "zh-CN-YunjianNeural",
   "speed": 1.0,
   "pitch": 1.0,
-  "voiceover_sec": 980.256,
+  "voiceover_sec": 900.624,
   "segments": [
     {
       "cardKey": "card_00",
@@ -1436,188 +1436,6 @@
       "index": 18
     },
     {
-      "kind": "closing",
-      "chapter": "收尾",
-      "part": "",
-      "title": "收尾",
-      "narration": "综合来看，12月25日龙虎榜数据显示，市场情绪方面，市场整体处于快速轮动与分化阶段。一方面，以启明星辰、华宏科技、三川智慧为代表的龙头个股受到资金追捧，封板或大涨上榜；另一方面，前期强势股如东方海洋、九安医疗、海能达、视涯科技等遭遇资金出逃，个股分歧加剧，市场高位风险偏好下降。资金结构方面，机构席位在科技与网安板块（如启明星辰、常山北明、吉大正元）维持较强的买入意愿，同时在部分深度调整的标的上出现流出；游资席位表现活跃，围绕网络安全、高换手题材股及顺风品种快进快出，协同作战特征显著。主要战场方面，资金主要集中在网络安全、自主可控、信息技术以及部分高换手次新与精选题材股中。资金追捧的龙头包括启明星辰、华宏科技、三川智慧；资金剧烈出逃的包括东方海洋、九安医疗、海能达、视涯科技。盘前催化的稀土永磁与固态电池板块，当日亦在资金流向中体现。",
-      "line": null,
-      "anchor": "",
-      "hlStart": null,
-      "hlEnd": null,
-      "view": "overview",
-      "focus": {
-        "mode": "cards"
-      },
-      "module": "lhbfp",
-      "localIndex": 7,
-      "text_hash": "7c1c3e88220732d2",
-      "cfg_key": "zh-CN-YunjianNeural|1.0|1.0",
-      "engine": "http",
-      "audio_format": "mp3",
-      "duration_sec": 79.632,
-      "audio_frames": 2389,
-      "audioSrc": "data/20261225/audio/lhbfp_07.mp3",
-      "audio_file": "seg_07.mp3",
-      "cues": [
-        {
-          "text": "综合来看，12月25日龙虎榜数据显示",
-          "raw": "综合来看，12月25日龙虎榜数据显示，",
-          "start_frame": 0,
-          "end_frame": 123,
-          "weight": 17.7
-        },
-        {
-          "text": "市场情绪方面，市场整体处于快速轮动与分化阶段",
-          "raw": "市场情绪方面，市场整体处于快速轮动与分化阶段。",
-          "start_frame": 123,
-          "end_frame": 274,
-          "weight": 21.7
-        },
-        {
-          "text": "一方面，以启明星辰",
-          "raw": "一方面，以启明星辰、",
-          "start_frame": 274,
-          "end_frame": 334,
-          "weight": 8.7
-        },
-        {
-          "text": "华宏科技、三川智慧为代表的龙头个股受到资金追捧",
-          "raw": "华宏科技、三川智慧为代表的龙头个股受到资金追捧，",
-          "start_frame": 334,
-          "end_frame": 492,
-          "weight": 22.7
-        },
-        {
-          "text": "封板或大涨上榜",
-          "raw": "封板或大涨上榜；",
-          "start_frame": 492,
-          "end_frame": 543,
-          "weight": 7.35
-        },
-        {
-          "text": "另一方面，前期强势股如东方海洋",
-          "raw": "另一方面，前期强势股如东方海洋、",
-          "start_frame": 543,
-          "end_frame": 645,
-          "weight": 14.7
-        },
-        {
-          "text": "九安医疗、海能达",
-          "raw": "九安医疗、海能达、",
-          "start_frame": 645,
-          "end_frame": 698,
-          "weight": 7.7
-        },
-        {
-          "text": "视涯科技等遭遇资金出逃",
-          "raw": "视涯科技等遭遇资金出逃，",
-          "start_frame": 698,
-          "end_frame": 777,
-          "weight": 11.35
-        },
-        {
-          "text": "个股分歧加剧，市场高位风险偏好下降",
-          "raw": "个股分歧加剧，市场高位风险偏好下降。",
-          "start_frame": 777,
-          "end_frame": 893,
-          "weight": 16.7
-        },
-        {
-          "text": "资金结构方面，机构席位在科技与网安板块（如启明星辰",
-          "raw": "资金结构方面，机构席位在科技与网安板块（如启明星辰、",
-          "start_frame": 893,
-          "end_frame": 1060,
-          "weight": 24.05
-        },
-        {
-          "text": "常山北明、吉大正元）维持较强的买入意愿",
-          "raw": "常山北明、吉大正元）维持较强的买入意愿，",
-          "start_frame": 1060,
-          "end_frame": 1185,
-          "weight": 18.05
-        },
-        {
-          "text": "同时在部分深度调整的标的上出现流出",
-          "raw": "同时在部分深度调整的标的上出现流出；",
-          "start_frame": 1185,
-          "end_frame": 1306,
-          "weight": 17.35
-        },
-        {
-          "text": "游资席位表现活跃",
-          "raw": "游资席位表现活跃，",
-          "start_frame": 1306,
-          "end_frame": 1364,
-          "weight": 8.35
-        },
-        {
-          "text": "围绕网络安全、高换手题材股及顺风品种快进快出",
-          "raw": "围绕网络安全、高换手题材股及顺风品种快进快出，",
-          "start_frame": 1364,
-          "end_frame": 1515,
-          "weight": 21.7
-        },
-        {
-          "text": "协同作战特征显著",
-          "raw": "协同作战特征显著。",
-          "start_frame": 1515,
-          "end_frame": 1573,
-          "weight": 8.35
-        },
-        {
-          "text": "主要战场方面，资金主要集中在网络安全",
-          "raw": "主要战场方面，资金主要集中在网络安全、",
-          "start_frame": 1573,
-          "end_frame": 1696,
-          "weight": 17.7
-        },
-        {
-          "text": "自主可控、信息技术以及部分高换手次新与精选题材股中",
-          "raw": "自主可控、信息技术以及部分高换手次新与精选题材股中。",
-          "start_frame": 1696,
-          "end_frame": 1867,
-          "weight": 24.7
-        },
-        {
-          "text": "资金追捧的龙头包括启明星辰、华宏科技、三川智慧",
-          "raw": "资金追捧的龙头包括启明星辰、华宏科技、三川智慧；",
-          "start_frame": 1867,
-          "end_frame": 2020,
-          "weight": 22.05
-        },
-        {
-          "text": "资金剧烈出逃的包括东方海洋",
-          "raw": "资金剧烈出逃的包括东方海洋、",
-          "start_frame": 2020,
-          "end_frame": 2113,
-          "weight": 13.35
-        },
-        {
-          "text": "九安医疗、海能达",
-          "raw": "九安医疗、海能达、",
-          "start_frame": 2113,
-          "end_frame": 2166,
-          "weight": 7.7
-        },
-        {
-          "text": "视涯科技。盘前催化的稀土永磁与固态电池板块",
-          "raw": "视涯科技。盘前催化的稀土永磁与固态电池板块，",
-          "start_frame": 2166,
-          "end_frame": 2310,
-          "weight": 20.7
-        },
-        {
-          "text": "当日亦在资金流向中体现",
-          "raw": "当日亦在资金流向中体现。",
-          "start_frame": 2310,
-          "end_frame": 2389,
-          "weight": 11.35
-        }
-      ],
-      "index": 19
-    },
-    {
       "kind": "sentiment",
       "chapter": "市场情绪判断",
       "part": "",
@@ -1842,7 +1660,7 @@
           "weight": 7.35
         }
       ],
-      "index": 20
+      "index": 19
     },
     {
       "kind": "intraday",
@@ -1943,7 +1761,7 @@
           "weight": 13.7
         }
       ],
-      "index": 21
+      "index": 20
     },
     {
       "kind": "kline",
@@ -2037,7 +1855,7 @@
           "weight": 17.35
         }
       ],
-      "index": 22
+      "index": 21
     },
     {
       "kind": "outlook",
@@ -2222,7 +2040,7 @@
           "weight": 8.35
         }
       ],
-      "index": 23
+      "index": 22
     },
     {
       "kind": "closing",
@@ -2362,7 +2180,7 @@
           "weight": 13.35
         }
       ],
-      "index": 24
+      "index": 23
     },
     {
       "kind": "index",
@@ -2449,7 +2267,7 @@
       "module": "pmfp",
       "localIndex": 0,
       "audioSrc": "data/20261225/audio/pmfp_00.mp3",
-      "index": 25
+      "index": 24
     },
     {
       "kind": "resonance",
@@ -2529,7 +2347,7 @@
       "module": "pmfp",
       "localIndex": 1,
       "audioSrc": "data/20261225/audio/pmfp_01.mp3",
-      "index": 26
+      "index": 25
     },
     {
       "kind": "news",
@@ -2623,7 +2441,7 @@
       "module": "pmfp",
       "localIndex": 2,
       "audioSrc": "data/20261225/audio/pmfp_02.mp3",
-      "index": 27
+      "index": 26
     },
     {
       "kind": "sector",
@@ -2850,7 +2668,7 @@
       "module": "pmfp",
       "localIndex": 3,
       "audioSrc": "data/20261225/audio/pmfp_03.mp3",
-      "index": 28
+      "index": 27
     },
     {
       "kind": "ladder",
@@ -2937,7 +2755,7 @@
       "module": "pmfp",
       "localIndex": 4,
       "audioSrc": "data/20261225/audio/pmfp_04.mp3",
-      "index": 29
+      "index": 28
     },
     {
       "kind": "movers",
@@ -3025,7 +2843,7 @@
       "module": "pmfp",
       "localIndex": 5,
       "audioSrc": "data/20261225/audio/pmfp_05.mp3",
-      "index": 30
+      "index": 29
     },
     {
       "kind": "closing",
@@ -3089,7 +2907,7 @@
       "module": "pmfp",
       "localIndex": 6,
       "audioSrc": "data/20261225/audio/pmfp_06.mp3",
-      "index": 31
+      "index": 30
     }
   ]
 }

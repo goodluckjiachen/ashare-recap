@@ -1,7 +1,7 @@
 {
   "date": "20261225",
   "title": "12月25日 A 股复盘",
-  "durationInFrames": 31369,
+  "durationInFrames": 28932,
   "fps": 30,
   "width": 1920,
   "height": 1080,
@@ -37,16 +37,16 @@
       "no": 4,
       "name": "龙虎榜复盘",
       "startFrame": 15518,
-      "endFrame": 23585,
+      "endFrame": 21148,
       "voiceStart": 15518
     },
     {
       "id": "zjzhw",
       "no": 5,
       "name": "总结展望",
-      "startFrame": 23615,
-      "endFrame": 31369,
-      "voiceStart": 23615
+      "startFrame": 21178,
+      "endFrame": 28932,
+      "voiceStart": 21178
     }
   ],
   "segments": [
@@ -1824,159 +1824,6 @@
     },
     {
       "index": 26,
-      "kind": "closing",
-      "chapter": "收尾",
-      "title": "收尾",
-      "part": "",
-      "narration": "综合来看，12月25日龙虎榜数据显示，市场情绪方面，市场整体处于快速轮动与分化阶段。一方面，以启明星辰、华宏科技、三川智慧为代表的龙头个股受到资金追捧，封板或大涨上榜；另一方面，前期强势股如东方海洋、九安医疗、海能达、视涯科技等遭遇资金出逃，个股分歧加剧，市场高位风险偏好下降。资金结构方面，机构席位在科技与网安板块（如启明星辰、常山北明、吉大正元）维持较强的买入意愿，同时在部分深度调整的标的上出现流出；游资席位表现活跃，围绕网络安全、高换手题材股及顺风品种快进快出，协同作战特征显著。主要战场方面，资金主要集中在网络安全、自主可控、信息技术以及部分高换手次新与精选题材股中。资金追捧的龙头包括启明星辰、华宏科技、三川智慧；资金剧烈出逃的包括东方海洋、九安医疗、海能达、视涯科技。盘前催化的稀土永磁与固态电池板块，当日亦在资金流向中体现。",
-      "view": "overview",
-      "focus": {
-        "mode": "cards"
-      },
-      "audioFile": "seg_07.mp3",
-      "audioSrc": "data/20261225/audio/lhbfp_07.mp3",
-      "voiceStart": 21151,
-      "audioFrames": 2389,
-      "durationFrames": 2389,
-      "cues": [
-        {
-          "text": "综合来看，12月25日龙虎榜数据显示",
-          "raw": "综合来看，12月25日龙虎榜数据显示，",
-          "startFrame": 0,
-          "endFrame": 123
-        },
-        {
-          "text": "市场情绪方面，市场整体处于快速轮动与分化阶段",
-          "raw": "市场情绪方面，市场整体处于快速轮动与分化阶段。",
-          "startFrame": 123,
-          "endFrame": 274
-        },
-        {
-          "text": "一方面，以启明星辰",
-          "raw": "一方面，以启明星辰、",
-          "startFrame": 274,
-          "endFrame": 334
-        },
-        {
-          "text": "华宏科技、三川智慧为代表的龙头个股受到资金追捧",
-          "raw": "华宏科技、三川智慧为代表的龙头个股受到资金追捧，",
-          "startFrame": 334,
-          "endFrame": 492
-        },
-        {
-          "text": "封板或大涨上榜",
-          "raw": "封板或大涨上榜；",
-          "startFrame": 492,
-          "endFrame": 543
-        },
-        {
-          "text": "另一方面，前期强势股如东方海洋",
-          "raw": "另一方面，前期强势股如东方海洋、",
-          "startFrame": 543,
-          "endFrame": 645
-        },
-        {
-          "text": "九安医疗、海能达",
-          "raw": "九安医疗、海能达、",
-          "startFrame": 645,
-          "endFrame": 698
-        },
-        {
-          "text": "视涯科技等遭遇资金出逃",
-          "raw": "视涯科技等遭遇资金出逃，",
-          "startFrame": 698,
-          "endFrame": 777
-        },
-        {
-          "text": "个股分歧加剧，市场高位风险偏好下降",
-          "raw": "个股分歧加剧，市场高位风险偏好下降。",
-          "startFrame": 777,
-          "endFrame": 893
-        },
-        {
-          "text": "资金结构方面，机构席位在科技与网安板块（如启明星辰",
-          "raw": "资金结构方面，机构席位在科技与网安板块（如启明星辰、",
-          "startFrame": 893,
-          "endFrame": 1060
-        },
-        {
-          "text": "常山北明、吉大正元）维持较强的买入意愿",
-          "raw": "常山北明、吉大正元）维持较强的买入意愿，",
-          "startFrame": 1060,
-          "endFrame": 1185
-        },
-        {
-          "text": "同时在部分深度调整的标的上出现流出",
-          "raw": "同时在部分深度调整的标的上出现流出；",
-          "startFrame": 1185,
-          "endFrame": 1306
-        },
-        {
-          "text": "游资席位表现活跃",
-          "raw": "游资席位表现活跃，",
-          "startFrame": 1306,
-          "endFrame": 1364
-        },
-        {
-          "text": "围绕网络安全、高换手题材股及顺风品种快进快出",
-          "raw": "围绕网络安全、高换手题材股及顺风品种快进快出，",
-          "startFrame": 1364,
-          "endFrame": 1515
-        },
-        {
-          "text": "协同作战特征显著",
-          "raw": "协同作战特征显著。",
-          "startFrame": 1515,
-          "endFrame": 1573
-        },
-        {
-          "text": "主要战场方面，资金主要集中在网络安全",
-          "raw": "主要战场方面，资金主要集中在网络安全、",
-          "startFrame": 1573,
-          "endFrame": 1696
-        },
-        {
-          "text": "自主可控、信息技术以及部分高换手次新与精选题材股中",
-          "raw": "自主可控、信息技术以及部分高换手次新与精选题材股中。",
-          "startFrame": 1696,
-          "endFrame": 1867
-        },
-        {
-          "text": "资金追捧的龙头包括启明星辰、华宏科技、三川智慧",
-          "raw": "资金追捧的龙头包括启明星辰、华宏科技、三川智慧；",
-          "startFrame": 1867,
-          "endFrame": 2020
-        },
-        {
-          "text": "资金剧烈出逃的包括东方海洋",
-          "raw": "资金剧烈出逃的包括东方海洋、",
-          "startFrame": 2020,
-          "endFrame": 2113
-        },
-        {
-          "text": "九安医疗、海能达",
-          "raw": "九安医疗、海能达、",
-          "startFrame": 2113,
-          "endFrame": 2166
-        },
-        {
-          "text": "视涯科技。盘前催化的稀土永磁与固态电池板块",
-          "raw": "视涯科技。盘前催化的稀土永磁与固态电池板块，",
-          "startFrame": 2166,
-          "endFrame": 2310
-        },
-        {
-          "text": "当日亦在资金流向中体现",
-          "raw": "当日亦在资金流向中体现。",
-          "startFrame": 2310,
-          "endFrame": 2389
-        }
-      ],
-      "module": "lhbfp",
-      "localIndex": 7
-    },
-    {
-      "index": 27,
       "kind": "sentiment",
       "chapter": "市场情绪判断",
       "title": "市场情绪判断",
@@ -1988,7 +1835,7 @@
       },
       "audioFile": "seg_00.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_00.mp3",
-      "voiceStart": 23615,
+      "voiceStart": 21178,
       "audioFrames": 2338,
       "durationFrames": 2338,
       "cues": [
@@ -2165,7 +2012,7 @@
       "localIndex": 0
     },
     {
-      "index": 28,
+      "index": 27,
       "kind": "intraday",
       "chapter": "上证指数分时",
       "title": "上证指数分时",
@@ -2177,7 +2024,7 @@
       },
       "audioFile": "seg_01.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_01.mp3",
-      "voiceStart": 26001,
+      "voiceStart": 23564,
       "audioFrames": 874,
       "durationFrames": 874,
       "cues": [
@@ -2246,7 +2093,7 @@
       "localIndex": 1
     },
     {
-      "index": 29,
+      "index": 28,
       "kind": "kline",
       "chapter": "上证指数日K",
       "title": "上证指数日K",
@@ -2258,7 +2105,7 @@
       },
       "audioFile": "seg_02.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_02.mp3",
-      "voiceStart": 26923,
+      "voiceStart": 24486,
       "audioFrames": 820,
       "durationFrames": 820,
       "cues": [
@@ -2321,7 +2168,7 @@
       "localIndex": 2
     },
     {
-      "index": 30,
+      "index": 29,
       "kind": "outlook",
       "chapter": "后市结构与方向",
       "title": "后市结构与方向",
@@ -2333,7 +2180,7 @@
       },
       "audioFile": "seg_03.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_03.mp3",
-      "voiceStart": 27791,
+      "voiceStart": 25354,
       "audioFrames": 1986,
       "durationFrames": 1986,
       "cues": [
@@ -2474,7 +2321,7 @@
       "localIndex": 3
     },
     {
-      "index": 31,
+      "index": 30,
       "kind": "closing",
       "chapter": "收尾",
       "title": "收尾",
@@ -2486,7 +2333,7 @@
       },
       "audioFile": "seg_04.mp3",
       "audioSrc": "data/20261225/audio/zjzhw_04.mp3",
-      "voiceStart": 29825,
+      "voiceStart": 27388,
       "audioFrames": 1499,
       "durationFrames": 1499,
       "cues": [
@@ -2745,41 +2592,41 @@
     {
       "fromIndex": 0,
       "toIndex": 1,
-      "holdStart": 25953,
-      "scrollStart": 25977,
-      "scrollEnd": 25995,
-      "settleEnd": 26001,
-      "nextStart": 26001,
+      "holdStart": 23516,
+      "scrollStart": 23540,
+      "scrollEnd": 23558,
+      "settleEnd": 23564,
+      "nextStart": 23564,
       "module": "zjzhw"
     },
     {
       "fromIndex": 1,
       "toIndex": 2,
-      "holdStart": 26875,
-      "scrollStart": 26899,
-      "scrollEnd": 26917,
-      "settleEnd": 26923,
-      "nextStart": 26923,
+      "holdStart": 24438,
+      "scrollStart": 24462,
+      "scrollEnd": 24480,
+      "settleEnd": 24486,
+      "nextStart": 24486,
       "module": "zjzhw"
     },
     {
       "fromIndex": 2,
       "toIndex": 3,
-      "holdStart": 27743,
-      "scrollStart": 27767,
-      "scrollEnd": 27785,
-      "settleEnd": 27791,
-      "nextStart": 27791,
+      "holdStart": 25306,
+      "scrollStart": 25330,
+      "scrollEnd": 25348,
+      "settleEnd": 25354,
+      "nextStart": 25354,
       "module": "zjzhw"
     },
     {
       "fromIndex": 3,
       "toIndex": 4,
-      "holdStart": 29777,
-      "scrollStart": 29801,
-      "scrollEnd": 29819,
-      "settleEnd": 29825,
-      "nextStart": 29825,
+      "holdStart": 27340,
+      "scrollStart": 27364,
+      "scrollEnd": 27382,
+      "settleEnd": 27388,
+      "nextStart": 27388,
       "module": "zjzhw"
     },
     {
@@ -2840,16 +2687,6 @@
       "scrollEnd": 20621,
       "settleEnd": 20627,
       "nextStart": 20627,
-      "module": "lhbfp"
-    },
-    {
-      "fromIndex": 6,
-      "toIndex": 7,
-      "holdStart": 21103,
-      "scrollStart": 21127,
-      "scrollEnd": 21145,
-      "settleEnd": 21151,
-      "nextStart": 21151,
       "module": "lhbfp"
     }
   ],
@@ -11427,15 +11264,15 @@
       "unit": 4,
       "frames": [
         15518,
-        23615
+        21178
       ],
       "content": "lhbfp"
     },
     {
       "unit": 5,
       "frames": [
-        23615,
-        31369
+        21178,
+        28932
       ],
       "content": "zjzhw"
     }
@@ -11465,14 +11302,14 @@
     {
       "module": "lhbfp",
       "startFrame": 15488,
-      "endFrame": 23585,
+      "endFrame": 21148,
       "lead": 30,
-      "len": 8097
+      "len": 5660
     },
     {
       "module": "zjzhw",
-      "startFrame": 23585,
-      "endFrame": 31369,
+      "startFrame": 21148,
+      "endFrame": 28932,
       "lead": 30,
       "len": 7784
     }
@@ -11491,5 +11328,5 @@
   "cardLead": 24,
   "cardTail": 24,
   "cardFade": 12,
-  "generatedAt": "2027-01-01T17:42:04+08:00"
+  "generatedAt": "2027-01-01T17:49:01+08:00"
 }
