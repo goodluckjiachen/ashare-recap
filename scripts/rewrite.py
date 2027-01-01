@@ -19,6 +19,8 @@ from __future__ import annotations
 
 import argparse
 import re
+import sys
+from pathlib import Path
 
 from common import (
     MODULES,
@@ -35,6 +37,10 @@ from common import (
     strip_tone_words,
     write_json,
 )
+
+# 盘面复盘揭示触发词推导（共享模块；放在 common 导入之后，避免 common 模块名冲突）
+sys.path.append(str(Path(__file__).resolve().parent.parent / "modules" / "pmfp" / "scripts"))
+import reveal_triggers as rt  # noqa: E402
 
 FORBIDDEN = (
     "明日", "有望", "或将", "建议", "可博弈", "可关注", "需回避", "可介入",
@@ -61,10 +67,7 @@ REQUIRED_TRIGGERS = {
     ("zjzhw", "kline"): ("上证指数",),
     ("zjzhw", "outlook"): ("后市资金结构", "短线策略", "中线策略"),
     ("zjzhw", "closing"): ("综合来看", "今天的复盘就到这里"),
-    # pmfp（盘面复盘）各段揭示触发词：与 build_timeline.py 的 cue 对齐保持一致
-    ("pmfp", "index"): ("开盘", "最高", "下杀", "横盘", "下探", "最低", "托盘", "回落", "形态定性"),
-    ("pmfp", "news"): ("人民日报", "台积电", "丰田", "财政部", "欧线集运", "核心逻辑链",
-                       "冲高诱多", "获利盘", "杀跌", "探底", "宽基", "回落"),
+    # pmfp（盘面复盘）各段揭示触发词由 pmfp_required_triggers 按当日 views.json 动态推导
 }
 
 
@@ -76,21 +79,17 @@ def _pmfp_views(date: str) -> dict:
 
 
 def pmfp_required_triggers(date: str, kind: str) -> tuple[str, ...]:
-    """pmfp 段揭示触发词（数据驱动：共振板块名 / 板块复盘板块+点名个股 / 连板阶段+跌停个股）。"""
+    """pmfp 段揭示触发词（数据驱动：指数波段/点位、共振板块名、新闻主体+链路节点、
+    板块复盘板块+点名个股、连板阶段+跌停个股，全部按当日 views.json 推导）。"""
+    views = _pmfp_views(date)
+    if kind == "index":
+        return tuple(rt.index_triggers(views))
+    if kind == "news":
+        return tuple(rt.news_triggers(views))
     if kind == "resonance":
-        res = ((_pmfp_views(date).get("monitor") or {}).get("resonance") or {})
-        out = []
-        for side in ("strong", "weak"):
-            for item in res.get(side) or []:
-                base = str(item.get("name", "")).split("/")[0].strip()
-                for suf in ("概念", "板块", "行业"):
-                    if base.endswith(suf) and len(base) > len(suf) + 1:
-                        base = base[:-len(suf)]
-                if base:
-                    out.append(base)
-        return tuple(out) or ("稀土永磁", "电池", "大金融", "机器人", "半导体", "AI应用", "房地产")
+        return tuple(rt.resonance_triggers(views))
     if kind == "sector":
-        boards = ((_pmfp_views(date).get("monitor") or {}).get("boards") or [])
+        boards = ((views.get("monitor") or {}).get("boards") or [])
         out = []
         for bd in boards:
             if bd.get("plate"):
@@ -100,15 +99,7 @@ def pmfp_required_triggers(date: str, kind: str) -> tuple[str, ...]:
                     out.append(str(st["name"]))
         return tuple(out)
     if kind == "ladder":
-        ladder = ((_pmfp_views(date).get("jinji") or {}).get("ladder") or {})
-        out = ["连板家数", "连板高度"]
-        for r in ladder.get("rows") or []:
-            out.append({"3进4": "四板", "2进3": "三板", "1进2": "二板", "首板": "首板"}
-                       .get(r.get("stage"), str(r.get("stage", ""))))
-        out += ["首板封板率", "跌停"]
-        out += [str(s["name"]) for s in ladder.get("stocks") or []
-                if s.get("kind") == "failDown" and s.get("name")]
-        return tuple(out)
+        return tuple(rt.ladder_triggers(views))
     return ()
 
 

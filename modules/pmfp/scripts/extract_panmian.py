@@ -134,11 +134,13 @@ def main() -> int:
             "prev5Vol": m.group(5),
             "volRatio": m.group(6),
         })
-    mshape = re.search(r"上证指数形态定性[：:]\s*典型的?[“\"]([^“”\"]+)[”\"]\s*形态[。.]?\s*(.*)", sec1_text)
-    shape = (
-        {"label": mshape.group(1).strip(), "desc": (mshape.group(2) or "").strip()}
-        if mshape else {"label": "", "desc": ""}
-    )
+    mshape = re.search(r"上证指数形态定性[：:]\s*(?:典型的?)?[“\"]([^“”\"]+)[”\"](.*)", sec1_text)
+    if mshape:
+        _desc = (mshape.group(2) or "").strip()
+        _desc = re.sub(r"^形态[。.]?\s*", "", _desc).strip("，。. ")
+        shape = {"label": mshape.group(1).strip(), "desc": _desc}
+    else:
+        shape = {"label": "", "desc": ""}
 
     # 二、板块联动（强势/弱势）
     s3 = find_section(panzh, "三、板块内代表性异动")

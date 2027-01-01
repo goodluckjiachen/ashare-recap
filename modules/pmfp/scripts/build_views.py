@@ -31,6 +31,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA_DIR, data_dir, normalize_date, setup_stdio, write_json  # noqa: E402
+import reveal_triggers as rt  # noqa: E402
 
 
 # ---------------- 常量（与源程序 StockMonitorTab.vue 一致） ----------------
@@ -172,7 +173,7 @@ def short_title(title: str) -> str:
         return t
     head = next((s for s in _SUBJECTS if s in t), '')
     if not head:
-        head = t[:4]
+        head = rt.news_trigger_from_title(t)
     kw = next((k for k in _KEYS if k in t), '')
     if kw in ('涨', '跌', '大跌', '大涨'):
         pct = re.search(r'(-?\d+(?:\.\d+)?)%', t)
@@ -374,35 +375,30 @@ def build_monitor(archive, panmian, date, b, prev_archive=None):
     }
 
 
-# 核心逻辑链的展示文案（panzh.txt「五、全天总结 · 核心逻辑链条」原文拆分到 6 节点，
-# 每节点按语义提炼成 标题 + 关键数据；原文保留在 text 字段可溯源）。
-CHAIN_DISPLAY = [
-    ('冲高诱多', '09:39 摸全天高点 3598.28 点'),
-    ('获利盘密集抛售', '机器人 / 半导体 / AI应用'),
-    ('地产科技链全线杀跌', '共振杀跌'),
-    ('指数加速探底', '13:47 见全天最低 3556.00 点'),
-    ('宽基ETF爆量接盘', '科创50ETF 等尾盘反抽'),
-    ('跟风不足再度回落', '收跌 0.72%'),
-]
-
-# 板块复盘段选板块/选个股（规则一/规则二）见下方 select_boards/select_board_stocks：
-# 不再写死板块与点名个股，由 archive/prev_archive 数据按规则推导。
+def _chain_display(raw: str) -> tuple[str, str]:
+    """链路节点原文 → (标题, 关键数据)：括号外为标题、括号内为数据（无括号则仅标题）。"""
+    s = raw.strip().rstrip('。')
+    m = re.match(r'^(.*?)[（(]([^（）()]*)[）)]\s*$', s)
+    if m:
+        return m.group(1).strip(), m.group(2).strip()
+    return s, ''
 
 
 def build_logic(panmian):
     """全天核心逻辑链（panzh.txt「五、全天总结 · 核心逻辑链条」）→ 链路图节点。
 
-    chain 原文按 '→' 拆成 6 节点；title/detail 用 CHAIN_DISPLAY 提炼展示，
-    text 保留节点原文（可溯源）。reveal/chainSplit 由 build_timeline.py 按 cue 注入。
+    chain 原文按 '→' 拆分（节点数按当日实际数量，不固定 6 个）；
+    title/detail 从节点原文动态提炼，text 保留节点原文（可溯源）。
+    reveal/chainSplit 由 build_timeline.py 按 cue 注入。
     """
     chain = (panmian.get('summary') or {}).get('chain') or ''
     nodes = [n.strip() for n in re.split(r'→', chain) if n.strip()]
     out = []
-    for i, raw in enumerate(nodes):
-        disp = CHAIN_DISPLAY[i] if i < len(CHAIN_DISPLAY) else ('', '')
+    for raw in nodes:
+        title, detail = _chain_display(raw)
         out.append({
-            'title': disp[0],
-            'detail': disp[1],
+            'title': title,
+            'detail': detail,
             'text': raw.rstrip('。'),
         })
     return {
@@ -898,6 +894,7 @@ def build_news(panmian, b, date):
             'time': t,
             'title': n['title'],
             'short': short_title(n['title']),
+            'trigger': rt.news_trigger_from_title(n['title']),
             'impact': n.get('impact', ''),
             'x': x,
             'inWindow': VIEWPORT_MIN_X <= x <= VIEWPORT_MAX_X,

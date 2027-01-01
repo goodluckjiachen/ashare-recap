@@ -50,12 +50,12 @@ A.【盘前纪要原文】：视频画面中滚动展示的文档，也是解说
 B.【当日复盘文件】：包含当日真实收盘数据、盘中表现和“实盘对比”，只用于判断A中哪些盘前内容与当日盘面最相关（把判断依据写进 why_selected），不得作为解说词的事实来源。
 
 严格遵守以下规则：
-1. opening.text 基于A中“一、大势与宏观”的“上一交易日（…”段概括核心意思，不要求逐字照念：必须保留“上一交易日（12月24日）”开头的日期与成交额、涨跌停家数、炸板率、连板高度、缩量修复阶段等关键信息；三大指数具体点位与涨跌幅等次要精确数字可概括为“三大指数收盘上涨/涨跌互现”等，不得逐点罗列；只概括该段本身，不要把当日（12月25日）MLF、监管稳市等其它段落内容写进 opening；不得编造任何数字或与原文无关的内容，不得引用B。
+1. opening.text 基于A中“一、大势与宏观”的“上一交易日（…”或“昨日（…”段概括核心意思，不要求逐字照念：必须保留该段开头的日期（沿用原文“上一交易日（…”或“昨日（…”表述）与成交额、涨跌停家数、炸板率、连板高度等关键信息；三大指数具体点位与涨跌幅等次要精确数字可概括为“三大指数收盘上涨/涨跌互现”等，不得逐点罗列；只概括该段本身，不要把其它段落内容写进 opening；不得编造任何数字或与原文无关的内容，不得引用B。
 2. 指数表述规则（贯穿 opening 与所有 sections 的 narration）：只有“上证指数”允许报具体点位（如“上证指数收报3583.72点”），而且不是必须，按语义需要才报；其它任何指数（深证成指、创业板指、道指、纳指、标普500、恒生、日经225、KOSPI 等）**一律不报具体点位**；描述涨跌一律优先使用方向词“大涨/上涨/微涨/持平/微跌/下跌/大跌”，只有需要特别强调某个涨幅时才读涨幅百分比（例如“金龙指数大涨2.03%”）。
 2b. 美股/日韩（国际市场）段：默认只报方向词（上涨/微涨/大涨/持平/下跌/微跌/大跌/高开高走/高开低走/高开震荡/低开高走/低开低走/低开震荡），不逐点念具体指数点位或涨跌幅百分比；仅当某个数据需要特别强调时才读（且最多保留 1 个，如“中国金龙指数大涨2.03%”）。
 3. sections 顺序固定为：
    （1）可选：0 到 3 个“盘前”新闻主题，只能从A的“二、重大产业与政策”里选**当日对盘面有影响**的新闻（依据B判断，把依据写进 why_selected），每个主题对应A中该新闻的原文段落；若当日没有对盘面有影响的重大产业政策新闻，则**省略**这一部分、不要硬凑；若存在，则**第一段**的 title 必须以“盘前”开头（如“盘前要闻”“盘前焦点”），且该段 narration 也**必须以“盘前”二字开头**（如“盘前，央行……”），确保“盘前”二字在标题与正文中都出现；
-   （2）必有：A中“四、国际市场与商品”的美股段落、日韩股市段落、原油/黄金商品段落，各一段；
+   （2）必有：A中“四、国际市场与商品”下实际存在的各个编号子节（如日韩股市、隔夜美股、商品（原油/黄金）等，以A原文实际有的子节为准），各一段；
    （3）必有：A中“五、地缘政治风险”的地缘政治段落，一段。
    不得解说“三、公司与个股”内容；不得省略、合并或替换上述必有段落；不得用B的内容替换。
 4. 每段字段要求：
@@ -170,15 +170,15 @@ def analyze_panqian(text: str) -> dict:
         if re.match(r"^\*\*.+\*\*$", line) and not sub_re.match(raw):
             cur_sub = None
 
-    # opening paragraph: first line starting with 上一交易日
+    # opening paragraph: first line starting with 上一交易日 / 昨日
     opening = None
     for idx, raw in enumerate(lines, start=1):
         s = raw.strip()
-        if s.startswith("上一交易日"):
+        if s.startswith("上一交易日") or s.startswith("昨日"):
             opening = {"line": idx, "text": s}
             break
     if opening is None:
-        raise RuntimeError("未在盘前纪要中找到以“上一交易日”开头的段落")
+        raise RuntimeError("未在盘前纪要中找到以“上一交易日”或“昨日”开头的段落")
 
     mandatory = []
     for d in MANDATORY_DEFS:
@@ -212,7 +212,7 @@ def analyze_panqian(text: str) -> dict:
             if found:
                 break
         # 回退：匹配 H1 级标题（正文直接在 H1 下、无编号子节，如“五、地缘政治风险”）
-        if not found:
+        if not found and d["key"] == "geopolitics":
             for hb in h1_blocks:
                 h_clean = strip_md_bold(hb["heading"])
                 if not any(kw in h_clean for kw in d["keywords"]):
@@ -242,6 +242,9 @@ def analyze_panqian(text: str) -> dict:
                 }
                 break
         if not found:
+            # 商品（原油/黄金）子节并非每日都有：缺失时跳过；其余必讲段落缺失仍报错
+            if d["key"] == "commodity":
+                continue
             raise RuntimeError(f"未在盘前纪要中找到必讲段落：{d['label']}")
         mandatory.append(found)
     return {"lines": lines, "opening": opening, "mandatory": mandatory, "subs": subs}
@@ -312,9 +315,9 @@ def validate_opening(llm_opening: str, source_text: str) -> list[str]:
     的MLF/监管稳市等其它段落内容。
     """
     errs: list[str] = []
-    if not llm_opening.startswith("上一交易日（"):
+    if not (llm_opening.startswith("上一交易日（") or llm_opening.startswith("昨日（")):
         errs.append(
-            "opening.text 必须以“上一交易日（…）”开头（沿用原文日期表述），不要改写开头。"
+            "opening.text 必须以“上一交易日（…）”或“昨日（…）”开头（沿用原文日期表述），不要改写开头。"
         )
     n = count_cn_chars(llm_opening)
     if not (25 <= n <= 175):
@@ -327,13 +330,13 @@ def validate_opening(llm_opening: str, source_text: str) -> list[str]:
         errs.append(
             "opening.text 需保留至少一项关键信息（成交额万亿元/亿元、涨停、跌停、炸板、连板、缩量、修复）。"
         )
-    # 括号内是日期，允许自然书写；其余数字必须能在“上一交易日”段本身溯源
-    body = re.sub(r"^上一交易日（[^）]*）", "", llm_opening)
+    # 括号内是日期，允许自然书写；其余数字必须能在“上一交易日/昨日”段本身溯源
+    body = re.sub(r"^(?:上一交易日|昨日)（[^）]*）", "", llm_opening)
     miss = check_numbers(body, source_text)
     if miss:
         errs.append(
-            f"opening.text 出现“上一交易日”段没有的数字 {miss}，只能概括该段内容；"
-            "不要把当日（12月25日）MLF、监管稳市等其它段落内容写进 opening。"
+            f"opening.text 出现“上一交易日/昨日”段没有的数字 {miss}，只能概括该段内容；"
+            "不要把其它段落内容写进 opening。"
         )
     adv = check_advice(llm_opening)
     if adv:
@@ -638,8 +641,8 @@ def main() -> int:
         + review
         + "\n【当日复盘文件结束】\n\n"
         + "请严格按系统规则输出 JSON：sections = 可选 0—3 个“盘前”新闻主题（仅取“二、重大产业与政策”中当日对盘面有影响的新闻，"
-        + "若无则省略）+ 必有 美股 + 日韩股市 + 商品（原油/黄金）+ 地缘政治；"
-        + "opening.text 概括“上一交易日（…”整段核心意思（保留日期与成交额/涨跌停/炸板率/连板高度/缩量修复，"
+        + "若无则省略）+ 必有 A中“四、国际市场与商品”下实际存在的各子节（日韩股市/美股/商品等，按A原文）+ 地缘政治；"
+        + "opening.text 概括“上一交易日（…”或“昨日（…”整段核心意思（保留日期与成交额/涨跌停/炸板率/连板高度，"
         + "三大指数次要点位可概括）；narration 每段 40—90 字、只用A原文信息、只简述新闻本内容、不含任何评论与投资建议；"
         + "不要输出 closing；全篇按规则6 口语化，像跟朋友聊天，只陈述事实不加观点，不要报告/新闻腔；全篇不得出现任何语气词（哈/呢/哦/吧/啊/嘛/呀/啦等），直接收尾。"
     )
@@ -688,7 +691,7 @@ def main() -> int:
             + "\n".join(f"{i + 1}. {e}" for i, e in enumerate(last_errors))
             + "\n\n请逐条修正后，重新输出完整的 JSON 对象（不要解释、不要 Markdown 代码块），"
             "sections = 可选 0—3 个“盘前”新闻主题（仅“二、重大产业与政策”中对盘面有影响的，无则省略）"
-            "+ 必有 美股 + 日韩股市 + 商品（原油/黄金）+ 地缘政治；不要输出 closing。"
+            "+ 必有 A中“四、国际市场与商品”下实际存在的各子节（日韩股市/美股/商品等，按A原文）+ 地缘政治；不要输出 closing。"
         )
         messages.append({"role": "user", "content": feedback})
 

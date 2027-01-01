@@ -13,10 +13,12 @@ narration 只能使用该 source 的数字与事实（check_numbers 逐字校验
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import re
 
 from common import agnes_chat, cfg, data_dir, extract_json_object, normalize_date, read_json, setup_stdio, write_json
+import reveal_triggers as rt
 
 ADVICE_WORDS = [
     "建议买入", "建议卖出", "建议关注", "建议加仓", "建议减仓", "建议持有", "建议配置",
@@ -174,6 +176,75 @@ SECTIONS_DEF = [
 
 CN_NUM = "一二三四五六七八九十"
 _STAGE_CN = {"3进4": "四板", "2进3": "三板", "1进2": "二板", "首板": "首板"}
+
+
+def dynamic_sections(date: str) -> list[dict]:
+    """按当日 views.json 数据动态生成各段 must/hint（通用任意交易日，不写死日期/板块/新闻/个股）。"""
+    defs = copy.deepcopy(SECTIONS_DEF)
+    by_kind = {s["kind"]: s for s in defs}
+    views = read_json(data_dir(date) / "views.json") or {}
+
+    # 指数复盘：波段（按时间）+ 关键点位（最高/最低）+ 形态定性
+    idx_tr = rt.index_triggers(views)
+    if idx_tr:
+        by_kind["index"]["must"] = idx_tr
+        by_kind["index"]["must_re"] = [r"收[^\d]{0,6}\d+\.\d+"]
+        by_kind["index"]["hint"] = (
+            "第一部分·指数复盘。素材只用 panzh.txt「一、上证指数日内波段与形态分析」。"
+            "按时间顺序讲：开盘价、各波段方向与起止点位、关键点位（最高/最低及量比）、收盘点位与涨跌幅，最后说形态定性。"
+            f"必须依次出现这些触发词：{'、'.join(idx_tr)}。"
+            "不要讲个股，不要提深证成指/创业板指/科创50等其它指数，不要讲龙虎榜、涨停跌停家数、压力位支撑位。"
+        )
+
+    # 共振复盘：强势/弱势板块名
+    res_tr = rt.resonance_triggers(views)
+    if res_tr:
+        res = ((views.get("monitor") or {}).get("resonance") or {})
+        strong = [rt.resonance_trigger(x.get("name", "")) for x in (res.get("strong") or []) if x.get("name")]
+        weak = [rt.resonance_trigger(x.get("name", "")) for x in (res.get("weak") or []) if x.get("name")]
+        by_kind["resonance"]["must"] = res_tr
+        by_kind["resonance"]["hint"] = (
+            "第二部分·共振复盘。素材为 panzh.txt「二、板块轮动与指数联动分析」。"
+            f"只讲强势板块（{'、'.join(strong)}）与弱势板块（{'、'.join(weak)}）和指数的联动对比。"
+            "必须提炼精简：不要照念素材原文，不要罗列素材里的个股名单，每个板块一句话说清联动方向和原因即可。"
+            f"必须依次出现这些触发词：{'、'.join(res_tr)}。不要讲日内波段时间点。"
+        )
+
+    # 消息逻辑复盘：当日新闻主体 + 核心逻辑链 + 各链路节点标题
+    logic_order = rt.build_logic_order(views)
+    news_tr = [t for k, _, t in logic_order if k == "news"]
+    chain_tr = [t for k, _, t in logic_order if k == "chain"]
+    if news_tr:
+        by_kind["news"]["must"] = news_tr + ["核心逻辑链"] + chain_tr
+        by_kind["news"]["must_re"] = []
+        by_kind["news"]["hint"] = (
+            "第三部分·消息逻辑复盘。素材为 panzh.txt「四、盘中新闻」和「五、全天总结」。"
+            f"先用口语报时按时间顺序播报 {len(news_tr)} 条盘中新闻，每条必须包含：时间 + 主体 + 新闻要点 + 对市场的影响，影响用简短口语说，不要照念原文。"
+            f"必须依次出现这些新闻主体触发词：{'、'.join(news_tr)}；然后说一句“核心逻辑链”，按链路顺序讲 {len(chain_tr)} 个节点，"
+            f"必须依次出现这些节点触发词：{'、'.join(chain_tr)}。"
+            "新闻里的百分比最多念 3 个，不要念区间。不要讲个股涨停跌停细节。"
+        )
+
+    # 连板复盘：连板家数/连板高度/各板家数/首板封板率/跌停/晋级失败跌停个股
+    lad_tr = rt.ladder_triggers(views)
+    if lad_tr:
+        ladder = ((views.get("jinji") or {}).get("ladder") or {})
+        row_labels = [rt.stage_board_label(str(r.get("stage", ""))) for r in (ladder.get("rows") or [])]
+        fail_names = [str(s.get("name")) for s in (ladder.get("stocks") or [])
+                      if s.get("kind") == "failDown" and s.get("name")]
+        by_kind["ladder"]["must"] = lad_tr
+        fail_txt = ("并把晋级未成反遭跌停的个股逐只点名播报。" if fail_names
+                    else "若无晋级未成反遭跌停个股，则明确说晋级未成反遭跌停0家。")
+        by_kind["ladder"]["hint"] = (
+            "第五部分·连板复盘。素材为 shpan.txt「四、连板股表现分析」+ 涨停晋级标签源数据（见素材末尾）。"
+            "必须按顺序讲到：连板家数*家、较昨日减少/增加*家、连板高度*板、"
+            f"各板家数（{'、'.join(r + '*家' for r in row_labels)}）、"
+            "首板封板率*%（必须照抄素材数字并带百分号）、晋级未成反遭跌停*家，"
+            + fail_txt +
+            f"必须依次出现这些触发词：{'、'.join(lad_tr)}。"
+            "可提晋级成功个股名，但不念任何个股涨跌幅百分比。"
+        )
+    return defs
 
 
 def split_blocks(text: str) -> list[tuple[int, str]]:
@@ -358,8 +429,8 @@ def main() -> int:
         print(f"[script] 已存在 {script_path}（--force 重生成）")
         return 0
 
-    defs = SECTIONS_DEF
-    n_sec = len(SECTIONS_DEF)
+    defs = dynamic_sections(date)
+    n_sec = len(defs)
     n_all = len(defs)
     sources = build_sources(date)
     global_source = (
@@ -389,13 +460,6 @@ def main() -> int:
         "- 禁止\"其一…其二…\"\"首先…其次…\"列点，禁止\"这显示出/这表明\"。\n"
         "- 指数：只有\"上证指数\"能报具体点位；其它指数（深证成指/创业板指/科创50/道指/纳指/标普500/日经225/KOSPI）"
         "一律不报点位，只用方向词（大涨/上涨/微涨/持平/微跌/下跌/大跌）。\n"
-        "- 指数复盘段必须按顺序出现触发词：开盘、最高、下杀、横盘、下探、最低、托盘、回落、形态定性。\n"
-        "- 共振复盘段必须提炼精简、不照念素材，按顺序出现：稀土永磁、电池、大金融、机器人、半导体、AI应用、房地产。\n"
-        "- 消息逻辑复盘段：5 条新闻每条都要带时间、主体、要点和一句对市场的影响，按顺序出现："
-        "人民日报、台积电、丰田、财政部、欧线集运、核心逻辑链、冲高诱多、获利盘、杀跌、探底、宽基、回落。\n"
-        "- 连板复盘段必须按顺序出现：连板家数、连板高度、四板、三板、二板、首板、首板封板率、跌停、"
-        "首开股份、奋达科技、凯迪股份、香山股份、中重科技；必须包含连板家数、较昨日减少/增加家数、"
-        "连板高度、各板家数、首板封板率、晋级未成反遭跌停个股。\n"
         "- 板块复盘、连板复盘、个股复盘三段不念任何个股涨跌幅百分比（百分比只出现在画面表格里，"
         "市场层面如炸板率/封板率/涨停占比可念）；指数复盘最多 1 个百分比，消息逻辑复盘最多 3 个百分比（新闻原文数据），"
         "连板复盘最多 1 个百分比（首板封板率，必须带百分号数字），其它段最多 1 个百分比。\n"

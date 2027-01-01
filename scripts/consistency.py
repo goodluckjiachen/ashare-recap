@@ -172,14 +172,17 @@ def check(date: str) -> dict:
                 vf.setdefault(m, []).append(w)
     add("C8", "盘前/竞价视角合规", not vf, f"命中 {vf or '无'}")
 
-    # C9 揭示触发词保留
-    lh_overview = (read_json(module_data_dir("lhbfp", date) / "views.json") or {}).get("overview") or {}
-    trig = ["市场情绪", "资金结构", "主要战场", "龙头", "出逃"]
-    miss = [t for t in trig if t not in all_text.get("lhbfp", "")]
-    if not miss:
-        add("C9", "lhbfp 揭示触发词保留", True, "全部命中")
+    # C9 揭示触发词保留（龙虎榜收尾段已删除，无收尾则跳过）
+    lh_script = read_json(module_data_dir("lhbfp", date) / "script.json") or {}
+    if not lh_script.get("closing"):
+        add("C9", "lhbfp 揭示触发词保留", True, "无收尾段，跳过")
     else:
-        add("C9", "lhbfp 揭示触发词保留", False, f"缺失 {miss}", fatal=False)
+        trig = ["市场情绪", "资金结构", "主要战场", "龙头", "出逃"]
+        miss = [t for t in trig if t not in all_text.get("lhbfp", "")]
+        if not miss:
+            add("C9", "lhbfp 揭示触发词保留", True, "全部命中")
+        else:
+            add("C9", "lhbfp 揭示触发词保留", False, f"缺失 {miss}", fatal=False)
 
     zj_trig = ["综合来看", "后市资金结构", "短线策略", "中线策略", "上证指数"]
     zmiss = [t for t in zj_trig if t not in all_text.get("zjzhw", "")]

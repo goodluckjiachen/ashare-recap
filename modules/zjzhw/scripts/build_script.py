@@ -113,6 +113,7 @@ def build_sections(views: dict) -> dict:
     risk_str = "；".join(risk_parts) or "—"
     closing = (
         f"{risk_str}。"
+        f"当日涨停{mv('涨停家数')}家、跌停{mv('跌停家数')}家，炸板率{mv('炸板率')}，成交额{mv('成交额')}。"
         f"综合来看，{md}市场情绪呈现{headline}特征，上证指数收于{close_}点，"
         f"较前一交易日{chgword}{fmt(abs(chg))}点（{pct}%），"
         f"后市结构上，{out.get('structure', '')}。"

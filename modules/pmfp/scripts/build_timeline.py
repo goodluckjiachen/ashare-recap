@@ -20,6 +20,7 @@ import sys
 from pathlib import Path
 
 from common import data_dir, normalize_date, public_dir, read_json, setup_stdio, write_json
+import reveal_triggers as rt
 
 FPS = 30
 LEAD = 30        # 开场前停留
@@ -81,9 +82,11 @@ INDEX_REVEAL_ORDER = [
 ]
 
 
-def assign_index_reveals(cues: list[dict], audio_frames: int, n_waves: int) -> tuple[list[float | None], dict, float | None]:
+def assign_index_reveals(cues: list[dict], audio_frames: int,
+                         order: list[tuple], n_waves: int) -> tuple[list[float | None], dict, float | None]:
     """按解说词 cue 给指数复盘段浮层元素分配揭示时机（0-1，相对该段语音窗口）。
 
+    order 由 reveal_triggers.build_index_order(views) 按当日波段/点位时间动态生成。
     返回 (wave_reveals, kp_reveals, shape_reveal)。
     用游标保证单调递增；触发词未命中时按叙事位置在 [0.06, 0.90] 均分兜底。
     """
@@ -92,8 +95,8 @@ def assign_index_reveals(cues: list[dict], audio_frames: int, n_waves: int) -> t
     kps: dict = {}
     shape: float | None = None
     last = 0.0
-    total = len(INDEX_REVEAL_ORDER)
-    for pos, (kind, key, trigger) in enumerate(INDEX_REVEAL_ORDER):
+    total = len(order)
+    for pos, (kind, key, trigger) in enumerate(order):
         t = find(trigger)
         if t is None:
             t = 0.06 + (0.90 - 0.06) * (pos / max(1, total))
@@ -172,11 +175,12 @@ LOGIC_REVEAL_ORDER = [
 ]
 
 
-def assign_logic_reveals(cues: list[dict], audio_frames: int) -> tuple[dict, dict, float | None]:
+def assign_logic_reveals(cues: list[dict], audio_frames: int,
+                         order: list[tuple]) -> tuple[dict, dict, float | None]:
     """按解说词 cue 给消息逻辑复盘段分配揭示时机（0-1，相对该段语音窗口）。
 
+    order 由 reveal_triggers.build_logic_order(views) 按当日新闻/链路节点动态生成。
     返回 (news_reveals: {idx: t}, chain_reveals: {idx: t}, chain_split)。
-    用游标保证单调递增：5 条盘中新闻 → 两幕切换点 → 6 个逻辑链节点。
     触发词未命中时按叙事位置在 [0.06, 0.92] 均分兜底。
     """
     find = make_cue_finder(cues, audio_frames)
@@ -184,8 +188,8 @@ def assign_logic_reveals(cues: list[dict], audio_frames: int) -> tuple[dict, dic
     chain: dict = {}
     split: float | None = None
     last = 0.0
-    total = len(LOGIC_REVEAL_ORDER)
-    for pos, (kind, key, trigger) in enumerate(LOGIC_REVEAL_ORDER):
+    total = len(order)
+    for pos, (kind, key, trigger) in enumerate(order):
         t = find(trigger)
         if t is None:
             t = 0.06 + (0.92 - 0.06) * (pos / max(1, total))
@@ -262,7 +266,7 @@ def build_ladder_order(ladder: dict) -> list[tuple]:
     for r in ladder.get("rows") or []:
         stage = r.get("stage", "")
         if stage:
-            order.append(("row", stage, _STAGE_TRIGGER.get(stage, stage)))
+            order.append(("row", stage, rt.stage_board_label(stage)))
     order += [
         ("item", "sealRate", "封板率"),
         ("item", "failDown", "跌停"),
@@ -390,8 +394,9 @@ def main() -> int:
             index_views = views.get("monitor", {}).get("index") or {}
             if not index_views.get("waves"):
                 continue
+            idx_order = rt.build_index_order(views) or INDEX_REVEAL_ORDER
             waves, kps, shape = assign_index_reveals(
-                seg["cues"], seg["audioFrames"], len(index_views["waves"]))
+                seg["cues"], seg["audioFrames"], idx_order, len(index_views["waves"]))
             for i, r in enumerate(waves):
                 if r is not None:
                     index_views["waves"][i]["reveal"] = round(r, 4)
@@ -419,7 +424,9 @@ def main() -> int:
             logic_views = views.get("monitor", {}).get("logic") or {}
             if not logic_views.get("chain"):
                 continue
-            news_reveals, chain_reveals, split = assign_logic_reveals(seg["cues"], seg["audioFrames"])
+            logic_order = rt.build_logic_order(views) or LOGIC_REVEAL_ORDER
+            news_reveals, chain_reveals, split = assign_logic_reveals(
+                seg["cues"], seg["audioFrames"], logic_order)
             for i, r in news_reveals.items():
                 if i < len(views.get("news", [])):
                     views["news"][i]["reveal"] = round(r, 4)
