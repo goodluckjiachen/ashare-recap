@@ -42,13 +42,12 @@ C.【竞价封单数据】：竞价涨停/竞价跌停/竞价统计（来自解�
 严格遵守以下规则：
 1. opening.text 基于A中“一、竞价数据”概括核心意思，不要求逐字照念：必须保留“竞价涨停家数、竞价跌停家数、竞价上涨、竞价涨停总封单、全A指数开盘”等关键信息（如：竞价涨停3家、跌停10家、上涨1885家、总封单12.10亿元、全A指数开盘-0.11%）；不得编造任何数字；不得引用B。
 2. 指数表述规则（贯穿 opening 与所有 narration）：只有“上证指数”允许报具体点位（且不是必须），其它任何指数（深证成指、创业板指、科创50、北证50、全A指数、道指、纳指、恒生等）一律不报具体点位；描述涨跌一律优先使用方向词“大涨/上涨/微涨/持平/微跌/下跌/大跌”，只有需要特别强调某个涨幅时才读涨幅百分比（例如“科创50指数开盘-1.02%”）。
-3. sections 顺序固定，共 5 段：
+3. sections 顺序固定，共 2 段：
    （1）第1段：A中“二、整体情绪”段落；
-   （2）第2、3段（或2—3段）：A中“三、盘前热竞价表现”里 2—3 个与当日盘面强相关的 A股竞价主题（每个主题对应一个编号子项，如“1. 芯片/算力”、“2. 宏观流动性与监管呵护”）；
-   （3）第4段：A中“四、核心热点解析”段落；
-   （4）第5段：A中“五、竞价异动与风险信号”段落。
+   （2）第2段：A中“六、总结”段落。
+   不要输出“三、盘前热竞价表现”“四、核心热点解析”“五、竞价异动与风险信号”的段落（讲完整体情绪直接讲总结）。
 4. 每段字段要求：
-   - part：A中对应的一级标题（如“三、盘前热竞价表现”），去掉首尾空格；
+   - part：A中对应的一级标题（如“二、整体情绪”“六、总结”），去掉首尾空格；
    - title：不超过10个字的小标题，不含标点；
    - anchor：从该段核心原文行开头截取的连续 10—20 个字，必须与A原文逐字一致（不改字、不改标点、不加省略号）；
    - narration：50—110 个汉字的口语化解说（建议控制在 60—95 字，避免超长；风格必须符合规则6），只能使用A原文该主题内的信息；遵守规则2的指数表述要求；不得引用B中的收盘数字；不得编造任何数字、涨跌幅、因果；不得出现“建议买入/建议卖出/建议关注/建议加仓/建议减仓/推荐/回避/半仓/满仓/空仓/加仓/减仓/止盈/止损/建仓/抄底/买入/卖出/目标价”等投资建议或仓位措辞，需要表达倾向时用“可以留意、观察、关注”等中性表述；不得使用“X进X”“X天X板”等连板语义表述；
@@ -437,7 +436,7 @@ def main() -> int:
         + "【当日复盘文件开始】\n"
         + review
         + "\n【当日复盘文件结束】\n\n"
-        + "请严格按系统规则输出 JSON：sections 共 5 段 = 整体情绪 + 2—3 个 A股竞价主题 + 核心热点解析 + 竞价异动与风险信号；"
+        + "请严格按系统规则输出 JSON：sections 共 2 段 = 整体情绪 + 总结（不要输出盘前热竞价表现/核心热点解析/竞价异动与风险信号）；"
         + "jjlive 两段为竞价涨停/竞价跌停佐证（数字与竞价封单数据一致，只讲家数+个股/板块，不念任何个股涨跌幅百分比）；"
         + "narration 每段 50—110 字、只用A原文信息、不含投资建议；全篇按规则6 口语化，像跟朋友聊天，不要报告/新闻腔。"
     )
@@ -595,7 +594,6 @@ def validate_output(obj: dict, doc_text: str, csv_text: str, review: str, info: 
         raw_sections = []
     cleaned: list[dict] = []
     seen_kind: dict[str, dict] = {}
-    topic_count = 0
     for i, sec in enumerate(raw_sections):
         if not isinstance(sec, dict):
             errors.append(f"sections[{i}] 不是对象")
@@ -613,29 +611,24 @@ def validate_output(obj: dict, doc_text: str, csv_text: str, review: str, info: 
         elif not (10 <= len(anchor) <= 26):
             warnings.append(f"sections[{i}] anchor 长度 {len(anchor)} 不在 10—20 字建议范围")
 
-        # 分类
+        # 分类：只允许“二、整体情绪”与“六、总结”两段
         if "整体情绪" in part:
             kind = "sentiment"
             mandatory_label = "整体情绪"
-        elif "核心热点" in part:
-            kind = "hotspot"
-            mandatory_label = "核心热点方向"
-        elif "风险" in part or "异动" in part:
-            kind = "risk"
-            mandatory_label = "风险信号"
-        elif "盘前热竞价" in part or "热竞价" in part:
-            kind = "topic"
-            mandatory_label = ""
-            topic_count += 1
+        elif "总结" in part:
+            kind = "summary"
+            mandatory_label = "总结"
         else:
-            errors.append(f"sections[{i}]（{title}）的 part 不在A原文一级标题中：{part!r}")
+            errors.append(
+                f"sections[{i}]（{title}）的 part 不在允许范围：{part!r}；"
+                "只允许“二、整体情绪”“六、总结”两段。"
+            )
             continue
 
-        if kind in ("sentiment", "hotspot", "risk"):
-            if kind in seen_kind:
-                errors.append(f"必讲段落“{mandatory_label}”重复出现，只保留一段。")
-                continue
-            seen_kind[kind] = True
+        if kind in seen_kind:
+            errors.append(f"必讲段落“{mandatory_label}”重复出现，只保留一段。")
+            continue
+        seen_kind[kind] = True
 
         if not narration:
             errors.append(f"sections[{i}] 缺少 narration")
@@ -663,15 +656,10 @@ def validate_output(obj: dict, doc_text: str, csv_text: str, review: str, info: 
             "hlEnd": e,
         })
 
-    # 必讲存在性
-    for label in ("整体情绪", "核心热点方向", "风险信号"):
-        key = {"整体情绪": "sentiment", "核心热点方向": "hotspot", "风险信号": "risk"}[label]
+    # 必讲存在性：二、整体情绪 + 六、总结
+    for label, key in (("整体情绪", "sentiment"), ("总结", "summary")):
         if key not in seen_kind:
-            errors.append(f"缺少必讲段落“{label}”：必须加入A中对应一节（如 “二、整体情绪”）。")
-    if topic_count < 2:
-        errors.append(f"A股竞价主题只有 {topic_count} 个，需要 2—3 个（来自“三、盘前热竞价表现”编号子项）。")
-    if topic_count > 3:
-        errors.append(f"A股竞价主题有 {topic_count} 个，最多 3 个。")
+            errors.append(f"缺少必讲段落“{label}”：必须加入A中对应一节（如 “二、整体情绪”“六、总结”）。")
 
     # jjlive 佐证
     jj = obj.get("jjlive")
@@ -734,7 +722,7 @@ def validate_output(obj: dict, doc_text: str, csv_text: str, review: str, info: 
     if errors:
         return {"errors": errors, "warnings": warnings, "data": None}
 
-    # 组装最终顺序：opening → jjlive(涨停/跌停) → 情绪 → 主题×k → 热点 → 风险
+    # 组装最终顺序：opening → jjlive(涨停/跌停) → 整体情绪 → 总结
     opening_section = info["opening"]
     opening_seg = {
         "kind": "opening",
@@ -752,13 +740,10 @@ def validate_output(obj: dict, doc_text: str, csv_text: str, review: str, info: 
         "table": "daban",
         "rowCode": None,
     }
-    # 主题段按文档行序
-    topics = [s for s in cleaned if s["kind"] == "topic"]
-    topics.sort(key=lambda s: s["line"] or 10**9)
+    # 只保留 二、整体情绪 + 六、总结
     sentiment = next(s for s in cleaned if s["kind"] == "sentiment")
-    hotspot = next(s for s in cleaned if s["kind"] == "hotspot")
-    risk = next(s for s in cleaned if s["kind"] == "risk")
-    doc_segments = [sentiment] + topics + [hotspot, risk]
+    summary = next(s for s in cleaned if s["kind"] == "summary")
+    doc_segments = [sentiment, summary]
 
     # 文档滚动单向校验（jingjia 段的 line 严格递增）
     jingjia_lines = [s["line"] for s in doc_segments if s.get("line")]
@@ -786,7 +771,7 @@ def validate_output(obj: dict, doc_text: str, csv_text: str, review: str, info: 
             "segments": segments,
             "checks": {
                 "opening_valid": opening_valid,
-                "topic_count": topic_count,
+                "sections": [s["title"] for s in doc_segments],
                 "jjlive_keys": [s["title"] for s in jj_segments],
             },
         },
