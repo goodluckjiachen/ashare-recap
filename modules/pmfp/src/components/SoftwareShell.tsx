@@ -98,7 +98,12 @@ export function SoftwareShell({
                       <MonitorView data={views.monitor} news={views.news} focus={monitorFocus(l.focus)} progress={l.progress} />
                     )}
                     {l.view === 'yidong' && (
-                      <ReviewView data={views.review} focus={reviewFocus(l.focus)} />
+                      <ReviewView
+                        data={views.review}
+                        focus={reviewFocus(l.focus)}
+                        moversReview={views.moversReview}
+                        progress={l.progress}
+                      />
                     )}
                     {l.view === 'jinji' && (
                       <JinjiView data={views.jinji} focus={jinjiFocus(l.focus)} progress={l.progress} />

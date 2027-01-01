@@ -29,13 +29,14 @@ SETTLE = 6       # 到位后停顿（0.2s）
 TAIL = 45        # 收尾后停留
 
 
-def make_cue_finder(cues: list[dict], audio_frames: int):
+def make_cue_finder(cues: list[dict], audio_frames: int, *, last_at_start: bool = True):
     """按解说顺序在 cue 文本中定位触发词 → 语音窗口相对时间（0-1）。
 
     支持同一 cue 内多个触发词（如「随后单边下杀，横盘整理后震荡下探」）：
     从上次命中位置继续查找，并按字符位置在 cue 内线性插值（解说到哪个词、画面就在哪出现）。
-    最后一个 cue 的触发词按 cue 起点揭示，且结果上限 0.93（留足淡入时间，避免刚出现就结束）。
-    找不到返回 None（调用方按叙事位置兜底）。
+    最后一个 cue 的触发词默认按 cue 起点揭示（last_at_start=True）；
+    个股复盘等需要同一 cue 内逐只点名的场景可设 last_at_start=False 继续按字符插值。
+    结果上限 0.93（留足淡入时间，避免刚出现就结束）。找不到返回 None（调用方按叙事位置兜底）。
     """
     af = max(1, int(audio_frames))
     state = {"j": 0, "pos": 0}
@@ -51,7 +52,7 @@ def make_cue_finder(cues: list[dict], audio_frames: int):
                 end = int(cues[j].get("endFrame", start))
                 if end <= start:
                     end = int(cues[j + 1].get("startFrame", af)) if j + 1 < len(cues) else af
-                frac = 0.0 if j == len(cues) - 1 else idx / max(1, len(text))
+                frac = 0.0 if (j == len(cues) - 1 and last_at_start) else idx / max(1, len(text))
                 state["j"] = j
                 state["pos"] = idx + len(trigger)
                 # 上限 0.93：留足 0.05 淡入时间（画面 reveal 过渡），避免最后一句刚出现就结束
@@ -472,6 +473,22 @@ def main() -> int:
                     t = stock_reveal.get(s.get("name"))
                     if t is not None:
                         s["reveal"] = round(t, 4)
+        elif mode == "sort":
+            # 个股复盘段：按解说词逐只点名 reveal（moversReview 顺序 = 解说顺序）
+            mvr = views.get("moversReview") or []
+            if not mvr:
+                continue
+            find = make_cue_finder(seg["cues"], seg["audioFrames"], last_at_start=False)
+            last = 0.0
+            total = len(mvr)
+            for pos, it in enumerate(mvr):
+                trig = str(it.get("name") or "")
+                t = find(trig) if trig else None
+                if t is None:
+                    t = 0.06 + (0.92 - 0.06) * (pos / max(1, total))
+                t = max(t, last)
+                it["reveal"] = round(t, 4)
+                last = t
 
     transitions = []
     for i in range(len(segments) - 1):

@@ -1,5 +1,6 @@
 import React from 'react';
-import type { ReviewData, ReviewRow } from '../types';
+import { Img, staticFile } from 'remotion';
+import type { MoversReviewItem, ReviewData, ReviewRow } from '../types';
 
 /* ============================================================
    异动股票（StockReviewTab.vue）1:1 静态复刻。
@@ -17,6 +18,10 @@ export type ReviewFocus =
 interface ReviewViewProps {
   data: ReviewData;
   focus: ReviewFocus;
+  /** 个股复盘：按 6 条规则选出的个股（含分时/K线图路径与 reveal） */
+  moversReview?: MoversReviewItem[];
+  /** 段内进度 0-1（与 reveal 对齐） */
+  progress?: number;
 }
 
 type Col = {
@@ -93,8 +98,27 @@ function CellValue(row: ReviewRow, col: Col, idx: number): string {
   return row[col.key] ?? '--';
 }
 
-export const ReviewView: React.FC<ReviewViewProps> = ({ data, focus }) => {
+export const ReviewView: React.FC<ReviewViewProps> = ({ data, focus, moversReview, progress }) => {
   const page = 'limitup';
+  // 个股复盘叠层：当前解说的个股（按 reveal 顺序，展示其分时+K线图）
+  const reviewItems = (moversReview || []).filter((x) => !!x.chart);
+  const prog = progress ?? 0;
+  let activeIdx = -1;
+  if (focus.mode === 'sort' && reviewItems.length > 0) {
+    for (let i = 0; i < reviewItems.length; i++) {
+      if (prog >= (reviewItems[i].reveal ?? 0)) activeIdx = i;
+    }
+  }
+  const activeItem = activeIdx >= 0 ? reviewItems[activeIdx] : undefined;
+  const activeCode = activeItem?.code || '';
+  let itemOpacity = 0;
+  if (activeIdx >= 0) {
+    const t0 = reviewItems[activeIdx].reveal ?? 0;
+    const nextT = activeIdx + 1 < reviewItems.length ? (reviewItems[activeIdx + 1].reveal ?? null) : null;
+    const fadeIn = Math.max(0, Math.min(1, (prog - t0) / 0.006));
+    const fadeOut = nextT != null ? Math.max(0, Math.min(1, (nextT - prog) / 0.006)) : 1;
+    itemOpacity = Math.min(fadeIn, fadeOut);
+  }
   // 源程序默认按"封板时间"降序（sortField='sealed'）；点击"连板"表头才切到连板降序。
   const sortKey = focus.mode === 'sort' ? (focus.sort === 'board' ? 'continuous' : focus.sort) : 'sealed';
   const activeSortKey = sortKey;
@@ -227,10 +251,17 @@ export const ReviewView: React.FC<ReviewViewProps> = ({ data, focus }) => {
               <tbody>
                 {rows.map((row, ri) => {
                   const isHL = highlightPlate && row.plateName === highlightPlate;
+                  const isActive = !!activeCode && row.code === activeCode;
                   return (
                     <tr
                       key={ri}
-                      style={isHL ? { background: '#fff9c4' } : undefined}
+                      style={
+                        isActive
+                          ? { background: '#fde68a', boxShadow: 'inset 3px 0 0 #ea580c' }
+                          : isHL
+                            ? { background: '#fff9c4' }
+                            : undefined
+                      }
                     >
                       {cols.map((c, ci) => {
                         const v = CellValue(row, c, ri);
@@ -295,6 +326,28 @@ export const ReviewView: React.FC<ReviewViewProps> = ({ data, focus }) => {
       <div className="rv-footer">
         <div className="reason-box">{reasonText}</div>
       </div>
+
+      {/* 个股复盘叠层：背景异动股票界面之上显示当日分时图 + 近15日K线图 */}
+      {activeItem ? (
+        <div className="movers-chart-overlay">
+          <div className="movers-chart-head">
+            <span className="movers-chart-rule">规则{activeItem.rule} · {activeItem.ruleLabel}</span>
+            <span className="movers-chart-name">{activeItem.name}</span>
+            <span className="movers-chart-code">{activeItem.code}</span>
+            {activeItem.note ? <span className="movers-chart-note">{activeItem.note}</span> : null}
+          </div>
+          <div className="movers-chart-body">
+            {reviewItems.map((it, i) => (
+              <Img
+                key={it.code}
+                src={staticFile(it.chart || '')}
+                className="movers-chart-img"
+                style={{ opacity: i === activeIdx ? itemOpacity : 0 }}
+              />
+            ))}
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 };

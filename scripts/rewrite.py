@@ -389,6 +389,16 @@ def rewrite_module(module: str, date: str, facts: dict, links: dict, *, use_llm:
     results: list[dict] = []
 
     for kp, text, meta in slots:
+        if module == "pmfp" and meta["kind"] == "movers":
+            # 个股复盘段解说词由 build_movers.py 按 6 条规则确定性生成，
+            # 禁止 LLM 改写（保证个股点名顺序与画面图表 reveal 一一对应）。
+            new_text = scrub(text)
+            if new_text != text:
+                changed += 1
+            results.append({"key_path": kp, "kind": meta["kind"], "title": meta["title"],
+                            "before": len(text), "after": len(new_text)})
+            set_slot(script, kp, new_text)
+            continue
         req = required_triggers(date, module, meta["kind"])
         th = sha256_text(text)
         key = sha256_text(f"{th}|{facts_digest}|{links_digest}")[:12]

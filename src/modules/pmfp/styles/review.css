@@ -450,3 +450,73 @@
 .review-view ::-webkit-scrollbar-thumb:hover {
   background: #a8a8a8;
 }
+
+/* 个股复盘叠层：背景异动股票界面之上显示当日分时 + 近15日K */
+.review-view {
+  position: relative;
+}
+.review-view .movers-chart-overlay {
+  position: absolute;
+  left: 168px;
+  top: 16px;
+  width: 1264px;
+  height: 612px;
+  z-index: 60;
+  background: rgba(11, 16, 32, 0.97);
+  border: 2px solid #3b4a6b;
+  border-radius: 14px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+  padding: 10px 16px 12px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+.review-view .movers-chart-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 38px;
+  flex-shrink: 0;
+  color: #eef3ff;
+  font-family: "Microsoft YaHei", Arial, sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.review-view .movers-chart-rule {
+  background: linear-gradient(90deg, #ff3b5c, #ff7a45);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+.review-view .movers-chart-name {
+  font-size: 22px;
+  font-weight: 800;
+  color: #ffd166;
+}
+.review-view .movers-chart-code {
+  font-size: 15px;
+  color: #9fb2d8;
+}
+.review-view .movers-chart-note {
+  font-size: 14px;
+  color: #c3d0ee;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.review-view .movers-chart-body {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  margin-top: 4px;
+}
+.review-view .movers-chart-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+  transition: opacity 0.15s linear;
+}

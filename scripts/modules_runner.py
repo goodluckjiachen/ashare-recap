@@ -72,6 +72,8 @@ def scripts_module(module: str, date: str, force: bool = False) -> None:
     elif module == "pmfp":
         run_script("pmfp", "generate_script.py", ["--date", date, *fl])
         run_script("pmfp", "build_sector_script.py", ["--date", date, "--write"])
+        # 个股复盘：6 条规则选股 + 分时/K线图 + 确定性解说词（依赖 views 阶段已生成的 lhbfp/archive）
+        run_script("pmfp", "build_movers.py", ["--date", date, *fl])
     elif module == "lhbfp":
         run_script("lhbfp", "build_script.py", ["--date", date])
     elif module == "zjzhw":

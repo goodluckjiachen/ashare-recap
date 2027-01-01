@@ -326,6 +326,26 @@ export type JinjiData = {
   ladder: JinjiLadderData;
 };
 
+/** 个股复盘段：按 6 条规则选出的复盘个股（build_movers.py） */
+export type MoversReviewItem = {
+  rule: number;
+  ruleLabel: string;
+  code: string;
+  name: string;
+  board?: string;
+  theme?: string;
+  note?: string;
+  net?: string;
+  change?: string;
+  days?: number;
+  rules?: number[];
+  market?: string;
+  /** 当日分时 + 近15日K 图（public 相对路径） */
+  chart?: string;
+  /** 揭示时机（解说词 cue 对齐，段内进度 0-1） */
+  reveal?: number | null;
+};
+
 export type Views = {
   date: string;
   dateText: string;
@@ -333,4 +353,5 @@ export type Views = {
   review: ReviewData;
   jinji: JinjiData;
   news: MonitorNews[];
+  moversReview?: MoversReviewItem[];
 };
