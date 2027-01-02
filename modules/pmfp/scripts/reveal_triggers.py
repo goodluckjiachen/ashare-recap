@@ -206,12 +206,21 @@ def news_triggers(views: dict) -> list[str]:
     return [t for _, _, t in build_logic_order(views)]
 
 
+def ladder_fail_names(ladder: dict) -> list[str]:
+    """晋级未成反遭跌停个股名列表（当日为 0 家时返回空列表）。"""
+    return [str(s.get("name")) for s in (ladder.get("stocks") or [])
+            if s.get("kind") == "failDown" and s.get("name")]
+
+
 def ladder_triggers(views: dict) -> list[str]:
     ladder = ((views.get("jinji") or {}).get("ladder") or {})
     out = ["连板家数", "连板高度"]
     for r in ladder.get("rows") or []:
         out.append(stage_board_label(str(r.get("stage", ""))))
-    out += ["首板封板率", "跌停"]
-    out += [str(s.get("name")) for s in ladder.get("stocks") or []
-            if s.get("kind") == "failDown" and s.get("name")]
+    out.append("首板封板率")
+    # 晋级未成反遭跌停为 0 家时不播报这句，也不要求出现「跌停」触发词
+    fail_names = ladder_fail_names(ladder)
+    if fail_names:
+        out.append("跌停")
+        out += fail_names
     return out

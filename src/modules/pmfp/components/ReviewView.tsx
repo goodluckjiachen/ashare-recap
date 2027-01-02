@@ -333,7 +333,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({ data, focus, moversRevie
       {activeChart ? (
         <div className="movers-chart-overlay">
           <div className="movers-chart-head">
-            <span className="movers-chart-rule">规则{activeChart.rule} · {activeChart.ruleLabel}</span>
+            <span className="movers-chart-rule">{activeChart.ruleLabel}</span>
             <span className="movers-chart-name">{activeChart.name}</span>
             <span className="movers-chart-code">{activeChart.code}</span>
             {activeChart.note ? <span className="movers-chart-note">{activeChart.note}</span> : null}

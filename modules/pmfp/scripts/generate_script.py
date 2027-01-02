@@ -230,16 +230,20 @@ def dynamic_sections(date: str) -> list[dict]:
     if lad_tr:
         ladder = ((views.get("jinji") or {}).get("ladder") or {})
         row_labels = [rt.stage_board_label(str(r.get("stage", ""))) for r in (ladder.get("rows") or [])]
-        fail_names = [str(s.get("name")) for s in (ladder.get("stocks") or [])
-                      if s.get("kind") == "failDown" and s.get("name")]
+        fail_names = rt.ladder_fail_names(ladder)
         by_kind["ladder"]["must"] = lad_tr
-        fail_txt = ("并把晋级未成反遭跌停的个股逐只点名播报。" if fail_names
-                    else "若无晋级未成反遭跌停个股，则明确说晋级未成反遭跌停0家。")
+        if fail_names:
+            fail_txt = ("、晋级未成反遭跌停*家，并把晋级未成反遭跌停的个股逐只点名播报。")
+        else:
+            # 当日晋级未成反遭跌停为 0 家：不播报这句（也不要求出现「跌停」触发词）
+            fail_txt = "。当日晋级未成反遭跌停为0家，这句不要播报（不要出现「晋级未成反遭跌停」「晋级失败跌停」等表述）。"
+            by_kind["ladder"]["must_re"] = [p for p in by_kind["ladder"]["must_re"] if "跌停" not in p]
+            by_kind["ladder"]["forbid_re"] = [r"晋级未成反遭跌停|晋级失败跌停"]
         by_kind["ladder"]["hint"] = (
             "第五部分·连板复盘。素材为 shpan.txt「四、连板股表现分析」+ 涨停晋级标签源数据（见素材末尾）。"
             "必须按顺序讲到：连板家数*家、较昨日减少/增加*家、连板高度*板、"
             f"各板家数（{'、'.join(r + '*家' for r in row_labels)}）、"
-            "首板封板率*%（必须照抄素材数字并带百分号）、晋级未成反遭跌停*家，"
+            "首板封板率*%（必须照抄素材数字并带百分号）"
             + fail_txt +
             f"必须依次出现这些触发词：{'、'.join(lad_tr)}。"
             "可提晋级成功个股名，但不念任何个股涨跌幅百分比。"
@@ -294,9 +298,9 @@ def ladder_facts(date: str) -> str:
     if seal:
         lines.append(f"- 首板封板率{seal.get('value', '')}")
     fd = items.get("failDown")
-    fd_names = [s.get("name", "") for s in stocks if s.get("kind") == "failDown"]
-    if fd:
-        lines.append(f"- 晋级未成反遭跌停{fd.get('value', '')}：{'、'.join(n for n in fd_names if n)}")
+    fd_names = [s.get("name", "") for s in stocks if s.get("kind") == "failDown" and s.get("name")]
+    if fd and fd_names:
+        lines.append(f"- 晋级未成反遭跌停{fd.get('value', '')}：{'、'.join(fd_names)}")
     adv_names = [s.get("name", "") for s in stocks if s.get("kind") == "advance"]
     if adv_names:
         lines.append(f"- 晋级成功个股：{'、'.join(adv_names)}")
@@ -510,6 +514,9 @@ def main() -> int:
             for pat in s.get("must_re", []):
                 if not re.search(pat, t):
                     errs.append(f"段{i}（{s['title']}）缺少必需表述 /{pat}/")
+            for pat in s.get("forbid_re", []):
+                if re.search(pat, t):
+                    errs.append(f"段{i}（{s['title']}）出现不应播报的表述 /{pat}/（当日为 0 家，不要播报这句）")
         errs += check_no_tone(nar)
         return errs
 

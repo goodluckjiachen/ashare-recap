@@ -790,22 +790,24 @@ const ChainArrow: React.FC<{
   gapY: number;
   col: number;
   row: number;
+  rowStart: boolean;
   color: string;
   op: number;
-}> = ({ i, left, top, cardW, cardH, gapX, gapY, row, color, op }) => {
+}> = ({ i, left, top, cardW, cardH, gapX, gapY, row, rowStart, color, op }) => {
   if (i <= 0) return null;
   const y = top + cardH / 2 - 1;
   let x = 0;
   let len = 0;
   let dir: 'right' | 'left' | 'down' = 'right';
-  if (row === 0) {
-    dir = 'right';
-    x = left - gapX;
-    len = gapX;
-  } else if (i === 3) {
+  if (rowStart) {
+    // 换行首节点：从上一行末尾垂直向下进入
     dir = 'down';
     x = left + cardW / 2 - 1;
     len = gapY;
+  } else if (row % 2 === 0) {
+    dir = 'right';
+    x = left - gapX;
+    len = gapX;
   } else {
     dir = 'left';
     x = left + cardW;
@@ -867,10 +869,15 @@ const ChainOverlay: React.FC<{
   const TITLE_H = 44;
   const GAP_X = 46;
   const GAP_Y = 48;
-  const COLS = 3;
+  // 按节点数量动态选列数/行数：≤4 个 2 列，5–6 个 3 列，7–8 个 4 列，更多最多 4 列多行；
+  // 卡片宽高随行数自动缩放，保证所有节点都完整落在画布内（如 7 个节点 → 4 列 2 行）。
+  const COLS = n <= 2 ? n : Math.min(4, Math.ceil(n / 2));
+  const ROWS = Math.ceil(n / COLS);
   const cardW = (box.w - PAD * 2 - GAP_X * (COLS - 1)) / COLS;
-  const rowsH = box.h - PAD * 2 - TITLE_H - GAP_Y;
-  const cardH = (rowsH - GAP_Y) / 2;
+  const rowsH = box.h - PAD * 2 - TITLE_H;
+  const cardH = (rowsH - GAP_Y * (ROWS - 1)) / ROWS;
+  const titleFont = cardH < 150 ? 15 : 17;
+  const detailFont = cardH < 150 ? 12.5 : 13.5;
 
   const nodePos = (i: number) => {
     const row = Math.floor(i / COLS);
@@ -920,6 +927,7 @@ const ChainOverlay: React.FC<{
         const op = reveal(t);
         if (op <= 0) return null;
         const { left, top, col, row } = nodePos(i);
+        const rowStart = row > 0 && i % COLS === 0;
         const accent = ACCENT[i % ACCENT.length];
         return (
           <React.Fragment key={i}>
@@ -933,6 +941,7 @@ const ChainOverlay: React.FC<{
               gapY={GAP_Y}
               col={col}
               row={row}
+              rowStart={rowStart}
               color={accent}
               op={op}
             />
@@ -956,6 +965,7 @@ const ChainOverlay: React.FC<{
                 gap: 5,
                 opacity: op,
                 transform: `translateY(${(1 - op) * 10}px)`,
+                overflow: 'hidden',
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -976,9 +986,9 @@ const ChainOverlay: React.FC<{
                 >
                   {i + 1}
                 </span>
-                <span style={{ fontSize: 17, fontWeight: 800, color: '#1a1a1a', lineHeight: 1.2 }}>{nd.title}</span>
+                <span style={{ fontSize: titleFont, fontWeight: 800, color: '#1a1a1a', lineHeight: 1.2 }}>{nd.title}</span>
               </div>
-              <div style={{ fontSize: 13.5, fontWeight: 600, color: '#444', lineHeight: 1.4, paddingLeft: 30 }}>
+              <div style={{ fontSize: detailFont, fontWeight: 600, color: '#444', lineHeight: 1.4, paddingLeft: 30 }}>
                 {nd.detail}
               </div>
             </div>
