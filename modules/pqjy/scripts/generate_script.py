@@ -55,7 +55,7 @@ B.【当日复盘文件】：包含当日真实收盘数据、盘中表现和“
 2b. 美股/日韩（国际市场）段：默认只报方向词（上涨/微涨/大涨/持平/下跌/微跌/大跌/高开高走/高开低走/高开震荡/低开高走/低开低走/低开震荡），不逐点念具体指数点位或涨跌幅百分比；仅当某个数据需要特别强调时才读（且最多保留 1 个，如“中国金龙指数大涨2.03%”）。
 3. sections 顺序固定为：
    （1）可选：0 到 3 个“盘前”新闻主题，只能从A的“二、重大产业与政策”里选**当日对盘面有影响**的新闻（依据B判断，把依据写进 why_selected），每个主题对应A中该新闻的原文段落；若当日没有对盘面有影响的重大产业政策新闻，则**省略**这一部分、不要硬凑；若存在，则**第一段**的 title 必须以“盘前”开头（如“盘前要闻”“盘前焦点”），且该段 narration 也**必须以“盘前”二字开头**（如“盘前，央行……”），确保“盘前”二字在标题与正文中都出现；
-   （2）必有：A中“四、国际市场与商品”下实际存在的各个编号子节（如日韩股市、隔夜美股、商品（原油/黄金）等，以A原文实际有的子节为准），各一段；
+   （2）必有：A中“四、国际市场与商品”下实际存在的必讲子节——美股、日韩股市、商品（原油/黄金，仅当A有该子节时）——各一段；“四、国际市场与商品”下其它子节（如欧股、铜/有色金属等）不要选；
    （3）必有：A中“五、地缘政治风险”的地缘政治段落，一段。
    不得解说“三、公司与个股”内容；不得省略、合并或替换上述必有段落；不得用B的内容替换。
 4. 每段字段要求：
@@ -180,10 +180,19 @@ def analyze_panqian(text: str) -> dict:
     if opening is None:
         raise RuntimeError("未在盘前纪要中找到以“上一交易日”或“昨日”开头的段落")
 
+    # 是否存在“四、国际市场与商品”类板块：存在时 美股/日韩/商品 只在该板块内找，
+    # 避免误选“二、重大产业与政策”里的同名条目（如「5. 美股科技股与中概股」）。
+    has_intl = any("国际市场" in str(s.get("part", "")) for s in subs) or any(
+        "国际市场" in strip_md_bold(hb["heading"]) for hb in h1_blocks
+    )
+
     mandatory = []
     for d in MANDATORY_DEFS:
         found = None
         for sub in subs:
+            if has_intl and d["key"] in ("us_stock", "jp_kr", "commodity") \
+                    and "国际市场" not in str(sub.get("part", "")):
+                continue
             heading_clean = strip_md_bold(sub["heading"])
             for kw in d["keywords"]:
                 if kw in heading_clean:
@@ -471,7 +480,21 @@ def validate_output(obj: dict, panqian: str, review: str, info: dict) -> dict:
                 }
                 seen_mandatory[mandatory_key] = sec_out
         else:
-            topic_count += 1
+            # 所属一级标题（按 anchor 行向上找最近的一级标题）
+            sec_part = ""
+            if line_no:
+                for ln_i in range(1, min(line_no, len(info["lines"])) + 1):
+                    m_h1 = re.match(r"^\s*(?:#{1,3}\s+)?([一二三四五六七八九十]+、.+?)\s*$", info["lines"][ln_i - 1])
+                    if m_h1:
+                        sec_part = m_h1.group(1).strip()
+            is_intl_extra = ("国际市场" in sec_part) or ("地缘政治" in sec_part)
+            if is_intl_extra:
+                errors.append(
+                    f"sections[{i}]（{title or part}）位于“{sec_part}”，不属于必讲段落（美股/日韩股市/商品/地缘政治）；"
+                    "“四、国际市场与商品”下的其它子节（如欧股、铜/有色金属等）不要选，请删除该段。"
+                )
+            else:
+                topic_count += 1
             sec_out = {
                 "kind": "topic",
                 "part": part,
@@ -641,7 +664,7 @@ def main() -> int:
         + review
         + "\n【当日复盘文件结束】\n\n"
         + "请严格按系统规则输出 JSON：sections = 可选 0—3 个“盘前”新闻主题（仅取“二、重大产业与政策”中当日对盘面有影响的新闻，"
-        + "若无则省略）+ 必有 A中“四、国际市场与商品”下实际存在的各子节（日韩股市/美股/商品等，按A原文）+ 地缘政治；"
+        + "若无则省略）+ 必有 A中“四、国际市场与商品”下实际存在的必讲子节（美股、日韩股市、商品（原油/黄金，仅当A有该子节时）；该节其它子节如欧股、铜等不要选）+ 地缘政治；"
         + "opening.text 概括“上一交易日（…”或“昨日（…”整段核心意思（保留日期与成交额/涨跌停/炸板率/连板高度，"
         + "三大指数次要点位可概括）；narration 每段 40—90 字、只用A原文信息、只简述新闻本内容、不含任何评论与投资建议；"
         + "不要输出 closing；全篇按规则6 口语化，像跟朋友聊天，只陈述事实不加观点，不要报告/新闻腔；全篇不得出现任何语气词（哈/呢/哦/吧/啊/嘛/呀/啦等），直接收尾。"
@@ -691,7 +714,7 @@ def main() -> int:
             + "\n".join(f"{i + 1}. {e}" for i, e in enumerate(last_errors))
             + "\n\n请逐条修正后，重新输出完整的 JSON 对象（不要解释、不要 Markdown 代码块），"
             "sections = 可选 0—3 个“盘前”新闻主题（仅“二、重大产业与政策”中对盘面有影响的，无则省略）"
-            "+ 必有 A中“四、国际市场与商品”下实际存在的各子节（日韩股市/美股/商品等，按A原文）+ 地缘政治；不要输出 closing。"
+            "+ 必有 A中“四、国际市场与商品”下实际存在的必讲子节（美股、日韩股市、商品（原油/黄金，仅当A有该子节时）；该节其它子节如欧股、铜等不要选）+ 地缘政治；不要输出 closing。"
         )
         messages.append({"role": "user", "content": feedback})
 
