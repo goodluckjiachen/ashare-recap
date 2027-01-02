@@ -52,7 +52,8 @@ B.【当日复盘文件】：包含当日真实收盘数据、盘中表现和“
 严格遵守以下规则：
 1. opening.text 基于A中“一、大势与宏观”的“上一交易日（…”或“昨日（…”段概括核心意思，不要求逐字照念：必须保留该段开头的日期（沿用原文“上一交易日（…”或“昨日（…”表述）与成交额、涨跌停家数、炸板率、连板高度等关键信息；三大指数具体点位与涨跌幅等次要精确数字可概括为“三大指数收盘上涨/涨跌互现”等，不得逐点罗列；只概括该段本身，不要把其它段落内容写进 opening；不得编造任何数字或与原文无关的内容，不得引用B。
 2. 指数表述规则（贯穿 opening 与所有 sections 的 narration）：只有“上证指数”允许报具体点位（如“上证指数收报3583.72点”），而且不是必须，按语义需要才报；其它任何指数（深证成指、创业板指、道指、纳指、标普500、恒生、日经225、KOSPI 等）**一律不报具体点位**；描述涨跌一律优先使用方向词“大涨/上涨/微涨/持平/微跌/下跌/大跌”，只有需要特别强调某个涨幅时才读涨幅百分比（例如“金龙指数大涨2.03%”）。
-2b. 美股/日韩（国际市场）段：默认只报方向词（上涨/微涨/大涨/持平/下跌/微跌/大跌/高开高走/高开低走/高开震荡/低开高走/低开低走/低开震荡），不逐点念具体指数点位或涨跌幅百分比；仅当某个数据需要特别强调时才读（且最多保留 1 个，如“中国金龙指数大涨2.03%”）。
+2b. 美股/日韩段：默认只报方向词（上涨/微涨/大涨/持平/下跌/微跌/大跌/高开高走/高开低走/高开震荡/低开高走/低开低走/低开震荡），不逐点念具体指数点位或涨跌幅百分比；仅当某个数据需要特别强调时才读（且最多保留 1 个，如“中国金龙指数大涨2.03%”）。
+2c. 商品（原油/黄金）段：同样只报方向词为主，最多保留 2 个涨跌幅百分比；只简述行情本身，不得出现“压制/承压/利好/利空”等影响点评。
 3. sections 顺序固定为：
    （1）可选：0 到 3 个“盘前”新闻主题，只能从A的“二、重大产业与政策”里选**当日对盘面有影响**的新闻（依据B判断，把依据写进 why_selected），每个主题对应A中该新闻的原文段落；若当日没有对盘面有影响的重大产业政策新闻，则**省略**这一部分、不要硬凑；若存在，则**第一段**的 title 必须以“盘前”开头（如“盘前要闻”“盘前焦点”），且该段 narration 也**必须以“盘前”二字开头**（如“盘前，央行……”），确保“盘前”二字在标题与正文中都出现；
    （2）必有：A中“四、国际市场与商品”下实际存在的必讲子节——美股、日韩股市、商品（原油/黄金，仅当A有该子节时）——各一段；“四、国际市场与商品”下其它子节（如欧股、铜/有色金属等）不要选；
@@ -458,7 +459,13 @@ def validate_output(obj: dict, panqian: str, review: str, info: dict) -> dict:
         mandatory_key = None
         for m in mandatory:
             norm_line = info["lines"][line_no - 1].strip() if line_no else ""
-            if anchor_ok and (anchor in m["content_text"] or anchor in m["all_text"] or norm_line in m["all_text"]):
+            if anchor_ok and (
+                anchor in m["content_text"]
+                or anchor in m["all_text"]
+                or norm_line in m["all_text"]
+                or line_no == m.get("heading_line")
+                or (m.get("content_text") and m["content_text"][:12] in norm_line)
+            ):
                 mandatory_key = m["key"]
                 break
 
@@ -545,11 +552,12 @@ def validate_output(obj: dict, panqian: str, review: str, info: dict) -> dict:
             )
         if mandatory_key:
             pct = check_percent(narration)
-            if len(pct) > 1:
+            pct_max = 2 if mandatory_key == "commodity" else 1
+            if len(pct) > pct_max:
                 errors.append(
-                    f"sections[{i}]（{title or part}）美股/日韩段念了 {len(pct)} 个涨跌幅百分比 {pct}，"
+                    f"sections[{i}]（{title or part}）美股/日韩/商品段念了 {len(pct)} 个涨跌幅百分比 {pct}，"
                     "默认只报方向词（上涨/微涨/大涨/持平/下跌/微跌/大跌/高开高走/高开低走/高开震荡/低开高走/低开低走/低开震荡），"
-                    "最多保留 1 个需要强调的数据。"
+                    f"最多保留 {pct_max} 个需要强调的数据。"
                 )
         if why and not any(w in why for w in REVIEW_REF_WORDS):
             warnings.append(f"sections[{i}] why_selected 未明显引用当日复盘（B）")
