@@ -34,17 +34,17 @@ def change_pct(text: str) -> float:
 
 
 def parse_tables(text: str) -> list[list[list[str]]]:
-    """提取所有表格（markdown `|` 管道表 或 TSV 制表符表）。"""
+    """提取所有表格（markdown `|` 管道表（首尾可不带 `|`）或 TSV 制表符表）。"""
     lines = text.splitlines()
     tables: list[list[list[str]]] = []
     i = 0
     while i < len(lines):
         line = lines[i].strip()
-        if line.startswith("|"):
+        if "|" in line and "\t" not in line:
             block: list[list[str]] = []
-            while i < len(lines) and lines[i].strip().startswith("|"):
+            while i < len(lines) and "|" in lines[i] and "\t" not in lines[i]:
                 cells = [c.strip() for c in lines[i].strip().strip("|").split("|")]
-                if not all(re.fullmatch(r":?-{3,}:?", c) for c in cells):
+                if len(cells) >= 2 and not all(re.fullmatch(r":?-{3,}:?", c) for c in cells):
                     block.append(cells)
                 i += 1
             if block:
@@ -354,6 +354,8 @@ def main() -> int:
     org_buy = parse_rank_rows(org_buy_t, ob, "机构净额") if org_buy_t else []
     org_sell = parse_rank_rows(org_sell_t, osi, "机构净卖出额") if org_sell_t else []
     trend = parse_trend(trend_t) if trend_t else []
+    # 三日趋势表头日期（如 ["12月29日","12月30日","12月31日"]），供画面表头动态显示
+    trend_dates = [c.strip() for c in trend_t[0][1:4]] if trend_t else []
 
     # 龙头/出逃兜底：源文未显式给出时，取净买入/净卖出前三名
     if not leaders:
@@ -384,6 +386,7 @@ def main() -> int:
         "coop": parse_coop(text),
         "resonance": parse_resonance(text),
         "trend": trend,
+        "trendDates": trend_dates,
         "reasons": parse_reasons(text),
     }
     write_json(d / "views.json", views)

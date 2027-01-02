@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 
 from common import data_dir, normalize_date, read_json, setup_stdio, write_json
@@ -126,13 +127,26 @@ def build_sections(views: dict) -> dict:
             continue
         risk_parts.append(f"{r['title']}，{r.get('desc', '')}")
     risk_str = "；".join(risk_parts) or "—"
+    # 收尾不再播报上证指数点位/涨跌幅（前面分时、日K、展望已多次讲过），只保留情绪、指标与结构总结；
+    # structure 中若含上证指数/点位/成交额等指数情况，也一并剔除（只保留资金与板块结构判断）
+    def _strip_index_clauses(text: str) -> str:
+        keep = []
+        for part in re.split(r"(?<=[。；;])", str(text or "")):
+            s = part.strip()
+            if not s:
+                continue
+            if "上证指数" in s or re.search(r"收于\s*\d|报\s*\d+(?:\.\d+)?\s*点|\d+\.\d+\s*点", s):
+                continue
+            keep.append(s)
+        return "".join(keep).strip()
+
+    struct_clean = _strip_index_clauses(out.get("structure", ""))
     closing = (
         f"{risk_str}。"
         f"当日涨停{mv('涨停家数')}家、跌停{mv('跌停家数')}家，炸板率{mv('炸板率')}，成交额{mv('成交额')}。"
-        f"综合来看，{md}市场情绪呈现{headline}特征，上证指数收于{close_}点，"
-        f"较前一交易日{chgword}{fmt(abs(chg))}点（{pct}%），"
-        f"后市结构上，{out.get('structure', '')}。"
-        f"今天的复盘就到这里，谢谢观看。"
+        f"综合来看，{md}市场情绪呈现{headline}特征。"
+        + (f"后市结构上，{struct_clean.rstrip('。')}。" if struct_clean else "")
+        + f"今天的复盘就到这里，谢谢观看。"
     )
 
     sections = [

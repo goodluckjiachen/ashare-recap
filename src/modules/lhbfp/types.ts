@@ -99,11 +99,11 @@ export type LhbResonance = {
 /** 三日趋势对比行（维度 × 三日） */
 export type LhbTrendRow = {
   dim: string;
-  /** 12月23日 */
+  /** 第一日（前两日） */
   d1: string;
-  /** 12月24日 */
+  /** 第二日（前一日） */
   d2: string;
-  /** 12月25日（当日） */
+  /** 第三日（当日） */
   d3: string;
   /** 揭示时机（段内进度 0-1） */
   reveal?: number;
@@ -160,6 +160,8 @@ export type LhbData = {
   resonance: LhbResonance[];
   /** 三日趋势对比 */
   trend: LhbTrendRow[];
+  /** 三日趋势表头日期（如 ["12月29日","12月30日","12月31日"]，按源文表格动态） */
+  trendDates?: string[];
   /** 异动原因统计分类 */
   reasons: LhbReason[];
 };

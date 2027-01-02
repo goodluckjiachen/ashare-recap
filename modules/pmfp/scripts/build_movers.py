@@ -218,32 +218,53 @@ def select_movers(date: str) -> list[dict]:
     return selected
 
 
+def _net_text(it: dict) -> str:
+    """金额文案：去掉末尾「元」（如 4.01亿元 → 4.01亿），与解说模板一致。"""
+    return re.sub(r"元$", "", str(it.get("net") or "").strip())
+
+
 def build_narration(items: list[dict]) -> str:
+    """个股复盘解说词模板（按规则顺序逐句，通用任意交易日）：
+
+    规则1：{name}市场最高连板，{X}板。
+    规则2：{name}昨天市场最高连板，今天断板。
+    规则3：{name}{创业板/科创板}连续两天涨停，{X}板。
+    规则4：{name}龙虎榜净买入{金额}。
+    规则5：{name}龙虎榜净卖出{金额}。
+    规则6：{name}连续{N}天跌停，其余…等亦连日跌停。
+    """
     by_rule: dict[int, list[dict]] = {}
     for it in items:
         by_rule.setdefault(it["rule"], []).append(it)
     parts: list[str] = []
-    if by_rule.get(1):
-        its = by_rule[1]
-        names = "、".join(x["name"] for x in its)
-        boards = "、".join(dict.fromkeys(x.get("board", "") for x in its if x.get("board")))
-        parts.append(f"今天市场最高连板的是{names}，{boards}。")
-    if by_rule.get(2):
-        names = "、".join(x["name"] for x in by_rule[2])
-        parts.append(f"昨天市场最高连板今天断板的是{names}。")
-    if by_rule.get(3):
-        names = "、".join(x["name"] for x in by_rule[3])
-        parts.append(f"创业板和科创板连续两天涨停的是{names}。")
+    for x in by_rule.get(1) or []:
+        parts.append(f"{x['name']}市场最高连板，{x.get('board', '')}。")
+    for x in by_rule.get(2) or []:
+        parts.append(f"{x['name']}昨天市场最高连板，今天断板。")
+    for x in by_rule.get(3) or []:
+        code = str(x.get("code", ""))
+        mkt = "科创板" if code.startswith(("688", "689")) else "创业板"
+        parts.append(f"{x['name']}{mkt}连续两天涨停，{x.get('board', '')}。")
     if by_rule.get(4):
         x = by_rule[4][0]
-        parts.append(f"龙虎榜净买入最多的是{x['name']}，净买入{x.get('net', '')}。")
+        parts.append(f"{x['name']}龙虎榜净买入{_net_text(x)}。")
     if by_rule.get(5):
         x = by_rule[5][0]
-        parts.append(f"龙虎榜净卖出最多的是{x['name']}，净卖出{x.get('net', '')}。")
+        parts.append(f"{x['name']}龙虎榜净卖出{_net_text(x)}。")
     if by_rule.get(6):
         its = by_rule[6]
-        names = "、".join(x["name"] for x in its)
-        parts.append(f"连续三天及以上跌停的有{len(its)}只，分别是{names}。")
+        first = its[0]
+        days = first.get("days")
+        if not days:
+            m = re.search(r"(\d+)天", str(first.get("note") or ""))
+            days = int(m.group(1)) if m else 0
+        s = f"{first['name']}连续{days}天跌停"
+        rest = [x["name"] for x in its[1:]]
+        if rest:
+            s += f"，{'、'.join(rest)}等亦连日跌停。"
+        else:
+            s += "。"
+        parts.append(s)
     return "".join(parts)
 
 

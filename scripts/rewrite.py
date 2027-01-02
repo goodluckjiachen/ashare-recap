@@ -346,7 +346,12 @@ def ensure_canonical(text: str, module: str, seg_meta: dict, facts: dict) -> str
     sh = (facts.get("index") or {}).get("sh") or {}
     close = (facts.get("close") or {})
     need = []
-    if sh.get("close"):
+    is_zj_closing = module == "zjzhw" and seg_meta.get("kind") == "closing"
+    if is_zj_closing:
+        # 总结展望收尾段不再播报上证指数情况（前面已多次讲过）：出现指数点位则回退确定性文本
+        if "上证指数" in text or re.search(r"收于\s*\d", text):
+            return ""
+    elif sh.get("close"):
         need.append(f"{sh['close']:.2f}")
     if close.get("limitUp") is not None and module == "zjzhw":
         need.append(str(close["limitUp"]))

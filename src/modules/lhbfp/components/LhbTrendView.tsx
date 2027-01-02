@@ -20,16 +20,29 @@ function clamp(v: number, a: number, b: number): number {
   return Math.max(a, Math.min(b, v));
 }
 
+/** 由当日日期推算 M月D日（minusDays 天前），仅当源文未提供表头日期时兜底。 */
+function fmtMonthDay(dateStr: string, minusDays: number): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(dateStr || '');
+  if (!m) return '';
+  const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
+  d.setUTCDate(d.getUTCDate() - minusDays);
+  return `${d.getUTCMonth() + 1}月${d.getUTCDate()}日`;
+}
+
 export const LhbTrendView: React.FC<LhbTrendViewProps> = ({ data, focus, progress = 1 }) => {
   const reveal = (t: number) => clamp((progress - t) / 0.05, 0, 1);
   const isReasons = focus.mode === 'reasons';
+  const trendDates =
+    data.trendDates && data.trendDates.length >= 3
+      ? data.trendDates
+      : [fmtMonthDay(data.dateText, 2), fmtMonthDay(data.dateText, 1), fmtMonthDay(data.dateText, 0)];
 
   return (
     <div className="lhb-view lhb-trend">
       <div className="lhb-header">
         <div className="lhb-header-left">
           <h2>📊 三日趋势</h2>
-          <span className="lhb-date-badge">📅 {data.dateText || '2026-12-25'}</span>
+          <span className="lhb-date-badge">📅 {data.dateText || ''}</span>
         </div>
         <div className="lhb-toggle">
           <span className={'lhb-toggle-btn' + (isReasons ? '' : ' active')}>三日趋势</span>
@@ -41,10 +54,10 @@ export const LhbTrendView: React.FC<LhbTrendViewProps> = ({ data, focus, progres
         <div className="lhb-body lhb-trend-body">
           <div className="lhb-trend-cols">
             <span style={{ width: 200 }}>维度</span>
-            <span style={{ flex: 1 }}>12月23日</span>
-            <span style={{ flex: 1 }}>12月24日</span>
+            <span style={{ flex: 1 }}>{trendDates[0]}</span>
+            <span style={{ flex: 1 }}>{trendDates[1]}</span>
             <span className="today" style={{ flex: 1 }}>
-              12月25日（当日）
+              {trendDates[2]}（当日）
             </span>
           </div>
           {data.trend.map((r, i) => {
