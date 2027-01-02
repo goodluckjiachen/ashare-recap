@@ -342,7 +342,12 @@ def ensure_canonical(text: str, module: str, seg_meta: dict, facts: dict) -> str
         auc = facts.get("auction") or {}
         miss = [str(auc[k]) for k in ("limitUpCount", "limitDownCount", "upCount")
                 if auc.get(k) is not None and str(auc[k]) not in text]
-        return "" if miss else text
+        if miss:
+            return ""
+        # 指数只播报上证指数开盘情况，不得改回全A指数/深证/创业板/科创50/北证50
+        if "上证" not in text or any(w in text for w in ("全A", "深证", "创业板", "科创50", "北证50")):
+            return ""
+        return text
     sh = (facts.get("index") or {}).get("sh") or {}
     close = (facts.get("close") or {})
     need = []
